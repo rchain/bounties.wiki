@@ -4,6 +4,8 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 ## September 2nd
 
+[RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
+
 ## August 23rd
   - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
   - [ - Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
