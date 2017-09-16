@@ -1,5 +1,8 @@
-## Latest Community Debriefs
-  - [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
+## Newsletter and Community Debrief Index
+
+Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
+
+## September 2nd
 
 ## August 23rd
   - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
@@ -10,33 +13,50 @@
   - [ - Casper Standup from 8/21 as referenced](https://www.youtube.com/watch?v=wTP5JQ8BVFU)
   - [ - Co-op updates: Bronko gives demo for membership sign on](https://youtu.be/0BCsJHJClXk?t=40m)
 ## August 16th
+
+[Aug 16 Newsletter](http://archive.sendpulse.com/shc4c/b25789bf/)
+
   - [ - Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
   - [ - Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
   - [ - Mike and Greg updates on LADL algorithm](https://youtu.be/XsGpUDxDsvk?t=25m57s)
   - [ - Joseph Denman and Greg working a lot of cost model ](https://youtu.be/XsGpUDxDsvk?t=38m32s)
   - [ - Griff does demo for storage layer ](https://youtu.be/XsGpUDxDsvk?t=57m9s)
   - [ - Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
-## August 16th
-  - [ - Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
-  - [ - Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
-  - [ - Mike and Greg updates on LADL algorithm](https://youtu.be/XsGpUDxDsvk?t=25m57s)
-  - [ - Joseph Denman and Greg working a lot of cost model ](https://youtu.be/XsGpUDxDsvk?t=38m32s)
-  - [ - Griff does demo for storage layer ](https://youtu.be/XsGpUDxDsvk?t=57m9s)
-  - [ - Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
+
 ## In Other News
   - [Welcome Kenny Rowe!](https://medium.com/rchain-cooperative/welcome-kenny-rowe-c120ac55b404)
   - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
+
+
+## August 9th
+  - [- Introduction: Ed gives organizational updates ](https://youtu.be/cO_QvXeMpE0?t=1s)
+  - [ - Mike gives some updates on research and development](https://youtu.be/cO_QvXeMpE0?t=8m49s)
+  - [ - Chris Kirkwood Watts gives an update on his work:](https://youtu.be/cO_QvXeMpE0?t=18m41s)
+  - [ - Joe gives updates on pricing model and cost analysis](https://youtu.be/cO_QvXeMpE0?t=21m24s)
+  - [ - Timm: continued work on the parcer, helped a bit on the VM. ](https://youtu.be/cO_QvXeMpE0?t=21m56s)
+  - [ - Updates on the Private Sale](https://youtu.be/cO_QvXeMpE0?t=28m17s)
+  - [More updates regarding business development. ](https://youtu.be/cO_QvXeMpE0?t=41m18s)
+  - [Conclusion: Wrap up, Gregs getting married, and Danny talks saving the world through energy efficiency. ](https://youtu.be/cO_QvXeMpE0?t=47m23s)
+
+## August 2nd
+  - [ - Introduction: Greg and Lisa give updates on financials](https://youtu.be/IOnse129dUI?t=1s)
+  - [ - Greg and Ed talk ](https://youtu.be/IOnse129dUI?t=6m16s)
+  - [Perkins Coie meetup](https://www.youtube.com/watch?v=bXrhREqUso8&t=3461s)
+  - [ - Greg and Mike give technical updates](https://youtu.be/IOnse129dUI?t=11m1s)
+  - [- Private sale update:](https://youtu.be/IOnse129dUI?t=18m44s)
+  - [      - Questions:](https://youtu.be/IOnse129dUI?t=25m51s)
+  - [ - Ed, Lawerence and Nathan gives some updates on marketing](https://youtu.be/IOnse129dUI?t=39m21s)
+  - [- Closing discussions with DApp ideation for RChain](https://youtu.be/IOnse129dUI?t=41m56s)
+
 ## In Other News
-  - [Welcome Kenny Rowe!](https://medium.com/rchain-cooperative/welcome-kenny-rowe-c120ac55b404)
-  - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
+  - [RChain series: Introduction](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
+  - [ ](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
+
 ## More Information
   - [slack.rchain.coop](http://slack.rchain.coop/)
   - [Github/rchain/members](https://github.com/rchain/Members)
   - [community debrief](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
-## More Information
-  - [slack.rchain.coop](http://slack.rchain.coop/)
-  - [Github/rchain/members](https://github.com/rchain/Members)
-  - [community debrief](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
+
 
 ----
 
