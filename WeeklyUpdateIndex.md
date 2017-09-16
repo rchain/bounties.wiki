@@ -62,6 +62,31 @@ Topics:
 ## August 1st
 
 [The RChain August 1st Newsletter | E Pluribus Unum 2.0](http://archive.sendpulse.com/shc4c/8d06dc9c/)
+### In Other News
+  - [decentralized identity foundation](https://decentralized-identity.github.io/)
+
+## July 26th
+  - [Musings on the Parity multi-sig breach](https://youtu.be/gpDY_Dasi2I?t=1m3s)
+  - [ deploy early vs. mission critical mode](https://youtu.be/gpDY_Dasi2I?t=5m47s)
+  - [ - Co-op Updates: ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
+  - [     - Reconciliation of RChains’ financials w/screenshare ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
+  - [ - Ed updates on the Holdings Company ](https://youtu.be/gpDY_Dasi2I?t=21m54s)
+  - [          - Question for Greg regarding REV and phlogiston](https://youtu.be/gpDY_Dasi2I?t=25m58s)
+  - [ - Technical Updates ](https://youtu.be/gpDY_Dasi2I?t=33m4s)
+  - [           - Mike presents “de-sugaring” methodology ](https://youtu.be/gpDY_Dasi2I?t=36m7s)
+  - [           - ](https://youtu.be/gpDY_Dasi2I?t=36m7s)
+  - [Mike and Greg updates on laadl algorithm](https://youtu.be/gpDY_Dasi2I?t=51m6s)
+  - [ - Wrap up: Conclusions regarding Parity breach](https://youtu.be/gpDY_Dasi2I?t=58m45s)
+
+## July 19th
+  - [ - Introduction: Summaries of trip to China ](https://youtu.be/LXw2Qn3wP0Y)
+  - [ - Technical Updates: ](https://youtu.be/LXw2Qn3wP0Y?t=1m46s)
+  - [ - Ed gives Organizational updates ](https://youtu.be/LXw2Qn3wP0Y?t=8m55s)
+  - [          - Architecture document](http://rchain-architecture.readthedocs.io/en/latest/)
+  - [ - Greg updates financial summaries being finalized](https://youtu.be/LXw2Qn3wP0Y?t=23m7s)
+  - [ - Joseph Denman gives updates on the pricing schedule ](https://youtu.be/LXw2Qn3wP0Y?t=24m48s)
+  - [- Greg and Mike update on work on LADL algorithm ](https://youtu.be/LXw2Qn3wP0Y?t=35m58s)
+  - [- Conclusion: Greg reads some of the new whitepaper](https://youtu.be/LXw2Qn3wP0Y?t=49m43s)
 
 ## July 16, 2017
 
