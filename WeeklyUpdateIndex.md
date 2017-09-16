@@ -40,7 +40,7 @@
 
 ----
 
-automatically converted using:
+automatically converted from [newsletter](http://archive.sendpulse.com/shc4c/dff64e42/) using:
 
 ```{javascript}
 var sectionHead = section => $(section).find('h2').text()
