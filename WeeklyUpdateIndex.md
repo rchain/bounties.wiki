@@ -59,6 +59,30 @@ Topics:
   - [RChain series: Introduction](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
   - [ ](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
 
+## August 1st
+
+[The RChain August 1st Newsletter | E Pluribus Unum 2.0](http://archive.sendpulse.com/shc4c/8d06dc9c/)
+
+## July 16, 2017
+
+[RChain July 16th Newsletter | Casper Proof of Stake is coming!](http://archive.sendpulse.com/shc4c/7300f8cc/)
+
+## July 2, 2017
+
+[RChain Newsletter | Happy International Cooperative Day](http://archive.sendpulse.com/shc4c/d1ccdafb/)
+
+## June 15, 2017
+
+[RChain Newsletter for Mid-June](http://archive.sendpulse.com/shc4c/88e6cfdf/)
+
+## June 1, 2017
+
+[RChain Newsletter | June 1st, 2017](http://archive.sendpulse.com/shc4c/ad465479/)
+
+## May 15, 2017
+
+[RChain Updates: May 2017](http://archive.sendpulse.com/shc4c/57e0d378/)
+
 ## More Information
   - [slack.rchain.coop](http://slack.rchain.coop/)
   - [Github/rchain/members](https://github.com/rchain/Members)
