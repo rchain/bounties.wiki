@@ -1,12 +1,13 @@
-## Newsletter and Community Debrief Index
+## Community Debrief Index
 
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
-## September 2nd
+## September 2nd Newsletter
 
 [RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
 
-## August 23rd
+## August 23rd Topics
+
   - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
   - [ - Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
   - [ - Ed gives organizational updates](https://youtu.be/0BCsJHJClXk?t=4m36s)
@@ -14,9 +15,12 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
   - [ - Greg gives updates on phlogiston modeling + discussion](https://youtu.be/0BCsJHJClXk?t=16m47s)
   - [ - Casper Standup from 8/21 as referenced](https://www.youtube.com/watch?v=wTP5JQ8BVFU)
   - [ - Co-op updates: Bronko gives demo for membership sign on](https://youtu.be/0BCsJHJClXk?t=40m)
+
 ## August 16th
 
 [Aug 16 Newsletter](http://archive.sendpulse.com/shc4c/b25789bf/)
+
+Topics:
 
   - [ - Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
   - [ - Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
@@ -25,12 +29,13 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
   - [ - Griff does demo for storage layer ](https://youtu.be/XsGpUDxDsvk?t=57m9s)
   - [ - Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
 
-## In Other News
+### In Other News
   - [Welcome Kenny Rowe!](https://medium.com/rchain-cooperative/welcome-kenny-rowe-c120ac55b404)
   - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
 
 
-## August 9th
+## August 9th Topics
+
   - [- Introduction: Ed gives organizational updates ](https://youtu.be/cO_QvXeMpE0?t=1s)
   - [ - Mike gives some updates on research and development](https://youtu.be/cO_QvXeMpE0?t=8m49s)
   - [ - Chris Kirkwood Watts gives an update on his work:](https://youtu.be/cO_QvXeMpE0?t=18m41s)
@@ -50,7 +55,7 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
   - [ - Ed, Lawerence and Nathan gives some updates on marketing](https://youtu.be/IOnse129dUI?t=39m21s)
   - [- Closing discussions with DApp ideation for RChain](https://youtu.be/IOnse129dUI?t=41m56s)
 
-## In Other News
+### In Other News
   - [RChain series: Introduction](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
   - [ ](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
 
