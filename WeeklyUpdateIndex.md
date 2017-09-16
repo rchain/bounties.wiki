@@ -1,13 +1,6 @@
 ## Latest Community Debriefs
   - [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
-## August 23rd
-  - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
-  - [ - Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
-  - [ - Ed gives organizational updates](https://youtu.be/0BCsJHJClXk?t=4m36s)
-  - [ - Greg and Mike give in-depth updates on LADL](https://youtu.be/0BCsJHJClXk?t=7m15s)
-  - [ - Greg gives updates on phlogiston modeling + discussion](https://youtu.be/0BCsJHJClXk?t=16m47s)
-  - [ - Casper Standup from 8/21 as referenced](https://www.youtube.com/watch?v=wTP5JQ8BVFU)
-  - [ - Co-op updates: Bronko gives demo for membership sign on](https://youtu.be/0BCsJHJClXk?t=40m)
+
 ## August 23rd
   - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
   - [ - Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
