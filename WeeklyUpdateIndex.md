@@ -87,7 +87,7 @@ Topics:
   - [slack.rchain.coop](http://slack.rchain.coop/)
   - [Github/rchain/members](https://github.com/rchain/Members)
   - [community debrief](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
-
+  - [RChain Newsletter Archive](http://archive.sendpulse.com/shc4c/Ace65e732/)
 
 ----
 
