@@ -2,6 +2,8 @@
 
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out about twice a month.
+
 ## September 2nd Newsletter
 
 [RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
@@ -124,6 +126,8 @@ Topics:
 
 [RChain Newsletter | Happy International Cooperative Day](http://archive.sendpulse.com/shc4c/d1ccdafb/)
 
+''see below for instructions on how to convert more material from the remaining newsletters.''
+
 ## June 15, 2017
 
 [RChain Newsletter for Mid-June](http://archive.sendpulse.com/shc4c/88e6cfdf/)
@@ -137,6 +141,7 @@ Topics:
 [RChain Updates: May 2017](http://archive.sendpulse.com/shc4c/57e0d378/)
 
 ## More Information
+  - [RChain Co-op](https://www.rchain.coop/)
   - [RChain slack](http://slack.rchain.coop/)
   - [rchain/Members github repo](https://github.com/rchain/Members)
   - [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
