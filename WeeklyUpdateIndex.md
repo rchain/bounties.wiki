@@ -84,9 +84,9 @@ Topics:
 [RChain Updates: May 2017](http://archive.sendpulse.com/shc4c/57e0d378/)
 
 ## More Information
-  - [slack.rchain.coop](http://slack.rchain.coop/)
-  - [Github/rchain/members](https://github.com/rchain/Members)
-  - [community debrief](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
+  - [RChain slack](http://slack.rchain.coop/)
+  - [rchain/Members github repo](https://github.com/rchain/Members)
+  - [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
   - [RChain Newsletter Archive](http://archive.sendpulse.com/shc4c/Ace65e732/)
 
 ----
