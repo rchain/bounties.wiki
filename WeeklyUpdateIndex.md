@@ -92,6 +92,34 @@ Topics:
 
 [RChain July 16th Newsletter | Casper Proof of Stake is coming!](http://archive.sendpulse.com/shc4c/7300f8cc/)
 
+### In Other News
+  - [“Platform currencies may soon be obsolete”](https://blog.coinfund.io/platform-currencies-may-soon-be-obsolete-78d9b263d902)
+  - [FAQ ](https://docs.google.com/document/d/1Q6AJRiMlMt-dVGQEEYQjNMMmhT-k8Lx1HhZQN9-s4vw/edit#)
+  - [RChain slack for your feedback](http://slack.rchain.coop/)
+  - [RChain github organization](https://github.com/rchain)
+
+## July 12th
+  - [July 12th](https://www.youtube.com/watch?v=LaxIZQGa2oo)
+  - [ - Introduction: Berlin Updates](https://www.youtube.com/watch?v=BvqtEnTuAyI)
+  - [ - Technical Updates | Token contract is compiling!](https://youtu.be/BvqtEnTuAyI?t=2m50s)
+  - [ - Rholang.org](http://rholang.org/)
+  - [ - Ed's updates on the RChain Holdings company](https://youtu.be/BvqtEnTuAyI?t=7m22s)
+  - [ - Greg address Jim Whitescarver’s comments on Casper](https://youtu.be/BvqtEnTuAyI?t=12m21s)
+  - [ - Greg presents ideas around Casper Test Framework](https://youtu.be/BvqtEnTuAyI?t=17m52s)
+  - [Out of Control](http://kk.org/mt-files/books-mt/ooc-mf.pdf)
+  - [Kevin Kelly’s website](http://kk.org/)
+  - [The Four Pillars of a Decentralized Society](https://www.youtube.com/watch?v=8oeiOeDq_Nc)
+
+## July 5th
+  - [July 5th](https://www.youtube.com/watch?v=Mw65KWF0nJA)
+  - [ - Introduction - Overview of Updates ](https://www.youtube.com/watch?v=9CrEyob_nD8&t=3s)
+  - [ - Kent's updates on the token.rho contract](https://youtu.be/9CrEyob_nD8?t=8m12s)
+  - [ - Joe's updates on the pricing model](https://youtu.be/9CrEyob_nD8?t=19m33s)
+  - [ - Mike's updates on the laddle algorithm papers](https://youtu.be/9CrEyob_nD8?t=25m51s)
+  - [ - Organizational updates continued](https://youtu.be/9CrEyob_nD8?t=32m51s)
+  - [ - Private sale discussion](https://youtu.be/9CrEyob_nD8?t=37m2s)
+  - [ - Dicussion around re-write systems and it's impact on platforms ](https://youtu.be/9CrEyob_nD8?t=43m44s)
+
 ## July 2, 2017
 
 [RChain Newsletter | Happy International Cooperative Day](http://archive.sendpulse.com/shc4c/d1ccdafb/)
