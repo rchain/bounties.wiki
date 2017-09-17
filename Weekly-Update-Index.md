@@ -1,4 +1,4 @@
-## Community Debrief Index
+## RChain Community Debrief Index
 
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
@@ -8,7 +8,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
 
 [RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
 
-## August 23rd Topics
+## August 23rd RChain Community Debrief 39
 
   - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
   - [ - Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
@@ -18,7 +18,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [ - Casper Standup from 8/21 as referenced](https://www.youtube.com/watch?v=wTP5JQ8BVFU)
   - [ - Co-op updates: Bronko gives demo for membership sign on](https://youtu.be/0BCsJHJClXk?t=40m)
 
-## August 16th
+## August 16th News
 
 [Aug 16 Newsletter](http://archive.sendpulse.com/shc4c/b25789bf/)
 
@@ -27,7 +27,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
 
 
-## August 16th Topics
+## August 16th RChain Community Debrief 38
 
   - [ - Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
   - [ - Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
@@ -37,7 +37,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [ - Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
 
 
-## August 9th Topics
+## August 9th RChain Community Debrief 37
 
   - [- Introduction: Ed gives organizational updates ](https://youtu.be/cO_QvXeMpE0?t=1s)
   - [ - Mike gives some updates on research and development](https://youtu.be/cO_QvXeMpE0?t=8m49s)
@@ -48,7 +48,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [More updates regarding business development. ](https://youtu.be/cO_QvXeMpE0?t=41m18s)
   - [Conclusion: Wrap up, Gregs getting married, and Danny talks saving the world through energy efficiency. ](https://youtu.be/cO_QvXeMpE0?t=47m23s)
 
-## August 2nd
+## August 2nd RChain Debrief RChain Community Debrief 36
   - [ - Introduction: Greg and Lisa give updates on financials](https://youtu.be/IOnse129dUI?t=1s)
   - [ - Greg and Ed talk ](https://youtu.be/IOnse129dUI?t=6m16s)
   - [Perkins Coie meetup](https://www.youtube.com/watch?v=bXrhREqUso8&t=3461s)
@@ -62,13 +62,13 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [RChain series: Introduction](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
   - [ ](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
 
-## August 1st
+## August 1st News
 
 [The RChain August 1st Newsletter | E Pluribus Unum 2.0](http://archive.sendpulse.com/shc4c/8d06dc9c/)
 ### In Other News
   - [decentralized identity foundation](https://decentralized-identity.github.io/)
 
-## July 26th
+## July 26th RChain Community Debrief 35
   - [Musings on the Parity multi-sig breach](https://youtu.be/gpDY_Dasi2I?t=1m3s)
   - [ deploy early vs. mission critical mode](https://youtu.be/gpDY_Dasi2I?t=5m47s)
   - [ - Co-op Updates: ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
@@ -81,7 +81,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [Mike and Greg updates on laadl algorithm](https://youtu.be/gpDY_Dasi2I?t=51m6s)
   - [ - Wrap up: Conclusions regarding Parity breach](https://youtu.be/gpDY_Dasi2I?t=58m45s)
 
-## July 19th
+## July 19th RChain Community Debrief 34
   - [ - Introduction: Summaries of trip to China ](https://youtu.be/LXw2Qn3wP0Y)
   - [ - Technical Updates: ](https://youtu.be/LXw2Qn3wP0Y?t=1m46s)
   - [ - Ed gives Organizational updates ](https://youtu.be/LXw2Qn3wP0Y?t=8m55s)
@@ -91,7 +91,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [- Greg and Mike update on work on LADL algorithm ](https://youtu.be/LXw2Qn3wP0Y?t=35m58s)
   - [- Conclusion: Greg reads some of the new whitepaper](https://youtu.be/LXw2Qn3wP0Y?t=49m43s)
 
-## July 16, 2017
+## July 16, 2017 News
 
 [RChain July 16th Newsletter | Casper Proof of Stake is coming!](http://archive.sendpulse.com/shc4c/7300f8cc/)
 
@@ -101,7 +101,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [RChain slack for your feedback](http://slack.rchain.coop/)
   - [RChain github organization](https://github.com/rchain)
 
-## July 12th
+## July 12th RChain Community Debrief 33
   - [July 12th](https://www.youtube.com/watch?v=LaxIZQGa2oo)
   - [ - Introduction: Berlin Updates](https://www.youtube.com/watch?v=BvqtEnTuAyI)
   - [ - Technical Updates | Token contract is compiling!](https://youtu.be/BvqtEnTuAyI?t=2m50s)
@@ -114,7 +114,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [Kevin Kelly’s website](http://kk.org/)
   - [The Four Pillars of a Decentralized Society](https://www.youtube.com/watch?v=8oeiOeDq_Nc)
 
-## July 5th
+## July 5th RChain Community Debrief 32
   - [July 5th](https://www.youtube.com/watch?v=Mw65KWF0nJA)
   - [ - Introduction - Overview of Updates ](https://www.youtube.com/watch?v=9CrEyob_nD8&t=3s)
   - [ - Kent's updates on the token.rho contract](https://youtu.be/9CrEyob_nD8?t=8m12s)
@@ -124,7 +124,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [ - Private sale discussion](https://youtu.be/9CrEyob_nD8?t=37m2s)
   - [ - Dicussion around re-write systems and it's impact on platforms ](https://youtu.be/9CrEyob_nD8?t=43m44s)
 
-## July 2, 2017
+## July 2, 2017 News
 
 [RChain Newsletter | Happy International Cooperative Day](http://archive.sendpulse.com/shc4c/d1ccdafb/)
 
@@ -141,7 +141,18 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [RChain Holdings’ overview document](https://drive.google.com/file/d/0BySpLPycRwtNd2RyZU5xU01kdzg/view)
   - [RChain’s Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
 
-## May 31st Community Debrief
+
+## June 15, 2017 News
+
+[RChain Newsletter for Mid-June](http://archive.sendpulse.com/shc4c/88e6cfdf/)
+
+''see below for instructions on how to convert more material from the remaining newsletters.''
+
+## June 1, 2017
+
+[RChain Newsletter | June 1st, 2017](http://archive.sendpulse.com/shc4c/ad465479/)
+
+## May 31st RChain Community Debrief 27
 
   - [- Greg explains the RHOC financial summary](https://youtu.be/92BuiSA7WRo?t=5m15s)
   - [google doc link](https://docs.google.com/document/u/2/d/1lCVeO63E-WVosOnBIA2hH416Hs-Z0e1Av9eJWq-L20o/edit?usp=sharing)
@@ -152,7 +163,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [- Kent gives demonstration Hello.world + Cell 1,2 and 3 compiling](https://youtu.be/92BuiSA7WRo?t=40m3s)
   - [- Joseph Denman and Greg continue discussions related to the pricing schedule for RChain](https://youtu.be/92BuiSA7WRo?t=46m58s)
 
-## May 24th Community Debrief
+## May 24th RChain Community Debrief 26
 
   - [- Rholang Compiler update - Hello World Compiled!](https://youtu.be/Y6BM9N794qs?t=1m32s)
   - RChain can now work on the Rholang compiler while we are doing work on reimplementing the Rosette virtual machine.
@@ -162,16 +173,6 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [- Ed gives operational updates on the RChain Holdings company,](https://youtu.be/Y6BM9N794qs?t=45m48s)
   - Evan Jensen has extended his agreement as legal counsel and will now be the general counsel for RChain Cooperative as well as RChain Holdings.
   - [- Greg closes](https://youtu.be/Y6BM9N794qs?t=49m23s)
-
-## June 15, 2017
-
-[RChain Newsletter for Mid-June](http://archive.sendpulse.com/shc4c/88e6cfdf/)
-
-''see below for instructions on how to convert more material from the remaining newsletters.''
-
-## June 1, 2017
-
-[RChain Newsletter | June 1st, 2017](http://archive.sendpulse.com/shc4c/ad465479/)
 
 ## May 15, 2017
 
