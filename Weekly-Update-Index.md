@@ -22,7 +22,12 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
 
 [Aug 16 Newsletter](http://archive.sendpulse.com/shc4c/b25789bf/)
 
-Topics:
+### In Other News
+  - [Welcome Kenny Rowe!](https://medium.com/rchain-cooperative/welcome-kenny-rowe-c120ac55b404)
+  - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
+
+
+## August 16th Topics
 
   - [ - Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
   - [ - Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
@@ -30,10 +35,6 @@ Topics:
   - [ - Joseph Denman and Greg working a lot of cost model ](https://youtu.be/XsGpUDxDsvk?t=38m32s)
   - [ - Griff does demo for storage layer ](https://youtu.be/XsGpUDxDsvk?t=57m9s)
   - [ - Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
-
-### In Other News
-  - [Welcome Kenny Rowe!](https://medium.com/rchain-cooperative/welcome-kenny-rowe-c120ac55b404)
-  - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
 
 
 ## August 9th Topics
@@ -108,6 +109,7 @@ Topics:
   - [ - Ed's updates on the RChain Holdings company](https://youtu.be/BvqtEnTuAyI?t=7m22s)
   - [ - Greg address Jim Whitescarver’s comments on Casper](https://youtu.be/BvqtEnTuAyI?t=12m21s)
   - [ - Greg presents ideas around Casper Test Framework](https://youtu.be/BvqtEnTuAyI?t=17m52s)
+
   - [Out of Control](http://kk.org/mt-files/books-mt/ooc-mf.pdf)
   - [Kevin Kelly’s website](http://kk.org/)
   - [The Four Pillars of a Decentralized Society](https://www.youtube.com/watch?v=8oeiOeDq_Nc)
