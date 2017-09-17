@@ -128,11 +128,46 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
 
 [RChain Newsletter | Happy International Cooperative Day](http://archive.sendpulse.com/shc4c/d1ccdafb/)
 
-''see below for instructions on how to convert more material from the remaining newsletters.''
+### Intro to RChain at PencilWorks Co-work.
+
+  - [Pencil works Presentation](https://www.youtube.com/watch?v=KzhXqpKicYc)
+  - [- Beginning of Ed’s Presentation](https://youtu.be/QxTNb6m-dEA?t=5m43s)
+  - [- Brief history of web and decentralization trends](https://youtu.be/QxTNb6m-dEA?t=7m56s)
+  - [- What’s so exciting about blockchains?](https://youtu.be/QxTNb6m-dEA?t=13m24s)
+  - [- Problems with existing blockchains and RChain’s solutions](https://youtu.be/QxTNb6m-dEA?t=18m45s)
+  - [- RChain Holdings app portfolio and roadmap](https://youtu.be/QxTNb6m-dEA?t=29m37s)
+  - [- Q&A](https://youtu.be/QxTNb6m-dEA?t=46m20s)
+
+  - [RChain Holdings’ overview document](https://drive.google.com/file/d/0BySpLPycRwtNd2RyZU5xU01kdzg/view)
+  - [RChain’s Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
+
+## May 31st Community Debrief
+
+  - [- Greg explains the RHOC financial summary](https://youtu.be/92BuiSA7WRo?t=5m15s)
+  - [google doc link](https://docs.google.com/document/u/2/d/1lCVeO63E-WVosOnBIA2hH416Hs-Z0e1Av9eJWq-L20o/edit?usp=sharing)
+  - [- RHOC to REV is 1:1 - Discussion on “Abstraction” - Economic and Staking Tokens](https://youtu.be/92BuiSA7WRo?t=13m26s)
+  - [- HJ’s brief community update](https://youtu.be/92BuiSA7WRo?t=29m17s)
+  - [- Ed gives update on Trip to New York and The RChain Holdings Company](https://youtu.be/92BuiSA7WRo?t=33m22s)
+  - [- Greg gives technical updates](https://youtu.be/92BuiSA7WRo?t=37m14s)
+  - [- Kent gives demonstration Hello.world + Cell 1,2 and 3 compiling](https://youtu.be/92BuiSA7WRo?t=40m3s)
+  - [- Joseph Denman and Greg continue discussions related to the pricing schedule for RChain](https://youtu.be/92BuiSA7WRo?t=46m58s)
+
+## May 24th Community Debrief
+
+  - [- Rholang Compiler update - Hello World Compiled!](https://youtu.be/Y6BM9N794qs?t=1m32s)
+  - RChain can now work on the Rholang compiler while we are doing work on reimplementing the Rosette virtual machine.
+  - The team completed BNCF representation of the byte code for the VMvirtual machine and assembler.
+  - [- Mike Stay demonstrates the bnfc implementation](https://www.youtube.com/watch?v=vAolH_3kh3Y)
+  - [- Joseph Denman gave updates on Automated Economic Quantification](https://youtu.be/Y6BM9N794qs?t=31m30s)
+  - [- Ed gives operational updates on the RChain Holdings company,](https://youtu.be/Y6BM9N794qs?t=45m48s)
+  - Evan Jensen has extended his agreement as legal counsel and will now be the general counsel for RChain Cooperative as well as RChain Holdings.
+  - [- Greg closes](https://youtu.be/Y6BM9N794qs?t=49m23s)
 
 ## June 15, 2017
 
 [RChain Newsletter for Mid-June](http://archive.sendpulse.com/shc4c/88e6cfdf/)
+
+''see below for instructions on how to convert more material from the remaining newsletters.''
 
 ## June 1, 2017
 
