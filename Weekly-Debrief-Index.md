@@ -8,6 +8,12 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
 
 [RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
 
+## <a name="debrief-40"></a> Aug 30 RChain Community Debrief 40
+
+  - ...
+  - [https://www.youtube.com/watch?v=7Li4g4qDF6M&t=1486s Activist Decentralized Budgeting]
+  - ...
+
 ## August 23rd RChain Community Debrief 39
 
   - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
