@@ -11,7 +11,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
 ## <a name="debrief-40"></a> Aug 30 RChain Community Debrief 40
 
   - ...
-  - [24:06 HJH explains Activist Decentralized Budgeting](https://www.youtube.com/watch?v=7Li4g4qDF6M&t=1486s)
+  - [24:06 HJ explains Activist Decentralized Budgeting](https://www.youtube.com/watch?v=7Li4g4qDF6M&t=1486s)
   - ...
 
 ## August 23rd RChain Community Debrief 39
