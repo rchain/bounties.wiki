@@ -116,7 +116,6 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [RChain github organization](https://github.com/rchain)
 
 ## July 12th - Community Debrief 33
-  - [July 12th](https://www.youtube.com/watch?v=LaxIZQGa2oo)
   - [Introduction: Berlin Updates](https://www.youtube.com/watch?v=BvqtEnTuAyI)
   - [Technical Updates | Token contract is compiling!](https://youtu.be/BvqtEnTuAyI?t=2m50s)
   - [Rholang.org](http://rholang.org/)
@@ -129,7 +128,6 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [The Four Pillars of a Decentralized Society](https://www.youtube.com/watch?v=8oeiOeDq_Nc)
 
 ## July 5th - Community Debrief 32
-  - [July 5th](https://www.youtube.com/watch?v=Mw65KWF0nJA)
   - [Introduction - Overview of Updates ](https://www.youtube.com/watch?v=9CrEyob_nD8&t=3s)
   - [Kent's updates on the token.rho contract](https://youtu.be/9CrEyob_nD8?t=8m12s)
   - [Joe's updates on the pricing model](https://youtu.be/9CrEyob_nD8?t=19m33s)
@@ -140,7 +138,6 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
 
 
 ## May 31st - Community Debrief 27
-
   - [Greg explains the RHOC financial summary](https://youtu.be/92BuiSA7WRo?t=5m15s)
   - [google doc link](https://docs.google.com/document/u/2/d/1lCVeO63E-WVosOnBIA2hH416Hs-Z0e1Av9eJWq-L20o/edit?usp=sharing)
   - [RHOC to REV is 1:1 - Discussion on “Abstraction” - Economic and Staking Tokens](https://youtu.be/92BuiSA7WRo?t=13m26s)
@@ -151,7 +148,6 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [Joseph Denman and Greg continue discussions related to the pricing schedule for RChain](https://youtu.be/92BuiSA7WRo?t=46m58s)
 
 ## May 24th - Community Debrief 26
-
   - [Rholang Compiler update - Hello World Compiled!](https://youtu.be/Y6BM9N794qs?t=1m32s)
   - RChain can now work on the Rholang compiler while we are doing work on reimplementing the Rosette virtual machine.
   - The team completed BNCF representation of the byte code for the VMvirtual machine and assembler.
