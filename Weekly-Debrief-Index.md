@@ -4,35 +4,35 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out about twice a month.
 
-## September 6th RChain Community Debrief 41
-- [- Introduction: Ed and Greg give updates on the private sale](https://youtu.be/vKD4AjoUVxE)
-- [- Slack is public-facing and Discord will be for members only](https://youtu.be/vKD4AjoUVxE?t=6m5s)
-- [- Technical Discussions: Q&A on Namespaces and Channels](https://youtu.be/vKD4AjoUVxE?t=7m58s)
-- [- Welcoming Giotto and RChain Use Case Discussion](https://youtu.be/vKD4AjoUVxE?t=31m35s)
-- [- Chris-Kirkwood-Watts gives a demo of the comms layer](https://youtu.be/vKD4AjoUVxE?t=41m20s)
-  - [- reference to Debrief 38 and Griff's storage layer demo](https://youtu.be/XsGpUDxDsvk?t=57m16s)
+## September 6th - Community Debrief 41
+- [Introduction: Ed and Greg give updates on the private sale](https://youtu.be/vKD4AjoUVxE)
+- [Slack is public-facing and Discord will be for members only](https://youtu.be/vKD4AjoUVxE?t=6m5s)
+- [Technical Discussions: Q&A on Namespaces and Channels](https://youtu.be/vKD4AjoUVxE?t=7m58s)
+- [Welcoming Giotto and RChain Use Case Discussion](https://youtu.be/vKD4AjoUVxE?t=31m35s)
+- [Chris-Kirkwood-Watts gives a demo of the comms layer](https://youtu.be/vKD4AjoUVxE?t=41m20s)
+  - [reference to Debrief 38 and Griff's storage layer demo](https://youtu.be/XsGpUDxDsvk?t=57m16s)
 
 ## September 2nd Newsletter
 
 [RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
 
-## <a name="debrief-40"></a> Aug 30 RChain Community Debrief 40
+## <a name="debrief-40"></a> Aug 30 - RChain Community Debrief 40
 
   - ...
-  - [24:06 HJ explains Activist Decentralized Budgeting](https://www.youtube.com/watch?v=7Li4g4qDF6M&t=1486s)
+  - [HJ explains Activist Decentralized Budgeting](https://www.youtube.com/watch?v=7Li4g4qDF6M&t=1486s)
   - ...
 
-## August 23rd RChain Community Debrief 39
+## August 23rd - Community Debrief 39
 
-  - [ - Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
-  - [ - Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
-  - [ - Ed gives organizational updates](https://youtu.be/0BCsJHJClXk?t=4m36s)
-  - [ - Greg and Mike give in-depth updates on LADL](https://youtu.be/0BCsJHJClXk?t=7m15s)
-  - [ - Greg gives updates on phlogiston modeling + discussion](https://youtu.be/0BCsJHJClXk?t=16m47s)
-  - [ - Casper Standup from 8/21 as referenced](https://www.youtube.com/watch?v=wTP5JQ8BVFU)
-  - [ - Co-op updates: Bronko gives demo for membership sign on](https://youtu.be/0BCsJHJClXk?t=40m)
+  - [Introduction: Welcome our new COO, Kenny Rowe.](https://www.youtube.com/watch?v=0BCsJHJClXk)
+  - [Medah is going to be helping with Project Management.](https://youtu.be/0BCsJHJClXk?t=2m59s)
+  - [Ed gives organizational updates](https://youtu.be/0BCsJHJClXk?t=4m36s)
+  - [Greg and Mike give in-depth updates on LADL](https://youtu.be/0BCsJHJClXk?t=7m15s)
+  - [Greg gives updates on phlogiston modeling + discussion](https://youtu.be/0BCsJHJClXk?t=16m47s)
+  - [Casper Standup from 8/21 as referenced](https://www.youtube.com/watch?v=wTP5JQ8BVFU)
+  - [Co-op updates: Bronko gives demo for membership sign on](https://youtu.be/0BCsJHJClXk?t=40m)
 
-## August 16th News
+## August 16th Newseltter
 
 [Aug 16 Newsletter](http://archive.sendpulse.com/shc4c/b25789bf/)
 
@@ -41,69 +41,69 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [In this section of the last hangout 8/30 HJ demonstrates the process](https://youtu.be/7Li4g4qDF6M?t=23m58s)
 
 
-## August 16th RChain Community Debrief 38
+## August 16th - Community Debrief 38
 
-  - [ - Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
-  - [ - Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
-  - [ - Mike and Greg updates on LADL algorithm](https://youtu.be/XsGpUDxDsvk?t=25m57s)
-  - [ - Joseph Denman and Greg working a lot of cost model ](https://youtu.be/XsGpUDxDsvk?t=38m32s)
-  - [ - Griff does demo for storage layer ](https://youtu.be/XsGpUDxDsvk?t=57m9s)
-  - [ - Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
+  - [Intro - Private sale updates](https://youtu.be/XsGpUDxDsvk?t=1s)
+  - [Lisa explains the financial forecast](https://youtu.be/XsGpUDxDsvk?t=4m32s)
+  - [Mike and Greg updates on LADL algorithm](https://youtu.be/XsGpUDxDsvk?t=25m57s)
+  - [Joseph Denman and Greg working a lot of cost model ](https://youtu.be/XsGpUDxDsvk?t=38m32s)
+  - [Griff does demo for storage layer ](https://youtu.be/XsGpUDxDsvk?t=57m9s)
+  - [Timm gives a demo on the fuzzer ](https://youtu.be/XsGpUDxDsvk?t=1h21m33s)
 
 
-## August 9th RChain Community Debrief 37
+## August 9th - Community Debrief 37
 
-  - [- Introduction: Ed gives organizational updates ](https://youtu.be/cO_QvXeMpE0?t=1s)
-  - [ - Mike gives some updates on research and development](https://youtu.be/cO_QvXeMpE0?t=8m49s)
-  - [ - Chris Kirkwood Watts gives an update on his work:](https://youtu.be/cO_QvXeMpE0?t=18m41s)
-  - [ - Joe gives updates on pricing model and cost analysis](https://youtu.be/cO_QvXeMpE0?t=21m24s)
-  - [ - Timm: continued work on the parcer, helped a bit on the VM. ](https://youtu.be/cO_QvXeMpE0?t=21m56s)
-  - [ - Updates on the Private Sale](https://youtu.be/cO_QvXeMpE0?t=28m17s)
+  - [Introduction: Ed gives organizational updates ](https://youtu.be/cO_QvXeMpE0?t=1s)
+  - [Mike gives some updates on research and development](https://youtu.be/cO_QvXeMpE0?t=8m49s)
+  - [Chris Kirkwood Watts gives an update on his work:](https://youtu.be/cO_QvXeMpE0?t=18m41s)
+  - [Joe gives updates on pricing model and cost analysis](https://youtu.be/cO_QvXeMpE0?t=21m24s)
+  - [Timm: continued work on the parcer, helped a bit on the VM. ](https://youtu.be/cO_QvXeMpE0?t=21m56s)
+  - [Updates on the Private Sale](https://youtu.be/cO_QvXeMpE0?t=28m17s)
   - [More updates regarding business development. ](https://youtu.be/cO_QvXeMpE0?t=41m18s)
   - [Conclusion: Wrap up, Gregs getting married, and Danny talks saving the world through energy efficiency. ](https://youtu.be/cO_QvXeMpE0?t=47m23s)
 
-## August 2nd RChain Debrief RChain Community Debrief 36
-  - [ - Introduction: Greg and Lisa give updates on financials](https://youtu.be/IOnse129dUI?t=1s)
-  - [ - Greg and Ed talk ](https://youtu.be/IOnse129dUI?t=6m16s)
+## August 2nd - Community Debrief 36
+  - [Introduction: Greg and Lisa give updates on financials](https://youtu.be/IOnse129dUI?t=1s)
+  - [Greg and Ed talk ](https://youtu.be/IOnse129dUI?t=6m16s)
   - [Perkins Coie meetup](https://www.youtube.com/watch?v=bXrhREqUso8&t=3461s)
-  - [ - Greg and Mike give technical updates](https://youtu.be/IOnse129dUI?t=11m1s)
-  - [- Private sale update:](https://youtu.be/IOnse129dUI?t=18m44s)
-  - [      - Questions:](https://youtu.be/IOnse129dUI?t=25m51s)
-  - [ - Ed, Lawerence and Nathan gives some updates on marketing](https://youtu.be/IOnse129dUI?t=39m21s)
-  - [- Closing discussions with DApp ideation for RChain](https://youtu.be/IOnse129dUI?t=41m56s)
+  - [Greg and Mike give technical updates](https://youtu.be/IOnse129dUI?t=11m1s)
+  - [Private sale update:](https://youtu.be/IOnse129dUI?t=18m44s)
+  - [    Questions:](https://youtu.be/IOnse129dUI?t=25m51s)
+  - [Ed, Lawerence and Nathan gives some updates on marketing](https://youtu.be/IOnse129dUI?t=39m21s)
+  - [Closing discussions with DApp ideation for RChain](https://youtu.be/IOnse129dUI?t=41m56s)
 
 ### In Other News
   - [RChain series: Introduction](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
   - [ ](https://blog.coinfund.io/rchain-series-introduction-985a05804ab)
 
-## August 1st News
+## August 1st Newsletter
 
 [The RChain August 1st Newsletter | E Pluribus Unum 2.0](http://archive.sendpulse.com/shc4c/8d06dc9c/)
 ### In Other News
   - [decentralized identity foundation](https://decentralized-identity.github.io/)
 
-## July 26th RChain Community Debrief 35
+## July 26th - Community Debrief 35
   - [Musings on the Parity multi-sig breach](https://youtu.be/gpDY_Dasi2I?t=1m3s)
   - [ deploy early vs. mission critical mode](https://youtu.be/gpDY_Dasi2I?t=5m47s)
-  - [ - Co-op Updates: ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
-  - [     - Reconciliation of RChains’ financials w/screenshare ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
-  - [ - Ed updates on the Holdings Company ](https://youtu.be/gpDY_Dasi2I?t=21m54s)
-  - [          - Question for Greg regarding REV and phlogiston](https://youtu.be/gpDY_Dasi2I?t=25m58s)
-  - [ - Technical Updates ](https://youtu.be/gpDY_Dasi2I?t=33m4s)
-  - [           - Mike presents “de-sugaring” methodology ](https://youtu.be/gpDY_Dasi2I?t=36m7s)
-  - [           - ](https://youtu.be/gpDY_Dasi2I?t=36m7s)
+  - [Co-op Updates: ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
+  - [    Reconciliation of RChains’ financials w/screenshare ](https://youtu.be/gpDY_Dasi2I?t=10m26s)
+  - [Ed updates on the Holdings Company ](https://youtu.be/gpDY_Dasi2I?t=21m54s)
+  - [    Question for Greg regarding REV and phlogiston](https://youtu.be/gpDY_Dasi2I?t=25m58s)
+  - [Technical Updates ](https://youtu.be/gpDY_Dasi2I?t=33m4s)
+  - [    Mike presents “de-sugaring” methodology ](https://youtu.be/gpDY_Dasi2I?t=36m7s)
+  - [ ](https://youtu.be/gpDY_Dasi2I?t=36m7s)
   - [Mike and Greg updates on laadl algorithm](https://youtu.be/gpDY_Dasi2I?t=51m6s)
-  - [ - Wrap up: Conclusions regarding Parity breach](https://youtu.be/gpDY_Dasi2I?t=58m45s)
+  - [Conclusions regarding Parity breach](https://youtu.be/gpDY_Dasi2I?t=58m45s)
 
-## July 19th RChain Community Debrief 34
-  - [ - Introduction: Summaries of trip to China ](https://youtu.be/LXw2Qn3wP0Y)
-  - [ - Technical Updates: ](https://youtu.be/LXw2Qn3wP0Y?t=1m46s)
-  - [ - Ed gives Organizational updates ](https://youtu.be/LXw2Qn3wP0Y?t=8m55s)
-  - [          - Architecture document](http://rchain-architecture.readthedocs.io/en/latest/)
-  - [ - Greg updates financial summaries being finalized](https://youtu.be/LXw2Qn3wP0Y?t=23m7s)
-  - [ - Joseph Denman gives updates on the pricing schedule ](https://youtu.be/LXw2Qn3wP0Y?t=24m48s)
-  - [- Greg and Mike update on work on LADL algorithm ](https://youtu.be/LXw2Qn3wP0Y?t=35m58s)
-  - [- Conclusion: Greg reads some of the new whitepaper](https://youtu.be/LXw2Qn3wP0Y?t=49m43s)
+## July 19th - Community Debrief 34
+  - [Introduction: Summaries of trip to China ](https://youtu.be/LXw2Qn3wP0Y)
+  - [Technical Updates: ](https://youtu.be/LXw2Qn3wP0Y?t=1m46s)
+  - [Ed gives Organizational updates ](https://youtu.be/LXw2Qn3wP0Y?t=8m55s)
+  - [   Architecture document](http://rchain-architecture.readthedocs.io/en/latest/)
+  - [Greg updates financial summaries being finalized](https://youtu.be/LXw2Qn3wP0Y?t=23m7s)
+  - [Joseph Denman gives updates on the pricing schedule ](https://youtu.be/LXw2Qn3wP0Y?t=24m48s)
+  - [Greg and Mike update on work on LADL algorithm ](https://youtu.be/LXw2Qn3wP0Y?t=35m58s)
+  - [Conclusion: Greg reads some of the new whitepaper](https://youtu.be/LXw2Qn3wP0Y?t=49m43s)
 
 ## July 16, 2017 News
 
@@ -115,82 +115,51 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out
   - [RChain slack for your feedback](http://slack.rchain.coop/)
   - [RChain github organization](https://github.com/rchain)
 
-## July 12th RChain Community Debrief 33
+## July 12th - Community Debrief 33
   - [July 12th](https://www.youtube.com/watch?v=LaxIZQGa2oo)
-  - [ - Introduction: Berlin Updates](https://www.youtube.com/watch?v=BvqtEnTuAyI)
-  - [ - Technical Updates | Token contract is compiling!](https://youtu.be/BvqtEnTuAyI?t=2m50s)
-  - [ - Rholang.org](http://rholang.org/)
-  - [ - Ed's updates on the RChain Holdings company](https://youtu.be/BvqtEnTuAyI?t=7m22s)
-  - [ - Greg address Jim Whitescarver’s comments on Casper](https://youtu.be/BvqtEnTuAyI?t=12m21s)
-  - [ - Greg presents ideas around Casper Test Framework](https://youtu.be/BvqtEnTuAyI?t=17m52s)
+  - [Introduction: Berlin Updates](https://www.youtube.com/watch?v=BvqtEnTuAyI)
+  - [Technical Updates | Token contract is compiling!](https://youtu.be/BvqtEnTuAyI?t=2m50s)
+  - [Rholang.org](http://rholang.org/)
+  - [Ed's updates on the RChain Holdings company](https://youtu.be/BvqtEnTuAyI?t=7m22s)
+  - [Greg address Jim Whitescarver’s comments on Casper](https://youtu.be/BvqtEnTuAyI?t=12m21s)
+  - [Greg presents ideas around Casper Test Framework](https://youtu.be/BvqtEnTuAyI?t=17m52s)
 
   - [Out of Control](http://kk.org/mt-files/books-mt/ooc-mf.pdf)
   - [Kevin Kelly’s website](http://kk.org/)
   - [The Four Pillars of a Decentralized Society](https://www.youtube.com/watch?v=8oeiOeDq_Nc)
 
-## July 5th RChain Community Debrief 32
+## July 5th - Community Debrief 32
   - [July 5th](https://www.youtube.com/watch?v=Mw65KWF0nJA)
-  - [ - Introduction - Overview of Updates ](https://www.youtube.com/watch?v=9CrEyob_nD8&t=3s)
-  - [ - Kent's updates on the token.rho contract](https://youtu.be/9CrEyob_nD8?t=8m12s)
-  - [ - Joe's updates on the pricing model](https://youtu.be/9CrEyob_nD8?t=19m33s)
-  - [ - Mike's updates on the laddle algorithm papers](https://youtu.be/9CrEyob_nD8?t=25m51s)
-  - [ - Organizational updates continued](https://youtu.be/9CrEyob_nD8?t=32m51s)
-  - [ - Private sale discussion](https://youtu.be/9CrEyob_nD8?t=37m2s)
-  - [ - Dicussion around re-write systems and it's impact on platforms ](https://youtu.be/9CrEyob_nD8?t=43m44s)
-
-## July 2, 2017 News
-
-[RChain Newsletter | Happy International Cooperative Day](http://archive.sendpulse.com/shc4c/d1ccdafb/)
-
-### Intro to RChain at PencilWorks Co-work.
-
-  - [Pencil works Presentation](https://www.youtube.com/watch?v=KzhXqpKicYc)
-  - [- Beginning of Ed’s Presentation](https://youtu.be/QxTNb6m-dEA?t=5m43s)
-  - [- Brief history of web and decentralization trends](https://youtu.be/QxTNb6m-dEA?t=7m56s)
-  - [- What’s so exciting about blockchains?](https://youtu.be/QxTNb6m-dEA?t=13m24s)
-  - [- Problems with existing blockchains and RChain’s solutions](https://youtu.be/QxTNb6m-dEA?t=18m45s)
-  - [- RChain Holdings app portfolio and roadmap](https://youtu.be/QxTNb6m-dEA?t=29m37s)
-  - [- Q&A](https://youtu.be/QxTNb6m-dEA?t=46m20s)
-
-  - [RChain Holdings’ overview document](https://drive.google.com/file/d/0BySpLPycRwtNd2RyZU5xU01kdzg/view)
-  - [RChain’s Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
+  - [Introduction - Overview of Updates ](https://www.youtube.com/watch?v=9CrEyob_nD8&t=3s)
+  - [Kent's updates on the token.rho contract](https://youtu.be/9CrEyob_nD8?t=8m12s)
+  - [Joe's updates on the pricing model](https://youtu.be/9CrEyob_nD8?t=19m33s)
+  - [Mike's updates on the laddle algorithm papers](https://youtu.be/9CrEyob_nD8?t=25m51s)
+  - [Organizational updates continued](https://youtu.be/9CrEyob_nD8?t=32m51s)
+  - [Private sale discussion](https://youtu.be/9CrEyob_nD8?t=37m2s)
+  - [Dicussion around re-write systems and it's impact on platforms ](https://youtu.be/9CrEyob_nD8?t=43m44s)
 
 
-## June 15, 2017 News
+## May 31st - Community Debrief 27
 
-[RChain Newsletter for Mid-June](http://archive.sendpulse.com/shc4c/88e6cfdf/)
-
-''see below for instructions on how to convert more material from the remaining newsletters.''
-
-## June 1, 2017
-
-[RChain Newsletter | June 1st, 2017](http://archive.sendpulse.com/shc4c/ad465479/)
-
-## May 31st RChain Community Debrief 27
-
-  - [- Greg explains the RHOC financial summary](https://youtu.be/92BuiSA7WRo?t=5m15s)
+  - [Greg explains the RHOC financial summary](https://youtu.be/92BuiSA7WRo?t=5m15s)
   - [google doc link](https://docs.google.com/document/u/2/d/1lCVeO63E-WVosOnBIA2hH416Hs-Z0e1Av9eJWq-L20o/edit?usp=sharing)
-  - [- RHOC to REV is 1:1 - Discussion on “Abstraction” - Economic and Staking Tokens](https://youtu.be/92BuiSA7WRo?t=13m26s)
-  - [- HJ’s brief community update](https://youtu.be/92BuiSA7WRo?t=29m17s)
-  - [- Ed gives update on Trip to New York and The RChain Holdings Company](https://youtu.be/92BuiSA7WRo?t=33m22s)
-  - [- Greg gives technical updates](https://youtu.be/92BuiSA7WRo?t=37m14s)
-  - [- Kent gives demonstration Hello.world + Cell 1,2 and 3 compiling](https://youtu.be/92BuiSA7WRo?t=40m3s)
-  - [- Joseph Denman and Greg continue discussions related to the pricing schedule for RChain](https://youtu.be/92BuiSA7WRo?t=46m58s)
+  - [RHOC to REV is 1:1 - Discussion on “Abstraction” - Economic and Staking Tokens](https://youtu.be/92BuiSA7WRo?t=13m26s)
+  - [HJ’s brief community update](https://youtu.be/92BuiSA7WRo?t=29m17s)
+  - [Ed gives update on Trip to New York and The RChain Holdings Company](https://youtu.be/92BuiSA7WRo?t=33m22s)
+  - [Greg gives technical updates](https://youtu.be/92BuiSA7WRo?t=37m14s)
+  - [Kent gives demonstration Hello.world + Cell 1,2 and 3 compiling](https://youtu.be/92BuiSA7WRo?t=40m3s)
+  - [Joseph Denman and Greg continue discussions related to the pricing schedule for RChain](https://youtu.be/92BuiSA7WRo?t=46m58s)
 
-## May 24th RChain Community Debrief 26
+## May 24th - Community Debrief 26
 
-  - [- Rholang Compiler update - Hello World Compiled!](https://youtu.be/Y6BM9N794qs?t=1m32s)
+  - [Rholang Compiler update - Hello World Compiled!](https://youtu.be/Y6BM9N794qs?t=1m32s)
   - RChain can now work on the Rholang compiler while we are doing work on reimplementing the Rosette virtual machine.
   - The team completed BNCF representation of the byte code for the VMvirtual machine and assembler.
-  - [- Mike Stay demonstrates the bnfc implementation](https://www.youtube.com/watch?v=vAolH_3kh3Y)
-  - [- Joseph Denman gave updates on Automated Economic Quantification](https://youtu.be/Y6BM9N794qs?t=31m30s)
-  - [- Ed gives operational updates on the RChain Holdings company,](https://youtu.be/Y6BM9N794qs?t=45m48s)
+  - [Mike Stay demonstrates the bnfc implementation](https://www.youtube.com/watch?v=vAolH_3kh3Y)
+  - [Joseph Denman gave updates on Automated Economic Quantification](https://youtu.be/Y6BM9N794qs?t=31m30s)
+  - [Ed gives operational updates on the RChain Holdings company,](https://youtu.be/Y6BM9N794qs?t=45m48s)
   - Evan Jensen has extended his agreement as legal counsel and will now be the general counsel for RChain Cooperative as well as RChain Holdings.
-  - [- Greg closes](https://youtu.be/Y6BM9N794qs?t=49m23s)
-
-## May 15, 2017
-
-[RChain Updates: May 2017](http://archive.sendpulse.com/shc4c/57e0d378/)
+  - [Greg closes](https://youtu.be/Y6BM9N794qs?t=49m23s)
 
 ## More Information
   - [RChain Co-op](https://www.rchain.coop/)
