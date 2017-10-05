@@ -8,8 +8,8 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
  - [Introductions: Honey Harvest and Co-op updates](https://youtu.be/TaYdhxA8i4U)
  - [Greg new updates: Slack is for outward facing communications, and discord is for member communications](https://youtu.be/TaYdhxA8i4U?t=7m16s)
  - [Technical Updates:](https://youtu.be/TaYdhxA8i4U?t=22m48s)
-      - [Griff and Greg to schedule demo on database comparison] 
-      - [Kent is absent: Greg updates on Kent's work]
+      - Griff and Greg to schedule demo on database comparison
+      - Kent is absent: Greg updates on Kent's work
       - [Mike gives updates on VM](https://youtu.be/TaYdhxA8i4U?t=30m48s)
  - [Q&A](https://youtu.be/TaYdhxA8i4U?t=33m18s)
  - [Co-op membership meeting, governance cont'd](https://youtu.be/TaYdhxA8i4U?t=40m42s)
