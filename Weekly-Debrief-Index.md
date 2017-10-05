@@ -4,6 +4,14 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out about twice a month.
 
+## September 6th RChain Community Debrief 41
+[- Introduction: Ed and Greg give updates on the private sale](https://youtu.be/vKD4AjoUVxE)
+[- Slack is public-facing and Discord will be for members only](https://youtu.be/vKD4AjoUVxE?t=6m5s)
+[- Technical Discussions: Q&A on Namespaces and Channels](https://youtu.be/vKD4AjoUVxE?t=7m58s)
+[- Welcoming Giotto and RChain Use Case Discussion](https://youtu.be/vKD4AjoUVxE?t=31m35s)
+[- Chris-Kirkwood-Watts gives a demo of the comms layer](https://youtu.be/vKD4AjoUVxE?t=41m20s)
+  [- reference to Debrief 38 and Griff's storage layer demo](https://youtu.be/XsGpUDxDsvk?t=57m16s)
+
 ## September 2nd Newsletter
 
 [RChain Newsletter September 2nd | $5M on the First Day](http://archive.sendpulse.com/shc4c/dff64e42/)
