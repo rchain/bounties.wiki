@@ -2,7 +2,18 @@
 
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
-The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ace65e732/) comes out about twice a month.
+The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
+
+## September 13th
+ - [Introductions: Honey Harvest and Co-op updates](https://youtu.be/TaYdhxA8i4U)
+ - [Greg new updates: Slack is for outward facing communications, and discord is for member communications](https://youtu.be/TaYdhxA8i4U?t=7m16s)
+ - [Technical Updates:](https://youtu.be/TaYdhxA8i4U?t=22m48s)
+      - [Griff and Greg to schedule demo on database comparison] 
+      - [Kent is absent: Greg updates on Kent's work]
+      - [Mike gives updates on VM](https://youtu.be/TaYdhxA8i4U?t=30m48s)
+ - [Q&A](https://youtu.be/TaYdhxA8i4U?t=33m18s)
+ - [Co-op membership meeting, governance cont'd](https://youtu.be/TaYdhxA8i4U?t=40m42s)
+ - [Dive into LADL, distributive laws and algorithmic graph theory](https://youtu.be/TaYdhxA8i4U?t=43m49s)
 
 ## September 6th - Community Debrief 41
 - [Introduction: Ed and Greg give updates on the private sale](https://youtu.be/vKD4AjoUVxE)
