@@ -4,7 +4,23 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
-## September 13th
+
+## September 27th - Community Debrief 44
+ - [Introduction: Private Token Sale Update](https://www.youtube.com/watch?v=NhjFcEQVuYA&t=20s)
+ - [Hj gives member update](https://youtu.be/NhjFcEQVuYA?t=5m52s)
+ - [Open Q&A with discussion](https://youtu.be/NhjFcEQVuYA?t=9m26s)
+ - [Kenny gives update on the membership meeting](https://youtu.be/NhjFcEQVuYA?t=12m37s)
+ - [Social Ledger demo with Jim Whitescarver](https://youtu.be/NhjFcEQVuYA?t=20m33s)
+
+## September 20th - Community Debrief 43
+ - [Medha gives development updates in Greg’s absence](https://www.youtube.com/watch?v=yfh-5kEWbA0&t=2s)
+ - [Ed’s updates on the private sale and holdings company](https://youtu.be/yfh-5kEWbA0?t=4m10s)
+ - [Discussion around Identity](https://youtu.be/yfh-5kEWbA0?t=7m37s)
+ - [Membership updates from HJ, Kenny and Kit](https://youtu.be/yfh-5kEWbA0?t=12m59s)
+ - [Griff closes out with his research of the lighting database](https://youtu.be/yfh-5kEWbA0?t=38m45s)
+
+
+## September 13th - Community Debrief 42
  - [Introductions: Honey Harvest and Co-op updates](https://youtu.be/TaYdhxA8i4U)
  - [Greg new updates: Slack is for outward facing communications, and discord is for member communications](https://youtu.be/TaYdhxA8i4U?t=7m16s)
  - [Technical Updates:](https://youtu.be/TaYdhxA8i4U?t=22m48s)
