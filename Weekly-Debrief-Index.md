@@ -4,6 +4,28 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## October 11th - Community Debrief 46
+  - [Introduction: Evan and Greg gives updates on the membership meeting](https://youtu.be/6-rEd-jrwN0?t=1s)
+  - [Medha gives development updates demo next Wednesday](https://youtu.be/6-rEd-jrwN0?t=23m19s)
+  - [Greg follows up with further detaiils such as what will be in Mercury and Venus](https://youtu.be/6-rEd-jrwN0?t=26m51s)
+       - [Refer to Casper standup from last Monday](https://www.youtube.com/watch?v=msnw4k_Y8sE)
+  - [Greg details theory of graph theory and what RChain will be able to do through LADL](https://youtu.be/6-rEd-jrwN0?t=33m35s)
+  - [HJ gives update on member work](https://youtu.be/6-rEd-jrwN0?t=45m53s)
+  - [Greg follows up in regards to of consolidating of co-op assets](https://youtu.be/6-rEd-jrwN0?t=49m50s)
+  - [Mike Stay provides further development updates](https://youtu.be/6-rEd-jrwN0?t=52m52s)
+  - [Conclusion: Ed explains his focus on RChain Holdings moving forward](https://youtu.be/6-rEd-jrwN0?t=56m36s)
+
+
+## October 4th - Community Debrief 45
+  - [Introduction: Private sale is closed and Ed gives updates](https://youtu.be/3pBtUAIJebk?t=50s)
+  - [Greg jumps in about membership meeting - October 24th in Seattle](https://youtu.be/3pBtUAIJebk?t=6m38s)
+  - [Other updates including speaking engagements such as Devcon and RChain’s Dev retreat](https://youtu.be/3pBtUAIJebk?t=12m41s)
+  - [Greg elaborates on the new addition of Vlad Zamfir as a member of the board of directors.](https://youtu.be/3pBtUAIJebk?t=18m15s) 
+  - [Medha gives updates on the VM milestones and github repo.](https://youtu.be/3pBtUAIJebk?t=20m18s)
+  - [Joe gives updates on the cost model.](https://youtu.be/3pBtUAIJebk?t=30m27s) 
+  - [Ed introduces Rolland Waters](https://youtu.be/3pBtUAIJebk?t=46m55s) 
+  - [Greg closes with some technical updates including thoughts on Graph theory](https://youtu.be/3pBtUAIJebk?t=49m17s)
+
 
 ## September 27th - Community Debrief 44
  - [Introduction: Private Token Sale Update](https://www.youtube.com/watch?v=NhjFcEQVuYA&t=20s)
