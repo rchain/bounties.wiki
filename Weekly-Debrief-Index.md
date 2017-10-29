@@ -4,6 +4,40 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+
+## Annual RChain Cooperative Membership Meeting - October 24th, 2017
+- [Introduction from Kenny Rowe](https://youtu.be/CXA_LqsJaks?t=1s)
+- [Overview by Greg Meredith](https://youtu.be/CXA_LqsJaks?t=1m40s)
+- [Financial Summary by Lisa Rice](https://youtu.be/CXA_LqsJaks?t=2m40s)
+- [Technical Summary by Greg Meredith](https://youtu.be/CXA_LqsJaks?t=18m8s)
+- [Review and Discussion of the issues up for vote](https://youtu.be/CXA_LqsJaks?t=40m24s)
+      [1. Election of Directors](https://youtu.be/CXA_LqsJaks?t=41m52s)
+      [2. Proposal to set RHOC Circulation for 2018](https://youtu.be/CXA_LqsJaks?t=44m3s)
+      [3. Sale of RHOC to non-members](https://youtu.be/CXA_LqsJaks?t=50m46s)
+      [4. Proposal to lock up RHOCs until Conversion event](https://youtu.be/CXA_LqsJaks?t=54m21s)
+      [5. RHOC to REV Conversion](https://youtu.be/CXA_LqsJaks?t=56m17s)
+      [6. Proposal for Token “Air Drop”](https://youtu.be/CXA_LqsJaks?t=57m17s)
+      [7. Proposal for multiple staking tokens](7. Proposal for multiple staking tokens)
+
+## October 25th - Community Debrief 48
+- [Introduction: Annual Member Meeting update and discussion](https://www.youtube.com/watch?v=TuXK9ruQMnQ)
+- [Update on outreach and speaking engagements](https://youtu.be/TuXK9ruQMnQ?t=7m36s)
+- [Medha gives dev updates and introduces Dan as a new hire for Developer Advocacy](https://youtu.be/TuXK9ruQMnQ?t=11m36s)
+- [Greg M. reviews he and Vlad Zamfir’s talks on correct-by-construction methods](https://youtu.be/TuXK9ruQMnQ?t=15m23s)
+- [Greg M. and Mike Stay review latest on the LADL algorithm](https://youtu.be/TuXK9ruQMnQ?t=20m20s)
+- [Other Updates: Lisa is the new Treasurer, engaged with GreenKite and Resonate](https://youtu.be/TuXK9ruQMnQ?t=30m22s)
+- [Q&A: Casper and Membership](https://youtu.be/TuXK9ruQMnQ?t=39m31s)
+
+## October 18th - Community Debrief 47
+- [Introduction: Greg gives a reminder about general membership meeting and outlines member KYC options](https://www.youtube.com/watch?v=6YNaXO_OCds)
+- [Greg talks about outreach efforts](https://youtu.be/6YNaXO_OCds?t=400) 
+- [Medha gives a dev update ](https://youtu.be/6YNaXO_OCds?t=728)
+- [Rho-scala takes her first breath! Tim gives the demo](https://youtu.be/6YNaXO_OCds?t=859)
+- [Greg reviews demos given in the past few months ](https://youtu.be/6YNaXO_OCds?t=1168)
+- [Greg outlines the restructuring of the public communications channels](https://youtu.be/6YNaXO_OCds?t=1417)
+- [Greg gives Casper updates](https://youtu.be/6YNaXO_OCds?t=1887)
+
+
 ## October 11th - Community Debrief 46
   - [Introduction: Evan and Greg gives updates on the membership meeting](https://youtu.be/6-rEd-jrwN0?t=1s)
   - [Medha gives development updates demo next Wednesday](https://youtu.be/6-rEd-jrwN0?t=23m19s)
