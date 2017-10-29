@@ -11,13 +11,20 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 - [Financial Summary by Lisa Rice](https://youtu.be/CXA_LqsJaks?t=2m40s)
 - [Technical Summary by Greg Meredith](https://youtu.be/CXA_LqsJaks?t=18m8s)
 - [Review and Discussion of the issues up for vote](https://youtu.be/CXA_LqsJaks?t=40m24s)
+
       [1. Election of Directors](https://youtu.be/CXA_LqsJaks?t=41m52s)
+
       [2. Proposal to set RHOC Circulation for 2018](https://youtu.be/CXA_LqsJaks?t=44m3s)
+
       [3. Sale of RHOC to non-members](https://youtu.be/CXA_LqsJaks?t=50m46s)
+
       [4. Proposal to lock up RHOCs until Conversion event](https://youtu.be/CXA_LqsJaks?t=54m21s)
+
       [5. RHOC to REV Conversion](https://youtu.be/CXA_LqsJaks?t=56m17s)
+
       [6. Proposal for Token “Air Drop”](https://youtu.be/CXA_LqsJaks?t=57m17s)
-      [7. Proposal for multiple staking tokens](7. Proposal for multiple staking tokens)
+
+      [7. Proposal for multiple staking tokens](https://youtu.be/CXA_LqsJaks?t=1h5m32s)
 
 ## October 25th - Community Debrief 48
 - [Introduction: Annual Member Meeting update and discussion](https://www.youtube.com/watch?v=TuXK9ruQMnQ)
