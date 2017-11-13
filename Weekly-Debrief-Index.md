@@ -11,6 +11,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 - [Greg: Co-op business](https://youtu.be/4EllVZY68CY?t=9m22s)
 - [Group discussion on Cooperativism and Transparency](https://youtu.be/4EllVZY68CY)
 
+## Rholang implementation of the ERC20 Token Standard
 [Video of Kent demonstrating the Rholang implementation of the ERC20 Token standard](https://www.youtube.com/watch?v=5ejpYg1HKUM&t=40s)
 
 
