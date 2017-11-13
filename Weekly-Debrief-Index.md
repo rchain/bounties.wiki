@@ -4,6 +4,26 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## November 8th - Community Debrief 50 
+- [Greg Introduction:](https://www.youtube.com/watch?v=4EllVZY68CY)
+- [Medha gives developer updates](https://youtu.be/4EllVZY68CY?t=1m46s)
+- [Kenny asks about yellow paper-like specs](https://youtu.be/4EllVZY68CY?t=7m32s) 
+- [Greg: Co-op business](https://youtu.be/4EllVZY68CY?t=9m22s)
+- [Group discussion on Cooperativism and Transparency](https://youtu.be/4EllVZY68CY)
+
+## [Video of Kent demonstrating the Rholang implementation of the ERC20 Token standard](https://www.youtube.com/watch?v=5ejpYg1HKUM&t=40s)
+
+
+## November 1st - Community Debrief 49
+- [Intro | Devcon going well](https://www.youtube.com/watch?v=aSRhXMW51MQ&t=718s)
+- [Ed gives updates on RChain Holdings](https://youtu.be/aSRhXMW51MQ?t=2m23s)
+- [Lawrence describes experience at blockchain economic forum](https://youtu.be/aSRhXMW51MQ?t=4m58s)
+- [Patrick talks about RHOC cards and Meetup packages](https://youtu.be/aSRhXMW51MQ?t=7m13s)
+- [HJ asks about consultancy companies in the space](https://youtu.be/aSRhXMW51MQ?t=12m16s)
+- [Medha gives developer updates](https://youtu.be/aSRhXMW51MQ?t=15m10s)
+- [Welcome Eitan, Mathematician contracted to help with category theory work.](https://youtu.be/aSRhXMW51MQ?t=37m13s)
+- [Open discussion on Annual Meeting results](https://youtu.be/aSRhXMW51MQ?t=39m39s)
+
 
 ## Annual RChain Cooperative Membership Meeting - October 24th, 2017
 - [Introduction from Kenny Rowe](https://youtu.be/CXA_LqsJaks?t=1s)
