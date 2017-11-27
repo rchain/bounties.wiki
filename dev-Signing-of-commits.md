@@ -1,3 +1,5 @@
+''Note @lapin7 agreed it's OK to delete this page https://github.com/rchain/Members/issues/183#issuecomment-347288845''
+
 The commits in the branches: Rossette, Rholang, Rchain are not signed. There should be a "Verified" badge, like so:
 
 ![Verified commit](https://overflow.no/static/img/gpg-github.png)
