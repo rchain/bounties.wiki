@@ -1,5 +1,7 @@
 Welcome to the RChain Members wiki, a form of group memory.
 
+A lot of RChain collaboration is done by video conference. [[Weekly Debrief Index]] is a handy guide.
+
 [CONTRIBUTING.md](https://github.com/rchain/Members/blob/master/CONTRIBUTING.md) details how to become a member and participate in the bounty process.
 
 [[Learning RChain]] is fun!
