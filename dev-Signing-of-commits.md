@@ -1,4 +1,4 @@
-''Note @lapin7 agreed it's OK to delete this page https://github.com/rchain/Members/issues/183#issuecomment-347288845''
+_Note @lapin7 agreed it's OK to delete this page https://github.com/rchain/Members/issues/183#issuecomment-347288845_
 
 The commits in the branches: Rossette, Rholang, Rchain are not signed. There should be a "Verified" badge, like so:
 
