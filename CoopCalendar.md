@@ -1,4 +1,4 @@
-I set up a public (group) calendar for info@rchain.coop
+@lapin7 set up a public (group) calendar for info@rchain.coop
 
 While logged in to ZOHO you can access your calendars at:
 
