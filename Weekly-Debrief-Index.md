@@ -4,6 +4,26 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## November 22nd - Community Debrief 52
+
+- [Greg Introduction | Adam introduces himself](https://youtu.be/I6emvv9VANg?t=58s)
+- [Greg summarizes the developer retreat](https://youtu.be/I6emvv9VANg?t=2m43s)
+- [Medha gives development update](https://youtu.be/I6emvv9VANg?t=4m16s)
+- [Greg describes Co-op and Pyrofex relationship moving forward](https://youtu.be/I6emvv9VANg?t=6m29s)
+- [Member sentiments on the retreat](https://youtu.be/I6emvv9VANg?t=6m29s)
+- [Greg presents Rholang and Casper - “Algebraic Chainometry”](https://youtu.be/I6emvv9VANg?t=23m36s)
+
+
+## November 15th - Community Debrief 51
+
+- [Medha Introduction | Development updates from the retreat](https://www.youtube.com/watch?v=E49jUolqX3Y&t=231s)
+- [Greg gives more updates on development and the retreat](https://youtu.be/E49jUolqX3Y?t=4m33s)
+- [Dan and Vlad Zamfir present the latest on their Casper discussions](https://youtu.be/E49jUolqX3Y?t=6m50s)
+- [Ed and Lawrence briefly discuss business development](https://youtu.be/E49jUolqX3Y?t=13m45s)
+- [Greg and Ian discuss The Platform Cooperativism conference](https://youtu.be/E49jUolqX3Y?t=23m44s)
+- [Greg and Medha discuss community development](https://youtu.be/E49jUolqX3Y?t=29m7s)
+
+
 ## November 8th - Community Debrief 50 
 - [Greg Introduction:](https://www.youtube.com/watch?v=4EllVZY68CY)
 - [Medha gives developer updates](https://youtu.be/4EllVZY68CY?t=1m46s)
