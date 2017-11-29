@@ -1,3 +1,6 @@
+2017-11-29 >> @lapin7 thinks that this calendar in ZOHO is obsolete. There's a Google calendar in place. One can find that calender #calendar of Discord.
+
+
 @lapin7 set up a public (group) calendar for info@rchain.coop
 
 While logged in to ZOHO you can access your calendars at:
