@@ -4,6 +4,29 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## December 6th - Community Debrief 54
+
+- [Introduction | Medha gives development updates](https://youtu.be/RoGSIV4-3RU?t=2m35s)
+	- [Intro to Jeremey, DevOps](https://youtu.be/RoGSIV4-3RU?t=5m34s)
+- [Mike Stay presents Namespace documentation](https://youtu.be/RoGSIV4-3RU?t=9m7s)
+- [Greg discuss’ a demo of RChain with exchange developers](https://youtu.be/RoGSIV4-3RU?t=26m30s)
+- [John Culcer introduction to the team for platform.coop relations](https://youtu.be/RoGSIV4-3RU?t=40m24s)
+- [Board meeting highlights](https://youtu.be/RoGSIV4-3RU?t=44m16s)
+
+
+## November 29th - Community Debrief 53
+
+- [Greg Introduction | Business opportunities with resonate.io and more](https://youtu.be/TZrlafhHm0E?t=5s)
+- [Medha gives development updates](https://youtu.be/TZrlafhHm0E?t=10m2s)
+- [Michael Birch shares Casper simulation](https://youtu.be/TZrlafhHm0E?t=14m40s)
+     - [CBC Casper in Wiki](https://rchain.atlassian.net/wiki/spaces/CORE/pages/33832/Consensus)
+- [Mike Stay and Greg Discuss Namespaces](https://youtu.be/TZrlafhHm0E?t=24m11s)
+     - [Namespace in Wiki](https://rchain.atlassian.net/wiki/spaces/CORE/pages/33839/Namespaces)
+- [Greg gives more organization updates](https://youtu.be/TZrlafhHm0E?t=28m42s)
+- [Ed gives updates on RChain Holdings Inc.](https://youtu.be/TZrlafhHm0E?t=39m40s)
+- [The Blockchain Governance conference](https://youtu.be/TZrlafhHm0E?t=53m23s)
+
+
 ## November 22nd - Community Debrief 52
 
 - [Greg Introduction | Adam introduces himself](https://youtu.be/I6emvv9VANg?t=58s)
