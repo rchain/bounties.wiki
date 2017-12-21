@@ -4,7 +4,16 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
-## December 21st - Community Debrief 55
+## December 21st - Community Debrief 56
+- [Greg describes the attack on his phone and discord](https://youtu.be/1WVOIj8ZYcs?t=4m24s)
+- [Medha announces node.hello, rholang spec 0.2 and developer site release for January](https://youtu.be/1WVOIj8ZYcs?t=14m59s)
+     - [Chris demo of the first node release](https://youtu.be/1WVOIj8ZYcs?t=17m23s)
+- [Greg describes the board meeting in regards to offers for purchase](https://youtu.be/1WVOIj8ZYcs?t=31m)
+- [Other updates on Governance and Resonate dealing](https://youtu.be/1WVOIj8ZYcs?t=44m34s)
+- [Lisa explains the current financials](https://youtu.be/1WVOIj8ZYcs?t=51m15s)
+- [Greg closes the discussion talking about mathematics ](https://youtu.be/1WVOIj8ZYcs?t=58m58s)
+
+## December 13th - Community Debrief 55
  
 - [Greg Introduction: Just back from london](https://youtu.be/ZRUZ5HEgZLo?t=1m21s)
 - [Mike and Greg had convo on Rholang 0.2 Spec](https://youtu.be/ZRUZ5HEgZLo?t=5m11s)
