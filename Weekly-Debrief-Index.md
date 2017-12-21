@@ -4,6 +4,15 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## December 21st - Community Debrief 55
+ 
+- [Greg Introduction: Just back from london](https://youtu.be/ZRUZ5HEgZLo?t=1m21s)
+- [Mike and Greg had convo on Rholang 0.2 Spec](https://youtu.be/ZRUZ5HEgZLo?t=5m11s)
+- [Medha gives development update](https://youtu.be/ZRUZ5HEgZLo?t=5m46s)
+- [Discussions around offers to purchase RHOCs](https://youtu.be/ZRUZ5HEgZLo?t=8m56s)
+- [Discussion around RChain Ventures](https://youtu.be/ZRUZ5HEgZLo?t=19m44s)
+- [Lisa talks accounting and tax liabilities](https://youtu.be/ZRUZ5HEgZLo?t=37m5s)
+
 ## December 6th - Community Debrief 54
 
 - [Introduction | Medha gives development updates](https://youtu.be/RoGSIV4-3RU?t=2m35s)
