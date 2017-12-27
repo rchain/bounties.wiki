@@ -4,6 +4,24 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## December 27th - Community Debrief 57
+- [Intro: Greg discusses the update on the proposals to purchase RHOC](https://youtu.be/cnvfG2E-NaM)
+- [RChain to collaborate with plantoid project at Burning Man](https://youtu.be/cnvfG2E-NaM?t=8m27s)
+- [Update on RChain Ventures proposal](https://youtu.be/cnvfG2E-NaM?t=11m29s)
+- [Pyrofex to create Cryptofex: Developer Tools on RChain: Details](https://youtu.be/cnvfG2E-NaM?t=12m52s)
+- [Q&A For Nash Foster: CEO of Pyrofex](https://youtu.be/cnvfG2E-NaM?t=16m55s)
+     - How will Cryptofex affect RChain Development?
+     - How transparent will Pyrofex be in regards to Cryptofex information?
+     - Will there be open source components to what Pyrofex is delivering?
+- [Introduction to Daniel](https://youtu.be/cnvfG2E-NaM?t=27m) 
+- [Greg describes a blockchains beyond currency](https://youtu.be/cnvfG2E-NaM?t=28m46s)
+- [Further update around RChain Ventures & RChain Holdings](https://youtu.be/cnvfG2E-NaM?t=35m28s)
+- [Resonate has formalized a proposal for RChain music DApp ecosystem](https://youtu.be/cnvfG2E-NaM?t=42m19s)
+- [Q&A about Ventures and Proposals to purchase RHOCs](https://youtu.be/cnvfG2E-NaM?t=49m47s)
+- [Greg unveils how RChain has the future-proof architecture for the impending quantum computing revolution](https://youtu.be/cnvfG2E-NaM?t=1h8m15s)
+
+
+
 ## December 21st - Community Debrief 56
 - [Greg describes the attack on his phone and discord](https://youtu.be/1WVOIj8ZYcs?t=4m24s)
 - [Medha announces node.hello, rholang spec 0.2 and developer site release for January](https://youtu.be/1WVOIj8ZYcs?t=14m59s)
