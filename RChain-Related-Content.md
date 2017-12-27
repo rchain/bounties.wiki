@@ -1,5 +1,3 @@
-# RChain Related Content
-
 ## RChain Overview
 
 ### Documentation
