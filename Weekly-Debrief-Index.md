@@ -4,6 +4,18 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## January 3rd - Community Debrief 58
+ - [Intro: Greg gives update on Board Meeting](https://youtu.be/5m_GVcE2LXM)
+ - [Ed shares sentiments(and numbers) of year end sale](https://youtu.be/5m_GVcE2LXM?t=4m50s)
+ - [Medha gives development updates](https://youtu.be/5m_GVcE2LXM?t=8m45s)
+ - [Update on governance forum](https://youtu.be/5m_GVcE2LXM?t=13m44s)
+ - [Update on outreach to universities](https://youtu.be/5m_GVcE2LXM?t=14m43s)
+ - [RChain to spin out research group and update on plantoid project](https://youtu.be/5m_GVcE2LXM?t=16m10s)
+ - [Peter Harris describes resonate.io origins and RChain relationship](https://youtu.be/5m_GVcE2LXM?t=30m39s)
+ - [Mrinal makes two introductions](https://youtu.be/5m_GVcE2LXM?t=37m10s)
+ - [Michael B gives Casper Updates](https://youtu.be/5m_GVcE2LXM?t=41m)
+
+
 ## December 27th - Community Debrief 57
 - [Intro: Greg discusses the update on the proposals to purchase RHOC](https://youtu.be/cnvfG2E-NaM)
 - [RChain to collaborate with plantoid project at Burning Man](https://youtu.be/cnvfG2E-NaM?t=8m27s)
