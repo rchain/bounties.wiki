@@ -4,6 +4,18 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## January 10th - Community Debrief 59
+
+ - [Greg out this week: Medha gives development updates](https://youtu.be/Zeh2S1cW_hE)
+     - Sdk .1 to release in Feb.
+     - developer.rchain.coop to release alongside
+     - full roadmap coming soon
+ - [Update on RChain Holdings Inc.](https://youtu.be/Zeh2S1cW_hE?t=7m26s)
+     - Lawrence lerner is the new CEO!
+     - Fund Strategy outlined
+ - [Ian describes polling process in discord, with logo design as example](https://youtu.be/Zeh2S1cW_hE?t=21m36s)
+ - [Kenny and Lisa discuss co-op financials, reimbursements and taxes.](https://youtu.be/Zeh2S1cW_hE?t=27m50s)
+
 ## January 3rd - Community Debrief 58
  - [Intro: Greg gives update on Board Meeting](https://youtu.be/5m_GVcE2LXM)
  - [Ed shares sentiments(and numbers) of year end sale](https://youtu.be/5m_GVcE2LXM?t=4m50s)
