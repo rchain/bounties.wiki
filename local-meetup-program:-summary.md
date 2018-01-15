@@ -10,12 +10,14 @@
 2. RChain Activists wants to hand out information about RChain at an event
 
 **Prerequisites:**
+
 Venue
-Audience
-Computer
-Projector
-Knowledgeable presenter for RChain
+
 Meetup 10+ Audience [Example: RChain Seattle](https://www.meetup.com/Seattle-RChain-Meetup/)
+
+Computer and Projector
+
+Knowledgeable presenter for RChain(Confirm with Drivers)
 
 
 Drivers: @patrick727, @llerner
