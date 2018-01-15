@@ -9,7 +9,7 @@
 1. Someone wants to formally present RChain in front of an audience
 2. RChain Activists wants to hand out information about RChain at an event
 
-**Prerequisites: **
+**Prerequisites:**
 Venue
 Audience
 Computer
