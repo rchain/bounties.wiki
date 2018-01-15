@@ -1,4 +1,26 @@
-2017-11-29 >> @lapin7 thinks that this calendar in ZOHO is obsolete. There's a Google calendar in place. One can find that calender #calendar of Discord.
+**2018-01-15 >> **
+
+@patrick727 set up a dedicated email for multiple google calendars. 
+
+Only specific members have access to the email and its calendars. 
+
+If you wish to submit a meetup/event request send an email to events@rchain.coop with subject line "Event Request"
+
+**Calendar Public Links:** 
+
+[Meetup Groups](https://calendar.google.com/calendar/embed?src=rchaincalendars%40gmail.com&ctz=America%2FNew_York)
+
+[Code & Content](https://calendar.google.com/calendar/embed?src=h4vig2kqvcjt8sfmi1nlb4frj0%40group.calendar.google.com&ctz=America%2FNew_York)
+
+[Live streams](https://calendar.google.com/calendar/embed?src=roqsp9tr059365n9mok6iclsd0%40group.calendar.google.com&ctz=America%2FNew_York)
+
+[Special Events and Conferences](https://calendar.google.com/calendar/embed?src=lcj1vd9a7cb7v0m2u2j7qaib68%40group.calendar.google.com&ctz=America%2FNew_York)
+
+
+
+**2017-11-29 >> **
+
+@lapin7 thinks that this calendar in ZOHO is obsolete. There's a Google calendar in place. One can find that calender #calendar of Discord.
 
 
 @lapin7 set up a public (group) calendar for info@rchain.coop
