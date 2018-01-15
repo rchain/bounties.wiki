@@ -45,4 +45,4 @@ Total:
 150.00 reimbursement
 1250 RHOCs 
 
-
+for additional inquiries please contact events@rchain.coop
