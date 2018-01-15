@@ -6,6 +6,7 @@ Channel  | Moderator |   |   |   |  
 -- | -- | -- | -- | -- | --
 [Official Website RChain](https://www.rchain.coop/) | @patrick727   | @branko  |   |   |  
 [Member registration](https://member.rchain.coop/) | @leithaus | @n10n  |  |  |
+https://gitter.im/rchain/Releases | @nashef | | | |
 [Newsletter](https://docs.google.com/document/d/1sRez-kki99HWwP6XhoumYAko9U5QS79Brfp2PNYSkGY/edit#) | @patrick727   |   |   |   |  
 [Chinese RChain](https://rchain.site) | @Mervyn853   | @sportshark   |   |   |  
 [Draft new RChain](https://rchain.site) | @Rafkraft   |   |   |   |  
