@@ -1,4 +1,4 @@
-**2018-01-15 >> **
+**2018-01-15 >>**
 
 @patrick727 set up a dedicated email for multiple google calendars. 
 
@@ -18,7 +18,7 @@ If you wish to submit a meetup/event request send an email to events@rchain.coop
 
 
 
-**2017-11-29 >> **
+**2017-11-29 >>**
 
 @lapin7 thinks that this calendar in ZOHO is obsolete. There's a Google calendar in place. One can find that calender #calendar of Discord.
 
