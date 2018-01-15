@@ -1,0 +1,33 @@
+
+Channel  | Moderator |   |   |   |  
+-- | -- | -- | -- | -- | --
+[Official Website RChain](https://www.rchain.coop/) | @patrick727   | @branko  |   |   |  
+[Member registration](https://member.rchain.coop/) | @leithaus | @n10n  |  |  |
+[Newsletter](https://docs.google.com/document/d/1sRez-kki99HWwP6XhoumYAko9U5QS79Brfp2PNYSkGY/edit#) | @patrick727   |   |   |   |  
+[Chinese RChain](https://rchain.site) | @Mervyn853   | @sportshark   |   |   |  
+[Draft new RChain](https://rchain.site) | @Rafkraft   |   |   |   |  
+[Discord (Private)](https://discord.gg) | [Requires Membership](https://member.rchain.coop/)   | @drbloom   |   |   |  
+[Discord (Public)](https://discord.gg/fvY8qhx) |   |   |   |   |  
+[Slack](https://ourchain.slack.com/)  | (To be phased out and replaced by Private Discord)  |   |   |   | 
+[Github/members](https://github.com/rchain/Members/) | @lapin7 |   |   |   |  
+[Google groups](https://groups.google.com/forum/#!forum/rchain) | @lapin7 | @jimscarver |   |   | 
+[Telegram RChain Coop Chat Group](https://t.me/RChain_Official_Chat) | @kitblake |   |   |   |  
+[Telegram RChain Coop Announcements](https://t.me/RChain_Official) | @Mervyn853 |   |   |   |  
+[Telegram](@rchain_coop) | not moderated  |   |   |   |  
+[Telegram Invite Link](https://t.me/rchain_coop) | @Mervyn853  |   |   |   |  
+[Reddit](https://www.reddit.com/r/RChain_Official/ ) | @derek7272 | @entropee | @ojimadu | @Mervyn853 |  
+[Reddit Old](https://www.reddit.com/r/RChain/) |   |   |   | 
+[Bitcointalk](https://bitcointalk.org/index.php?topic=1747033.0) |   |   |   |   |  
+[Facebook Page](https://www.facebook.com/rchaincooperative/)| @derek7272  |   |   |   |  
+[Twitter](https://twitter.com/rchain_coop) |   |   |   |   |  
+[RChain Architecture Doc](http://rchain-architecture.readthedocs.io/) | @JosDenmark   |   |   |   |  
+[Comparison of Blockchains](http://rchain-architecture.readthedocs.io/en/latest/introduction/comparison-of-blockchains.html) |   |   |   |   |  
+[Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w) | PearsonMedia  |   |   |   |  
+[Medium](https://medium.com/rchain-cooperative) |   |   |   |   |  
+Finance |  @lrise  |   |   |   | 
+Development  |  @MParlikar  | @pyrocto   |   |   |  
+Marketing  | @patrick727   |   |   |   |  
+Organisation  | @kennyrowe   | @lapin7  |   |   |  
+
+
+_based on https://github.com/rchain/Members/issues/162#issuecomment-347180240_
