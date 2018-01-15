@@ -11,19 +11,19 @@ Channel  | Moderator |   |   |   |  
 [Slack](https://ourchain.slack.com/)  | (To be phased out and replaced by Private Discord)  |   |   |   | 
 [Github/members](https://github.com/rchain/Members/) | @lapin7 |   |   |   |  
 [Google groups](https://groups.google.com/forum/#!forum/rchain) | @lapin7 | @jimscarver |   |   | 
-[Telegram RChain Coop Chat Group](https://t.me/RChain_Official_Chat) | @kitblake |   |   |   |  
-[Telegram RChain Coop Announcements](https://t.me/RChain_Official) | @Mervyn853 |   |   |   |  
+[Telegram RChain Coop Chat Group](https://t.me/RChain_Official_Chat) | @kitblake | @ojimadu | @mervyn853  |   |  
+[Telegram RChain Coop Announcements](https://t.me/RChain_Official) | @Mervyn853 | @ojimadu | @kitblake |   |  
 [Telegram](@rchain_coop) | not moderated  |   |   |   |  
-[Telegram Invite Link](https://t.me/rchain_coop) | @Mervyn853  |   |   |   |  
+[Telegram Invite Link](https://t.me/rchain_coop) | @Mervyn853  | @ojimadu  | @kitblake  |   |  
 [Reddit](https://www.reddit.com/r/RChain_Official/ ) | @derek7272 | @entropee | @ojimadu | @Mervyn853 |  
-[Reddit Old](https://www.reddit.com/r/RChain/) |   |   |   | 
+[Reddit Old](https://www.reddit.com/r/RChain/) | @momchilov  | @patrick727  | @ojimadu  | @mervyn853 |
 [Bitcointalk](https://bitcointalk.org/index.php?topic=1747033.0) |   |   |   |   |  
-[Facebook Page](https://www.facebook.com/rchaincooperative/)| @derek7272  |   |   |   |  
-[Twitter](https://twitter.com/rchain_coop) |   |   |   |   |  
+[Facebook Page](https://www.facebook.com/rchaincooperative/)| @derek7272  | @patrick727  |   |   |  
+[Twitter](https://twitter.com/rchain_coop) | @patrick727  |   |   |   |  
 [RChain Architecture Doc](http://rchain-architecture.readthedocs.io/) | @JosDenmark   |   |   |   |  
 [Comparison of Blockchains](http://rchain-architecture.readthedocs.io/en/latest/introduction/comparison-of-blockchains.html) |   |   |   |   |  
 [Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w) | PearsonMedia  |   |   |   |  
-[Medium](https://medium.com/rchain-cooperative) |   |   |   |   |  
+[Medium](https://medium.com/rchain-cooperative) |  @patrick727 |   |   |   |  
 Finance |  @lrise  |   |   |   | 
 Development  |  @MParlikar  | @pyrocto   |   |   |  
 Marketing  | @patrick727   |   |   |   |  
