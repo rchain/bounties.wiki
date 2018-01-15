@@ -1,3 +1,6 @@
+Moderators are responsible for [Channel Etiquette & Guidelines][42].
+
+[42]: https://github.com/rchain/Members/issues/42
 
 Channel  | Moderator |   |   |   |  
 -- | -- | -- | -- | -- | --
@@ -20,14 +23,15 @@ Channel  | Moderator |   |   |   |  
 [Bitcointalk](https://bitcointalk.org/index.php?topic=1747033.0) |   |   |   |   |  
 [Facebook Page](https://www.facebook.com/rchaincooperative/)| @derek7272  | @patrick727  |   |   |  
 [Twitter](https://twitter.com/rchain_coop) | @patrick727  |   |   |   |  
-[RChain Architecture Doc](http://rchain-architecture.readthedocs.io/) | @JosDenmark   |   |   |   |  
-[Comparison of Blockchains](http://rchain-architecture.readthedocs.io/en/latest/introduction/comparison-of-blockchains.html) |   |   |   |   |  
 [Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w) | PearsonMedia  |   |   |   |  
 [Medium](https://medium.com/rchain-cooperative) |  @patrick727 |   |   |   |  
-Finance |  @lrise  |   |   |   | 
-Development  |  @MParlikar  | @pyrocto   |   |   |  
-Marketing  | @patrick727   |   |   |   |  
-Organisation  | @kennyrowe   | @lapin7  |   |   |  
+
+See also:
+
+Document  | Editor |
+-- | -- |
+[RChain Architecture Doc](http://rchain-architecture.readthedocs.io/) | @JosDenmark   |
+[Comparison of Blockchains](http://rchain-architecture.readthedocs.io/en/latest/introduction/comparison-of-blockchains.html) | ?  |
 
 
-_based on https://github.com/rchain/Members/issues/162#issuecomment-347180240_
+_based on [table in issue 162](https://github.com/rchain/Members/issues/162#issuecomment-347180240)_
