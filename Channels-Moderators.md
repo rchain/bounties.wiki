@@ -1,6 +1,6 @@
-Moderators are responsible for [Channel Etiquette & Guidelines][42].
+Moderators are responsible for [Channel Etiquette & Guidelines][guidelines].
 
-[42]: https://github.com/rchain/Members/issues/42
+[guidelines]: https://github.com/rchain/reference/blob/master/RChainSocialMediaEtiquetteGuidelines.md
 
 Channel  | Moderator |   |   |   |  
 -- | -- | -- | -- | -- | --
