@@ -1,12 +1,11 @@
-Moderators are responsible for [Channel Etiquette & Guidelines][guidelines].
+Moderators are responsible for [Channel Etiquette & Guidelines][42].
 
-[guidelines]: https://github.com/rchain/reference/blob/master/RChainSocialMediaEtiquetteGuidelines.md
+[42]: https://github.com/rchain/Members/issues/42
 
 Channel  | Moderator |   |   |   |  
 -- | -- | -- | -- | -- | --
 [Official Website RChain](https://www.rchain.coop/) | @patrick727   | @branko  |   |   |  
 [Member registration](https://member.rchain.coop/) | @leithaus | @n10n  |  |  |
-https://gitter.im/rchain/Releases | @nashef | | | |
 [Newsletter](https://docs.google.com/document/d/1sRez-kki99HWwP6XhoumYAko9U5QS79Brfp2PNYSkGY/edit#) | @patrick727   |   |   |   |  
 [Chinese RChain](https://rchain.site) | @Mervyn853   | @sportshark   |   |   |  
 [Draft new RChain](https://rchain.site) | @Rafkraft   |   |   |   |  
@@ -17,7 +16,7 @@ https://gitter.im/rchain/Releases | @nashef | | | |
 [Google groups](https://groups.google.com/forum/#!forum/rchain) | @lapin7 | @jimscarver |   |   | 
 [Telegram RChain Coop Chat Group](https://t.me/RChain_Official_Chat) | @kitblake | @ojimadu | @mervyn853  |   |  
 [Telegram RChain Coop Announcements](https://t.me/RChain_Official) | @Mervyn853 | @ojimadu | @kitblake |   |  
-[Telegram](@rchain_coop) | not moderated  |   |   |   |  
+[Telegram](@rchain_coop) | @ojimadu  | @mervyn853  | @kitblake  |   |  
 [Telegram Invite Link](https://t.me/rchain_coop) | @Mervyn853  | @ojimadu  | @kitblake  |   |  
 [Reddit](https://www.reddit.com/r/RChain_Official/ ) | @derek7272 | @entropee | @ojimadu | @Mervyn853 |  
 [Reddit Old](https://www.reddit.com/r/RChain/) | @momchilov  | @patrick727  | @ojimadu  | @mervyn853 |
