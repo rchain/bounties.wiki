@@ -6,7 +6,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 
 ## January 10th - Community Debrief 59
 
- - [Greg out this week: Medha gives development updates](https://youtu.be/Zeh2S1cW_hE)
+ - [Greg out this week: Medha gives development updates](https://youtu.be/Zeh2S1cW_hE?t=18s)
      - Sdk .1 to release in Feb.
      - developer.rchain.coop to release alongside
      - full roadmap coming soon
