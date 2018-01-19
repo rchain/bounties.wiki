@@ -1,4 +1,4 @@
-In the [Feb 1 2017 board meeting][0201], the board resolved to establish the following standing committees, per section 16 of the [bylaws][].
+In the [Feb 1, 2017 board meeting][0201], the board resolved to establish the following standing committees, per section 16 of the [bylaws][].
 
  - Executive Committee
  - Audit and Finance Committee
@@ -15,11 +15,16 @@ The role of the Executive Committee is to implement the Board's fiduciary, strat
 
 Identification and selection of directors, officers, and other important roles in the Cooperative, subject to Board approval. Oversee selection of Executive Committee general membership.
 
-See also: [issue 229 on Nomination and Governance Committee records](https://github.com/rchain/Members/issues/229), [issues labeled Governance](https://github.com/rchain/Members/issues?q=is%3Aissue+committee+label%3AGovernance).
+See also:
+  - [#229 on Nomination and Governance Committee records](https://github.com/rchain/Members/issues/229)
+  - [Governance issues](https://github.com/rchain/Members/issues?q=is%3Aissue+committee+label%3AGovernance).
 
 ## Compensation Committee
 
 Draft and negotiate compensation packages for directors, officers, and other important roles in the Cooperative. The compensation committee is solely responsible for director compensation. All other compensation packages are subject to Board approval (i.e. officers, other roles).
+
+See also:
+ - [Compensation Committee issues](https://github.com/rchain/Members/issues?q=is%3Aissue+committee+label%3A%22Compensation+Committee%22)
 
 [0201]: https://github.com/dckc/board/blob/master/20170201BOD-Meeting%20Minutes.pdf
 [bylaws]: https://github.com/dckc/board/blob/master/Revised%20Bylaws%20(8-28-17).docx.pdf
