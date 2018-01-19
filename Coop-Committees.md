@@ -11,6 +11,10 @@ Meeting descriptions were [elaborated by Kenny Rowe][23] in preparation for the 
 
 The role of the Executive Committee is to implement the Board's fiduciary, strategic, and generative plans, policies, and decisions consistent with the Cooperative's vision, mission, and guiding principles.
 
+See also:
+  - [Executive Committee project cards](https://github.com/rchain/Members/projects/6)
+    - [proposal to phase out committee project cards in favor of labels](https://github.com/rchain/Members/issues/105#issuecomment-357788709)
+
 ## Nominating and Governance Committee
 
 Identification and selection of directors, officers, and other important roles in the Cooperative, subject to Board approval. Oversee selection of Executive Committee general membership.
