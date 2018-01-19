@@ -15,7 +15,7 @@ The role of the Executive Committee is to implement the Board's fiduciary, strat
 
 Identification and selection of directors, officers, and other important roles in the Cooperative, subject to Board approval. Oversee selection of Executive Committee general membership.
 
-See also: [issue 229 on Nomination and Governance Committee records](https://github.com/rchain/Members/issues/229).
+See also: [issue 229 on Nomination and Governance Committee records](https://github.com/rchain/Members/issues/229), [issues labeled Governance](https://github.com/rchain/Members/issues?q=is%3Aissue+committee+label%3AGovernance).
 
 ## Compensation Committee
 
