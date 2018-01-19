@@ -17,6 +17,7 @@ Identification and selection of directors, officers, and other important roles i
 
 See also:
   - [#229 on Nomination and Governance Committee records](https://github.com/rchain/Members/issues/229)
+  - [Governance Committee project cards](https://github.com/rchain/Members/projects/7)
   - [Governance issues](https://github.com/rchain/Members/issues?q=is%3Aissue+committee+label%3AGovernance).
 
 ## Compensation Committee
