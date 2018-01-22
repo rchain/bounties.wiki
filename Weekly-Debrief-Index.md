@@ -13,7 +13,6 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
       - Governance forum agenda & travel
  - [Evan gives update on DFI inquiry](https://youtu.be/LzLkc6ihLmQ?t=28m3s)
  - [Kenny gives updates on how price to be determined in RHOC for contractors](https://youtu.be/LzLkc6ihLmQ?t=33m10s)
-      - Member suggested 7 day weighted moving address]()
  - [Greg talks about third pitch to RChain Ventures about resonate](https://youtu.be/LzLkc6ihLmQ?t=35m20s)
  - [Community Update with Q&A](https://youtu.be/LzLkc6ihLmQ?t=38m6s)
  - [Rho-calculus brain candy](https://youtu.be/LzLkc6ihLmQ?t=49m12s)
