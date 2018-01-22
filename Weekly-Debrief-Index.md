@@ -4,6 +4,21 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## January 17th - Community Debrief 60
+
+ - [Intro - Medha gives development update with Q&A](https://youtu.be/LzLkc6ihLmQ?t=1s)
+ - [Lawrence gives updates related to RChain Holdings](https://youtu.be/LzLkc6ihLmQ?t=12m)
+ - [Greg gives more organizational updates](https://youtu.be/LzLkc6ihLmQ?t=15m16s)
+      - Pyrofex deal to be signed
+      - Governance forum agenda & travel
+ - [Evan gives update on DFI inquiry](https://youtu.be/LzLkc6ihLmQ?t=28m3s)
+ - [Kenny gives updates on how price to be determined in RHOC for contractors](https://youtu.be/LzLkc6ihLmQ?t=33m10s)
+      - Member suggested 7 day weighted moving address]()
+ - [Greg talks about third pitch to RChain Ventures about resonate](https://youtu.be/LzLkc6ihLmQ?t=35m20s)
+ - [Community Update with Q&A](https://youtu.be/LzLkc6ihLmQ?t=38m6s)
+ - [Rho-calculus brain candy](https://youtu.be/LzLkc6ihLmQ?t=49m12s)
+
+
 ## January 10th - Community Debrief 59
 
  - [Greg out this week: Medha gives development updates](https://youtu.be/Zeh2S1cW_hE?t=18s)
