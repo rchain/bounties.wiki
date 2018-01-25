@@ -4,6 +4,23 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## January 24th - Community Debrief 61
+
+ - [Pyrofex deal has been closed, Ventures deal is almost closed, Governance Forum updates](https://www.youtube.com/watch?v=vO-vunmEG-4#t=39s)
+ - [Medha Parlikar talks SDK0.1 release delay, developer.rchain.coop site, compiler road map, and communications API draft](https://www.youtube.com/watch?v=vO-vunmEG-4#t=7m22s)
+     - How will opcode pricing be worked out according to computation cost?
+     - Will prices be fixed or movable?
+ - [Greg M: Pyrofex makes RBL code available to test right now, estimate on going from 32-bit to 64-bit](https://www.youtube.com/watch?v=vO-vunmEG-4#t=20m12s)
+ - [Russia trip updates and Q&A](https://www.youtube.com/watch?v=vO-vunmEG-4#t=22m40s)
+     - Could they use RChain for interoperability?
+     - 32-bit to 64-bit plan?
+     - Heterogeneity for RChain either over time or cross-chain?
+ - [RChain will start a research group headed by Mike Stay](https://www.youtube.com/watch?v=vO-vunmEG-4#t=30m40s)
+ - [Lawrence Lerner: Updates from San Francisco meetup, Blockchain Brad YouTube interview](https://www.youtube.com/watch?v=vO-vunmEG-4#t=35m55s)
+ - [Greg Heuss: Getting close to Resonate, talking to groups in all different fields](https://www.youtube.com/watch?v=vO-vunmEG-4#t=38m16s)
+ - [Greg M: board meeting 1/25, assistance available for Governance Forum travel, RChain office building proposition](https://www.youtube.com/watch?v=vO-vunmEG-4#t=40m8s)
+ - [More Governance Forum updates](https://www.youtube.com/watch?v=vO-vunmEG-4#t=47m20s)
+
 ## January 17th - Community Debrief 60
 
  - [Intro - Medha gives development update with Q&A](https://youtu.be/LzLkc6ihLmQ?t=1s)
