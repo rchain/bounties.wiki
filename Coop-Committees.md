@@ -7,7 +7,7 @@ In the [Feb 1, 2017 board meeting][0201], the board resolved to establish the fo
  - Nominating and Governance Committee
  - Compensation Committee
 
-Meeting descriptions were [elaborated by Kenny Rowe][23] in preparation for the [Oct 2017 annual membership meeting][ann]:
+Committee descriptions were [elaborated by Kenny Rowe][23] in preparation for the [Oct 2017 annual membership meeting][ann]:
 
 ## Executive Committee
 
