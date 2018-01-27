@@ -1,4 +1,4 @@
-Welcome to the RChain Members wiki, a form of group memory.
+Welcome to the RChain Active Members (RAM) wiki, a form of group memory.
 
 A lot of RChain collaboration is done by video conference. [[Weekly Debrief Index]] is a handy guide.
 
