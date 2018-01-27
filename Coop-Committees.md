@@ -13,6 +13,7 @@ Committee descriptions were [elaborated by Kenny Rowe][23] in preparation for th
 The role of the Executive Committee is to implement the Board's fiduciary, strategic, and generative plans, policies, and decisions consistent with the Cooperative's vision, mission, and guiding principles.
 
 See also:
+  - [DRAFT RChain Executive Committee Charter](https://docs.google.com/document/d/13xptQmklAkOsDwu4tOMgUrrrfvDJJCn9bZLVn2ANkJI/edit?usp=sharing)
   - [Executive Committee project cards](https://github.com/rchain/Members/projects/6)
     - [proposal to phase out committee project cards in favor of labels](https://github.com/rchain/Members/issues/105#issuecomment-357788709)
 
