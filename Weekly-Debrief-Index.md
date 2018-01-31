@@ -4,6 +4,19 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## January 31st - Community Debrief 62
+
+ - [Medha gives development updates](https://www.youtube.com/watch?v=E3N4foH5-l8#t=48s)
+ - [Greg gets on call - keyboard solo & the lykke exchange](https://www.youtube.com/watch?v=E3N4foH5-l8#t=14m4s)
+ - [Lawrence gives updates on RChain Holdings Inc.](https://www.youtube.com/watch?v=E3N4foH5-l8#t=20m50s)
+ - [Greg picks back up - from San Fransisco to China](https://www.youtube.com/watch?v=E3N4foH5-l8#t=23m52s)
+ - [Chantel update from activist community](https://www.youtube.com/watch?v=E3N4foH5-l8#t=26m34s)
+ - [Ed on building products around identity](https://www.youtube.com/watch?v=E3N4foH5-l8#t=32m27s)
+ - [Mike question on mycellia](https://www.youtube.com/watch?v=E3N4foH5-l8#t=34m47s)
+ - [Kenny on board meeting and RHOC price evaluation](https://www.youtube.com/watch?v=E3N4foH5-l8#t=37m29s)
+ - [HJ on Blockchain Brad interview translation (take 2)](https://www.youtube.com/watch?v=E3N4foH5-l8#t=39m46s)
+ - [Kitblake talks logo & voting systems](https://www.youtube.com/watch?v=E3N4foH5-l8#t=41m27s)
+
 ## January 24th - Community Debrief 61
 
  - [Pyrofex deal has been closed, Ventures deal is almost closed, Governance Forum updates](https://www.youtube.com/watch?v=vO-vunmEG-4#t=39s)
