@@ -1,3 +1,15 @@
+The purposes [[RChain]] are to operate successfully a decentralized, public compute platform and to produce products and services to enable others to build and use applications for decentralized computation.
+
+In Aug 2017, the [[RChain]] Cooperative president, Greg Meredith, dedicated funds to a distributed budget and reward system for working together for this purpose. We call the participants **RAMs**: RChain Active Members.
+
+We consider it fair if the value you provide towards our goal is proportional to the value you receive. All decision making is transparent and decentralised. Every RAM is free to…
+
+  - Create new tasks (represented as [issues]([https://github.com/rchain/Members/issues) in github) that they think will contribute towards achieving the goal.
+  - Vote on budgets for task issues — this values how much solving that issue will contribute towards the goal.
+  - Vote on what portion of the budget should be rewarded to each person that worked on executing the task issue.
+
+See [CONTRIBUTING](https://github.com/rchain/Members/blob/master/CONTRIBUTING.md) for details of the process for voting etc.
+
 Some important things that new [[RChain]] Active Members (RAMs) should be aware of:
 
  - **Be a self-starter**  ::  because there is no boss, nobody is going to tell you what to do. Being a RAM is much more like being an _entrepreneur_ than it is like being a _employee_.
