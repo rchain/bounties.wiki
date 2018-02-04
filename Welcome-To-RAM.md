@@ -1,4 +1,4 @@
-The purposes [[RChain]] are to operate successfully a decentralized, public compute platform and to produce products and services to enable others to build and use applications for decentralized computation.
+The purposes of [[RChain]] are to operate successfully a decentralized, public compute platform and to produce products and services to enable others to build and use applications for decentralized computation.
 
 In Aug 2017, the [[RChain]] Cooperative president, Greg Meredith, dedicated funds to a distributed budget and reward system for working together for this purpose. We call the participants **RAMs**: RChain Active Members.
 
