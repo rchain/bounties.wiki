@@ -10,7 +10,7 @@ We consider it fair if the value you provide towards our goal is proportional to
 
 See [CONTRIBUTING](https://github.com/rchain/Members/blob/master/CONTRIBUTING.md) for details of the process for voting etc.
 
-Some important things that new [[RChain]] Active Members (RAMs) should be aware of:
+Some important things that new RAMs should be aware of:
 
  - **Be a self-starter**  ::  because there is no boss, nobody is going to tell you what to do. Being a RAM is much more like being an _entrepreneur_ than it is like being a _employee_.
    - **todo**: _advice on finding a mentor; cf. onboarding #253_
