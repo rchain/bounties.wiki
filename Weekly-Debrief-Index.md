@@ -4,6 +4,28 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## February 7th - Community Debrief 63 
+
+- [Greg intro - Medha gives technical updates](https://youtu.be/wSFXjfFhMFE?t=1m5s)
+     - 43 downloads of SDK from docker hub
+     - 1100+ unique visitors to developer.rchain.coop
+     - forum.rchain.coop launched and looking for moderators
+     - Want VM to run hello.world.rho
+     - Code coverage in place
+     - Team working on simplifying bill process to use single sbt 
+     - Get to the place to deploy a single RChain package
+     - Q&A about hello world contract
+- [Conversation around VM](https://youtu.be/wSFXjfFhMFE?t=9m46s)
+- [Lawrence Lerner gives Holdings](https://youtu.be/wSFXjfFhMFE?t=17m18s)
+- [Greg Huess gives updates on Reflective Ventures](https://youtu.be/wSFXjfFhMFE?t=21m22s)
+- [Greg Meredith continues with co-op updates](https://youtu.be/wSFXjfFhMFE?t=27m36s)
+     - Office space that invites digital nomads
+     - More then just one espresso machine - la marcozzo dialogue 
+- [Governance forum updates](https://youtu.be/wSFXjfFhMFE?t=33m40s)
+- [Welcome letter for the governance forum](https://youtu.be/wSFXjfFhMFE?t=42m4s)
+- [RAM(RChain Activist Members) updates](https://youtu.be/wSFXjfFhMFE?t=56m57s)
+
+
 ## January 31st - Community Debrief 62
 
  - [Medha gives development updates](https://www.youtube.com/watch?v=E3N4foH5-l8#t=48s)
