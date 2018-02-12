@@ -26,3 +26,4 @@ Some important things that new RAMs should be aware of:
   - What is [[RChain]]?
     - [[RChain]] is an emerging platform for scalable blockchain applications
     - [[RChain]] is a Cooperative
+  - [[RChain Organization]]
