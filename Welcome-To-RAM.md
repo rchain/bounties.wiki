@@ -6,7 +6,7 @@ In Aug 2017, the RChain Cooperative president, [[Greg Meredith]], dedicated fund
 
 We consider it fair if the value you provide towards our goal is proportional to the value you receive. All decision making is transparent and decentralised. Every RAM is free to…
 
-  - Create new tasks (represented as [issues]([https://github.com/rchain/Members/issues) in github) that they think will contribute towards achieving the goal.
+  - Create new tasks (represented as [issues](https://github.com/rchain/Members/issues) in github) that they think will contribute towards achieving the goal.
   - Vote on budgets for task issues — this values how much solving that issue will contribute towards the goal.
   - Vote on what portion of the budget should be rewarded to each person that worked on executing the task issue.
 
