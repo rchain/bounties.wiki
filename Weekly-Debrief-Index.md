@@ -4,6 +4,19 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## February 14th - Community Debrief 64
+
+- [Technical Update from Medha](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=1m43s)
+- [RChain State Update from Kent](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=13m23s)
+- [Lawrence’s RChain Holdings (Pythia) Update](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=31m27s)
+- [Greg H. Update](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=33m15s)
+- [Kenny Rowe talks about nature of Community Hangouts](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=38m48s)
+- [Greg M suggests 2 more regular “rhythmic” events for RChain](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=41m53s)
+- [Governance Forum Updates](https://www.youtube.com/watch?v=bSwtxlZlxQs#r=44m33s)
+- [Lykke, CoinMe, and Cumberland Mining co. Agreements; RHOC will not be listed](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=49m51s)
+- [Misc discussion: Bitmessage bug, 4 or 5 C’s](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=57m55s)
+- [Chantal’s Active Members Updates](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=1h48s)
+
 ## February 7th - Community Debrief 63 
 
 - [Greg intro - Medha gives technical updates](https://youtu.be/wSFXjfFhMFE?t=1m5s)
