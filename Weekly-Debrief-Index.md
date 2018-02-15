@@ -45,7 +45,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
  - [Greg gets on call - keyboard solo & the lykke exchange](https://www.youtube.com/watch?v=E3N4foH5-l8#t=14m4s)
  - [Lawrence gives updates on RChain Holdings Inc.](https://www.youtube.com/watch?v=E3N4foH5-l8#t=20m50s)
  - [Greg picks back up - from San Fransisco to China](https://www.youtube.com/watch?v=E3N4foH5-l8#t=23m52s)
- - [Chantel update from activist community](https://www.youtube.com/watch?v=E3N4foH5-l8#t=26m34s)
+ - [Chantal update from activist community](https://www.youtube.com/watch?v=E3N4foH5-l8#t=26m34s)
  - [Ed on building products around identity](https://www.youtube.com/watch?v=E3N4foH5-l8#t=32m27s)
  - [Mike question on mycellia](https://www.youtube.com/watch?v=E3N4foH5-l8#t=34m47s)
  - [Kenny on board meeting and RHOC price evaluation](https://www.youtube.com/watch?v=E3N4foH5-l8#t=37m29s)
