@@ -1,6 +1,4 @@
-The purposes of [[RChain]] are to operate successfully a decentralized, public compute platform and to produce products and services to enable others to build and use applications for decentralized computation.
-
-In Aug 2017, the RChain Cooperative president, [[Greg Meredith]], dedicated funds to a distributed budget and reward system for working together. We call the participants **RAMs**: RChain Active Members (_for now; see [#267](https://github.com/rchain/Members/issues/267) about renaming_). The rewards are intended to
+In Aug 2017, the [[RChain]] Cooperative president, [[Greg Meredith]], dedicated funds to a distributed budget and reward system for working together. We call the participants **RAMs**: RChain Active Members (_for now; see [#267](https://github.com/rchain/Members/issues/267) about renaming_). The rewards are intended to
   1. build a thriving open source developer community
   2. involve the creative community in telling the RChain story
 
@@ -19,7 +17,9 @@ Some important things that new RAMs should be aware of:
  - **Think for yourself**  ::  The coop works together like a swarm of insects does... but we need to avoid _herd-thinking_. We rely on independent thinking, and speaking up when you think we’re going the wrong direction. Independent thought makes the coop stronger. 
  - **Get things Done**  ::  We value the guy that steps up and _executes_. Having opinions is easy, but doing the work is hard. 
  - **Morals matter**  ::  The crypto space is a wild-west landscape, where it’s our own job to figure out our moral standards, and stick to them. We believe in transparency, openness, and fairness. But it’s ultimately up to our members to create and _guard_ those values. 
- - **Be nice to each other**  ::  Most of our work happens online, distributed, remote. Be nice to each other, and easy to forgive. Even if you disagree, remember that we’re all working towards the same goal:
+ - **Be nice to each other**  ::  Most of our work happens online, distributed, remote. Be nice to each other, and easy to forgive. Even if you disagree, remember that we’re all working towards the same goal.
+
+Please briefly [introduce yourself](https://goo.gl/ffWXzD).
 
 ### Nearby
 
