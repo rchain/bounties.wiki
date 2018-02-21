@@ -10,8 +10,7 @@ https://gitter.im/rchain/Releases | @MParlikar | @nashef | | |
 [Newsletter](https://docs.google.com/document/d/1sRez-kki99HWwP6XhoumYAko9U5QS79Brfp2PNYSkGY/edit#) | @patrick727   |   |   |   |  
 [Chinese RChain](https://rchain.site) | @Mervyn853   | @sportshark   |   |   |  
 [Draft new RChain](https://rchain.site) | @Rafkraft   |   |   |   |  
-[Discord (Private)](https://discord.gg) | [Requires Membership](https://member.rchain.coop/)   | @drbloom   |   |   |  
-[Discord (Public)](https://discord.gg/fvY8qhx) |   |   |   |   |  
+[Discord](https://discord.gg/fvY8qhx) | @drbloom  |   |   |   |  
 [Slack](https://ourchain.slack.com/)  | (To be phased out and replaced by Private Discord)  |   |   |   | 
 [Github/members](https://github.com/rchain/Members/) | @lapin7 |   |   |   |  
 [Google groups](https://groups.google.com/forum/#!forum/rchain) | @lapin7 | @jimscarver |   |   | 
