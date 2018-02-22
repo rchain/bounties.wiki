@@ -14,7 +14,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 - [Ed Gives Pythia Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=32m20s)
 - [Greg H gives Reflective updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=34m40s)
 - [Greg M Continues with Organizational Updates + Q&A](https://www.youtube.com/watch?v=ROOqqISPV40#t=40m15s)
-- [Mrinal M talk Blockstack](https://www.youtube.com/watch?v=ROOqqISPV40#t=52m8s)
+- [Mrinal M talks Blockstack](https://www.youtube.com/watch?v=ROOqqISPV40#t=52m8s)
 - [Patrick on new Communications & Onboarding working group](https://www.youtube.com/watch?v=ROOqqISPV40#t=55m)
 - [April Developer Conference](https://www.youtube.com/watch?v=ROOqqISPV40#t=58m22s)
 
