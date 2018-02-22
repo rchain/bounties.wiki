@@ -1,4 +1,4 @@
-Greg is the President of The RChain Cooperative. Previously he has worked as Principal Architect of Microsoft's BizTalk Process Orchestration, Principal Architect of Microsoft's Highwire offering.
+Greg is the President of The [[RChain]] Cooperative. Previously he has worked as Principal Architect of Microsoft's BizTalk Process Orchestration, Principal Architect of Microsoft's Highwire offering.
 
 He hosts a [[Weekly Debrief|Weekly Debrief Index]] by video.
 
