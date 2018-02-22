@@ -6,7 +6,7 @@ RChain is a Cooperative.
 
 > The purposes of the RChain Cooperative (“RChain”) are to operate successfully a decentralized, public compute platform and to produce products and services to enable others to build and use applications for decentralized computation -- [RChain Cooperative Bylaws](https://github.com/dckc/board/blob/master/Revised%20Bylaws%20(8-28-17).docx.pdf) Aug 28, 2017
 
-See [RChain Cooperative FAQ](https://github.com/rchain/reference/blob/master/faq.md)
+See also [[RChain Organization]], [RChain Cooperative FAQ](https://github.com/rchain/reference/blob/master/faq.md)
 
 ## RChain Platform Architecture
 
