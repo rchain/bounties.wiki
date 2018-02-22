@@ -4,6 +4,20 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## February 21st - Community Debrief 65
+
+- [Medha Gives Development Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=2m)  
+      - Chris talks about forward & backward compatibility for API
+- [Greg talks about Lykke, University Tours, and Offices in Berlin](https://www.youtube.com/watch?v=ROOqqISPV40#t=17m40s)
+- [Kenny Gives some Organizational Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=21m55s)
+- [Greg Updates on La Marzocco & other deals](https://www.youtube.com/watch?v=ROOqqISPV40#t=24m37s)
+- [Ed Gives Pythia Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=32m20s)
+- [Greg H gives Reflective updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=34m40s)
+- [Greg Continues with Organizational Updates + Q&A](https://www.youtube.com/watch?v=ROOqqISPV40#t=40m15s)
+- [Mrinal M talk Blockstack](https://www.youtube.com/watch?v=ROOqqISPV40#t=52m8s)
+- [Patrick on new Communications & Onboarding working group](https://www.youtube.com/watch?v=ROOqqISPV40#t=55m)
+- [April Developer Conference](https://www.youtube.com/watch?v=ROOqqISPV40#t=58m22s)
+
 ## February 14th - Community Debrief 64
 
 - [Technical Update from Medha](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=1m43s)
