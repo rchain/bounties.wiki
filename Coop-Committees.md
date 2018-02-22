@@ -1,4 +1,4 @@
-_This is a convenient index of records kept elsewhere; it has no official status; creating committees and other actions on behalf of the entire coop are out of scope of this `/rchain/Members/` repository._
+_This is a convenient index of records kept elsewhere; it has no official status; creating committees and other actions on behalf of the entire coop are out of scope of the [[Bounty Program|Welcome to the Bounty Program]]._
 
 In the [Feb 1, 2017 board meeting][0201], the board resolved to establish the following standing committees, per section 16 of the [bylaws][].
 
