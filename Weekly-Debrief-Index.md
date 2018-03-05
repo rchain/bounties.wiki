@@ -4,6 +4,18 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## February 28th - Community Debrief 66
+
+ - [Greg H starts with Reflective Ventures update](https://youtu.be/RmPu_J8-o2Q?t=28s)
+ - [Lawrence L gives updates on Pythia inc.](https://www.youtube.com/watch?v=RmPu_J8-o2Q)
+ - [Medha gives development update](https://youtu.be/RmPu_J8-o2Q?t=7m2s)
+ - [Greg continue from Kenny’s Question regarding GBl and Apache.](https://www.youtube.com/watch?v=RmPu_J8-o2Q)
+ - [Michael Birch presents a possible version of REV with sharding.](https://youtu.be/RmPu_J8-o2Q?t=29m19s) 
+ - [Greg and Ankur describe Developer Marketing Plan](https://youtu.be/RmPu_J8-o2Q?t=45m37s)
+ - [Greg talks about trip to Europe and more organizational updates](https://youtu.be/RmPu_J8-o2Q?t=55m48s)
+
+
+
 ## February 21st - Community Debrief 65
 
 - [Medha Gives Development Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=2m)  
