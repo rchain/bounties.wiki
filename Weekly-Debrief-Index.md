@@ -4,6 +4,19 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## March 7th - Community Debrief 67
+
+ - [Medha gives technical updates](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=2m20s)
+ - [Kelly gives updates about developer website](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=7m50s)
+ - [Mammoth board meeting  - Kenny gives updates](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=12m10s)
+ - [Greg H. gives updates on Reflective Ventures](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=20m20s)
+ - [Lawrence L. gives updates on Pythia Inc.](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=23m28s)
+ - [Greg talks about Europe trip, lykke exchange, research effort](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=32m25s)
+ - [Resonate/RChain talks open to community Friday mornings, 8:30am Pacific time](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=50m38s)
+ - [Landing in Berlin for shared space & German coop, RChain developer conference](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=53m23s)
+ - [Governance discussion](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=57m)
+ - [Greg will take a break from RChain Dec. 19th](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=1h36s)
+
 ## February 28th - Community Debrief 66
 
  - [Greg H starts with Reflective Ventures update](https://youtu.be/RmPu_J8-o2Q?t=28s)
