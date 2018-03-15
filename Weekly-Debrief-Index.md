@@ -4,6 +4,19 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## March 14th - Community Debrief 68
+
+ - [Medha's technical update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=1m8s)
+ - [Greg H's Reflective update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=13m40s)
+ - [Navneet fills in for Lawrence on Pythia update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=19m27s)
+ - [Greg M talks about goals for research team](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=34m48s)
+ - [Architecture of RChain is mostly in place, can focus on execution more and more](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=42m25s)
+ - [Jim asks about member investments & approaching the community](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=45m10s)
+ - [Alex Bulkin has resigned from the board, pubic statement on discord](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=48m36s)
+ - [Ian' presentation at the governance forum on community organization](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=53m35s)
+ - [Berlin real estate, European community & board relationships](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=57m24s)
+ - [Question on PR, Kenny on welcoming committee](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=1h3m8s)
+
 ## March 7th - Community Debrief 67
 
  - [Medha gives technical updates](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=2m20s)
