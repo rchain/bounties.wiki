@@ -1,6 +1,6 @@
 ## Voting on Budgets for Issues
 
-Voting for budgets and collecting rewards requires becoming a RChain Member and get verified on Discord. This requires a $20 membership fee and KYC. See [Becoming a Member](#becoming-a-member) below.
+Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
 
 - Budgets are allocated to work items by at least three Members. The average of three suggestions defines the budget.
 - Ops (@lapin7, HJ) explains it in the video [RChain, Decentralized budgeting and spending](https://www.youtube.com/watch?v=m6xiTWbEdpA)
