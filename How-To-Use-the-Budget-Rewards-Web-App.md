@@ -2,9 +2,8 @@
 
 Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
 
-- Budgets are allocated to work items by at least three Members. The average of three suggestions defines the budget.
-- Ops (@lapin7, HJ) explains it in the video [RChain, Decentralized budgeting and spending](https://www.youtube.com/watch?v=m6xiTWbEdpA)
-- Members suggest a budget to resolve the issue.
+Budgets are allocated to work items by at least three Members. The average of three suggestions defines the budget.
+
 - Go to the [budget/rewards web app](https://rewards.rchain.coop/)
 
   ![screenshot 2018-03-16 at 4 53 37 pm](https://user-images.githubusercontent.com/12161484/37547715-5ea43276-2941-11e8-8698-e8bddf9c458a.png)
