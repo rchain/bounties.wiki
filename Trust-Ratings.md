@@ -1,6 +1,7 @@
 Our peer trust system has three levels (above observer): **master**, **journeyer**, and **apprentice**.
 Using the [rewards app](https://rewards.rchain.coop/), we can certify each other, which
-induces a [nice big graph](https://rewards.rchain.coop/trust_net_viz.html).
+induces a [nice big graph](https://rewards.rchain.coop/trust_net_viz.html), from which
+we compute individual trust ratings.
 
 A **master** does exemplary work and plays a key role in the
 RChain community; one that many people depend on. Their input
