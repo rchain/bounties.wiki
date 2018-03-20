@@ -17,7 +17,7 @@ Ideally, a Master writes clearly about the work and its
 broader context, and serves as a mentor to others in the
 free software community.
 >
-> Journeyer
+> ### Journeyer
 > Journeyers are the people who make free software
 happen. A journeyer contributes significantly to an
 important free software project, or is the author of a
