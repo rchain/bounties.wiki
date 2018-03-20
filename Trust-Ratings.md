@@ -1,4 +1,4 @@
-In [#375](https://github.com/rchain/bounties/issues/375) we're adopting the [Advogato Trust Metric](http://wiki.c2.com/?AdvogatoTrustMetric) by [RaphLevien](http://wiki.c2.com/?RaphLevien):
+In [#375](https://github.com/rchain/bounties/issues/375) and on [rewards.rchain.coop](https://rewards.rchain.coop/), we're adopting the [Advogato Trust Metric](http://wiki.c2.com/?AdvogatoTrustMetric) by [RaphLevien](http://wiki.c2.com/?RaphLevien):
 
 > When you create an account, you have very few privileges. However, you can 'certify' other people, and they can certify you. At present, the certification is simply a three-valued enum: **Apprentice**, **Journeyer**, or **Master**. This induces a nice big graph.
 >
