@@ -1,3 +1,32 @@
+Our peer trust system has three levels (above observer): **master**, **journeyer**, and **apprentice**.
+Using the [rewards app](https://rewards.rchain.coop/), we can certify each other, which
+induces a [nice big graph](https://rewards.rchain.coop/trust_net_viz.html).
+
+A **master** does exemplary work and plays a key role in the
+RChain community; one that many people depend on. Their input
+on budgets and rewards is fair and wise, considering the value to the RChain
+community as a whole (_and carries
+7x weight, when [#375](https://github.com/rchain/bounties/issues/375) is done_). A Master
+spends much / most of their working time on RChain and
+serves as a mentor to others.
+
+A **journeyer** is an established member of the RChain community with
+significant contribution and reputation. Their
+input on budgets and rewards is fair (_and carries 3x weight, soon_).
+
+An **apprentice** is someone who has made some valuable contribution
+but is still striving to acquire skills and standing in the community
+(_to be trusted with more than 1x weight in budget and reward votes_).
+Ideally, the Apprentice is in touch with either an individual mentor
+or a community that helps to gain these skills. An
+Apprentice spends a significant amount of time learning
+about RChain, whether by hands-on practice, academic study, or careful observation. 
+
+An **observer** is welcome to contribute and may receive rewards (if they
+are a verified coop member) (_but has no weight in budget and reward votes_).
+
+## Background
+
 In [#375](https://github.com/rchain/bounties/issues/375) and on [rewards.rchain.coop](https://rewards.rchain.coop/), we're adopting the [Advogato Trust Metric](http://wiki.c2.com/?AdvogatoTrustMetric) by [RaphLevien](http://wiki.c2.com/?RaphLevien):
 
 > When you create an account, you have very few privileges. However, you can 'certify' other people, and they can certify you. At present, the certification is simply a three-valued enum: **Apprentice**, **Journeyer**, or **Master**. This induces a nice big graph.
