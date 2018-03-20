@@ -1,3 +1,5 @@
+_You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) too._
+
 ## Voting on Budgets for Issues
 
 Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
