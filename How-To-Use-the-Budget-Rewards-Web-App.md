@@ -1,4 +1,4 @@
-_You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) too._
+_You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) and report usability issues in [#491](https://github.com/rchain/bounties/issues/491) too._
 
 ## Voting on Budgets for Issues
 
