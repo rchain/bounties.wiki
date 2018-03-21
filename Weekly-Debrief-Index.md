@@ -4,6 +4,15 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## March 21st - Community Debrief 69
+
+ - [Medha gives technical update](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=1m20s)
+ - [Mike Stay discusses sharding](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=11m48s)
+ - [Reflective Update by Greg Huess and John West](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=36m)
+ - [Brief Pythia update by Lawrence Lerner](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=44m20s)
+ - [Chris Boskilos introduces LifeID](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=46m3s)
+ - [Rob Monster presents DigitalTown](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=56m)
+
 ## March 14th - Community Debrief 68
 
  - [Medha's technical update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=1m8s)
