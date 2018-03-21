@@ -9,7 +9,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
  - [Medha gives technical update](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=1m20s)
  - [Mike Stay discusses sharding](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=11m48s)
  - [Reflective Update by Greg Huess and John West](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=36m)
- - [Brief Pythia update by Lawrence Lerner](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=44m20s)
+ - [Brief Pithia update by Lawrence Lerner](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=44m20s)
  - [Chris Boskilos introduces LifeID](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=46m3s)
  - [Rob Monster presents DigitalTown](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=56m)
 
@@ -17,7 +17,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 
  - [Medha's technical update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=1m8s)
  - [Greg H's Reflective update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=13m40s)
- - [Navneet fills in for Lawrence on Pythia update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=19m27s)
+ - [Navneet fills in for Lawrence on Pithia update](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=19m27s)
  - [Greg M talks about goals for research team](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=34m48s)
  - [Architecture of RChain is mostly in place, can focus on execution more and more](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=42m25s)
  - [Jim asks about member investments & approaching the community](https://www.youtube.com/watch?v=rXcXVlWfu2w#t=45m10s)
@@ -32,7 +32,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
  - [Kelly gives updates about developer website](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=7m50s)
  - [Mammoth board meeting  - Kenny gives updates](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=12m10s)
  - [Greg H. gives updates on Reflective Ventures](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=20m20s)
- - [Lawrence L. gives updates on Pythia Inc.](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=23m28s)
+ - [Lawrence L. gives updates on Pithia Inc.](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=23m28s)
  - [Greg talks about Europe trip, lykke exchange, research effort](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=32m25s)
  - [Resonate/RChain talks open to community Friday mornings, 8:30am Pacific time](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=50m38s)
  - [Landing in Berlin for shared space & German coop, RChain developer conference](https://www.youtube.com/watch?v=vEkISFk3Jlc#t=53m23s)
@@ -42,7 +42,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 ## February 28th - Community Debrief 66
 
  - [Greg H starts with Reflective Ventures update](https://youtu.be/RmPu_J8-o2Q?t=28s)
- - [Lawrence L gives updates on Pythia inc.](https://www.youtube.com/watch?v=RmPu_J8-o2Q)
+ - [Lawrence L gives updates on Pithia inc.](https://www.youtube.com/watch?v=RmPu_J8-o2Q)
  - [Medha gives development update](https://youtu.be/RmPu_J8-o2Q?t=7m2s)
  - [Greg continue from Kenny’s Question regarding GBl and Apache.](https://www.youtube.com/watch?v=RmPu_J8-o2Q)
  - [Michael Birch presents a possible version of REV with sharding.](https://youtu.be/RmPu_J8-o2Q?t=29m19s) 
@@ -58,7 +58,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 - [Greg talks about Lykke, University Tours, and Offices in Berlin](https://www.youtube.com/watch?v=ROOqqISPV40#t=17m40s)
 - [Kenny Gives some Organizational Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=21m55s)
 - [Greg Updates on La Marzocco & other deals](https://www.youtube.com/watch?v=ROOqqISPV40#t=24m37s)
-- [Ed Gives Pythia Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=32m20s)
+- [Ed Gives Pithia Updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=32m20s)
 - [Greg H gives Reflective updates](https://www.youtube.com/watch?v=ROOqqISPV40#t=34m40s)
 - [Greg M Continues with Organizational Updates + Q&A](https://www.youtube.com/watch?v=ROOqqISPV40#t=40m15s)
 - [Mrinal M talks Blockstack](https://www.youtube.com/watch?v=ROOqqISPV40#t=52m8s)
@@ -69,7 +69,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 
 - [Technical Update from Medha](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=1m43s)
 - [RChain State Update from Kent](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=13m23s)
-- [Lawrence’s RChain Holdings (Pythia) Update](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=31m27s)
+- [Lawrence’s RChain Holdings (Pithia) Update](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=31m27s)
 - [Greg H. Update](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=33m15s)
 - [Kenny Rowe talks about nature of Community Hangouts](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=38m48s)
 - [Greg M suggests 2 more regular “rhythmic” events for RChain](https://www.youtube.com/watch?v=bSwtxlZlxQs#t=41m53s)
