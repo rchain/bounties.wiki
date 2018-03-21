@@ -4,7 +4,7 @@ _You can ask for help in the [#bounties channel](https://discordapp.com/channels
 
 Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
 
-Budgets are allocated to work items by at least three Members. The average of three suggestions defines the budget.
+Budgets are allocated to work items by at least three Members. The average of at least three suggestions defines the budget.
 
 - Go to the [budget/rewards web app](https://rewards.rchain.coop/)
 
