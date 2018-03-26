@@ -6,7 +6,7 @@ Once upon a time there was a developer who was really into it. S-he was tapped i
 
 The Anarchanon had lots of ideas about identity and really wanted to put those concepts into play. Problem was, contributing to code bases while remaining fully anonymous was just not done. Friggin Luddites.
 
-Then she came across an initiative which had neoteric new technology. Named RChain, it was a coop and it had impressive goals, benefits, and rewards, yet maintained the autonomy and anonymy of the individual. She wanted in.
+Then she came across an initiative which had neoteric new technology. Named RChain, it was a coop and it had impressive goals, benefits, and rewards, yet maintained the autonomy and anonymity of the individual. She wanted in.
 
 ### Handshaking
 
