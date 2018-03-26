@@ -1,4 +1,4 @@
-**A video tutorial to compliment this page can be found [here](https://drive.google.com/file/d/12aOF6uV3lEnYBFtqV9KHllw-Xi-BB1Ux/view?usp=sharing).**
+**A [video tutorial](https://drive.google.com/file/d/12aOF6uV3lEnYBFtqV9KHllw-Xi-BB1Ux/view?usp=sharing) to compliment this page is available.**
 
 _You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) and report usability issues in [#491](https://github.com/rchain/bounties/issues/491) too._
 
