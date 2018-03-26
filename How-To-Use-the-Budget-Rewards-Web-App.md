@@ -6,7 +6,9 @@ Voting for budgets and collecting rewards requires becoming a verified RChain Me
 
 ## Voting on Budgets for Issues
 
-Budgets are allocated to work items by at least three Members. The average of at least three suggestions defines the budget.
+Budgets are allocated to work items by at least three Members. As detailed in [CONTRIBUTING][], the average of at least three votes defines the budget.
+
+[CONTRIBUTING]: https://github.com/rchain/bounties/blob/master/CONTRIBUTING.md
 
 - Go to the [budget/rewards web app](https://rewards.rchain.coop/)
 
@@ -29,8 +31,8 @@ Budgets are allocated to work items by at least three Members. The average of at
   
 ## Voting on Rewards for Contributors
 
-- RHOC are distributed monthly based on invoices.
-- During the month each Member decides how the budget in RHOC is distributed over the collaborators as a reward for the participation. The average of at least three reward votes sets the personal reward for each collaborator.
+During the month each Member decides how the budget in RHOC is distributed over the collaborators as a reward for the participation. The average of at least three reward votes sets the personal reward for each collaborator.
+
 - Go to the [web app](https://rewards.rchain.coop/) and log in.
 - Under the "More" drop-down menu, go to the "Reward Votes" tab.
 - Unlike the "Budget" menu, this menu shows each *contributor* for each issue shown in the budget menu. Each member's reward is voted on as a percentage of the issue's budget. It is strongly recommended that you vote for every member of each issue, not just one individual, in order to ensure every member gets at least three reward votes; similarly to budget votes, if a contributor receives less than three votes, they will not be rewarded.
