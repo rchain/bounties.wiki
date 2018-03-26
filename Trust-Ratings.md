@@ -24,7 +24,7 @@ apprentice spends a significant amount of time learning
 about RChain, whether by hands-on practice, academic study, or careful observation. 
 
 An **observer** is welcome to contribute and may receive rewards (if they
-are a verified coop member) (_but has no weight in budget and reward votes_).
+are a verified coop member) (_but when #375 is done: has no weight in budget and reward votes_).
 
 ## Background
 
