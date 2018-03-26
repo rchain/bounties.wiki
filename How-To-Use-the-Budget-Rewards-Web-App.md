@@ -1,8 +1,10 @@
+**A video tutorial to compliment this page can be found [here](https://drive.google.com/file/d/12aOF6uV3lEnYBFtqV9KHllw-Xi-BB1Ux/view?usp=sharing).**
+
 _You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) and report usability issues in [#491](https://github.com/rchain/bounties/issues/491) too._
 
-## Voting on Budgets for Issues
-
 Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
+
+## Voting on Budgets for Issues
 
 Budgets are allocated to work items by at least three Members. The average of at least three suggestions defines the budget.
 
