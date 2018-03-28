@@ -4,7 +4,14 @@ _You can ask for help in the [#bounties channel](https://discordapp.com/channels
 
 Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
 
-## Voting on Budgets for Issues
+## Search by issue number
+
+Click on the Num header; a search box opens up; enter the number:
+
+![search by issue number](https://www.diigo.com/file/image/brpqocpzeeoqbpasszddqdqbsr/Issue+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
+
+
+## Reviewing and Voting on Issue Budgets
 
 Budgets are allocated to work items by at least three Members. As detailed in [CONTRIBUTING][], the average of at least three votes defines the budget.
 
@@ -15,11 +22,11 @@ Budgets are allocated to work items by at least three Members. As detailed in [C
   ![screenshot 2018-03-16 at 4 53 37 pm](https://user-images.githubusercontent.com/12161484/37547715-5ea43276-2941-11e8-8698-e8bddf9c458a.png)
 
 - Log in from the top-right tab. If logging in for the first time, hit the green button in the new window.
-- Go to the "Budget" tab.
-- In the "Budget Provisional" column is the average of the current votes for that issue's budget. The "Voter qty" column shows how many members have voted. Once three or more members vote on a budget, the average will appear under "Budget usd" and become the effective budget.
+- To review budgets, go to the "Budget" tab. In the "Budget Provisional" column is the average of the current votes for that issue's budget. The "Voter qty" column shows how many members have voted. Once three or more members vote on a budget, the average will appear under "Budget usd" and become the effective budget.
 
-- ![screenshot 2018-03-16 at 5 18 09 pm](https://user-images.githubusercontent.com/12161484/37548345-29e53b12-2945-11e8-952c-b904448eab2e.png)
+![screenshot 2018-03-16 at 5 18 09 pm](https://user-images.githubusercontent.com/12161484/37548345-29e53b12-2945-11e8-952c-b904448eab2e.png)
 
+- To vote, go to the "Issue" tab.
 - Click the title of the issue for which you want to vote on the budget.
 - Go to "BudgetVotes"
 - Click "New BudgetVote"
@@ -27,8 +34,7 @@ Budgets are allocated to work items by at least three Members. As detailed in [C
 
   ![screenshot 2018-03-16 at 5 19 05 pm](https://user-images.githubusercontent.com/12161484/37547732-7233c018-2941-11e8-9d36-f74fb9281b29.png)
 
-      -As of March 16th, an error message shows upon voting, but don't worry, the votes are still recorded. Thank you for you patience as bugs like these are fixed.
-  
+
 ## Voting on Rewards for Contributors
 
 During the month each Member decides how the budget in RHOC is distributed over the collaborators as a reward for the participation. The average of at least three reward votes sets the personal reward for each collaborator.
