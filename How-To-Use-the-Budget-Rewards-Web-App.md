@@ -10,6 +10,15 @@ Click on the Num header; a search box opens up; enter the number:
 
 ![search by issue number](https://www.diigo.com/file/image/brpqocpzeeoqbpasszddqdqbsr/Issue+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
 
+## Login
+
+Log in from the top-right tab. If logging in for the first time, hit the green button in the new window.
+
+## Verify your Coop Membership
+
+Use the "Verify Coop Memebership" item in the login menu:
+
+![verify](https://www.diigo.com/file/image/brpqocpzeeoqbrqpazddqdqddp/Status+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
 
 ## Reviewing and Voting on Issue Budgets
 
@@ -21,7 +30,6 @@ Budgets are allocated to work items by at least three Members. As detailed in [C
 
   ![screenshot 2018-03-16 at 4 53 37 pm](https://user-images.githubusercontent.com/12161484/37547715-5ea43276-2941-11e8-8698-e8bddf9c458a.png)
 
-- Log in from the top-right tab. If logging in for the first time, hit the green button in the new window.
 - To review budgets, go to the "Budget" tab. In the "Budget Provisional" column is the average of the current votes for that issue's budget. The "Voter qty" column shows how many members have voted. Once three or more members vote on a budget, the average will appear under "Budget usd" and become the effective budget.
 
 ![screenshot 2018-03-16 at 5 18 09 pm](https://user-images.githubusercontent.com/12161484/37548345-29e53b12-2945-11e8-952c-b904448eab2e.png)
