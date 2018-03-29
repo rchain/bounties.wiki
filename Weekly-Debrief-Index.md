@@ -4,6 +4,22 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## March 28th - Community Debrief 70
+
+ - [Medha's technical update](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=55s)
+ - [Henry presents on rspace project](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=12m35s)
+ - [Greg H. on Reflective](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=39m25s)
+    - [Steve Careaga adds on about hiring Sean to Reflective](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=45m45s)
+ - [Lawrence's Pithia update](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=47m37s)
+ - [Greg M: Let's code together](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=51m10s)
+ - [Template for research group](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=54m)
+ - [Strategic thinking: Berlin co-op proposal](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=54m44s)
+ - [Hello, Kate Gonzalves and Bill Swan](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=55m38s)
+ - [Shortlist of buildings for hacker space](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=57m8s)
+ - [Steve asks about shuttle from Denver to Boulder](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=58m40s)
+ - [HJ on new bounties web app features](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=59m10s)
+ - [Lykke deal is signed](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=1h2m)
+
 ## March 21st - Community Debrief 69
 
  - [Medha gives technical update](https://www.youtube.com/watch?v=lr9arzHFM1Y#t=1m20s)
