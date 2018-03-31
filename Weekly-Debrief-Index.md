@@ -20,7 +20,7 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
  - [HJ on new bounties web app features](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=59m10s)
  - [Lykke deal is signed](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=1h2m)
 
-See also: [https://rchain.tech/2018/03/31/rchain-weekly-update-debrief-70-28-march-2018/ more notes on debrief 70].
+See also: [more notes on debrief 70](https://rchain.tech/2018/03/31/rchain-weekly-update-debrief-70-28-march-2018/).
 
 ## March 21st - Community Debrief 69
 
