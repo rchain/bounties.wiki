@@ -4,6 +4,21 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## April 4th - Community Debrief 71
+
+ - [Medha gives development update](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=32s)
+ - [Lawrence gives Pithia update](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=17m45s)
+ - [Greg H gives reflective update](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=21m24s)
+ - [Jon West adds in on “Security”](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=26m22s)
+ - [Board Updates: From Kenny Rowe](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=31m53s)
+ - [Kayvan is another developer for co-op and helping with developer effort for plantoid project](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=39m30s)
+ - [Hired a consultant in berlin. Ella to work with Tim Bansamer on setting up the german cooperative](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=43m30s)
+    - Chat logs for the Zoom meetings (Debriefs) from now on will be posted in the YouTube description.
+ - [Jonathan asks about balancing RChain assets: 66% crypto, 33% USD](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=48m35s)
+ - [Advice from 2 firms in regards tax filing status for 2017](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=51m8s)
+ - [Navneet had a great meetup last night that kent spoke at and had great reception](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=56m18s)
+ - [HJ's question: request of forms for forbes to get financial information](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=57m10s)
+
 ## March 28th - Community Debrief 70
 
  - [Medha's technical update](https://www.youtube.com/watch?v=HNaCFzqBJxw#t=55s)
