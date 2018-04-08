@@ -64,6 +64,46 @@ During the month each Member decides how the budget in RHOC is distributed over 
 
 ![screenshot 2018-03-16 at 6 26 43 pm](https://user-images.githubusercontent.com/12161484/37548692-b1852c6a-2947-11e8-8008-125d08b01a38.png)
 
+## Create an Invoice
+
+The final goal is get the whole system programmed into Rholang and to run the whole process on RChain.
+
+The RChain payment process is in fact the reverse of a normal payment process. You create an issue, set a budget and the reward is defined by yourself and your peers. So you deliver the service and your reward is fixed. The rewards are publicly available to anyone under your github name. The bounty app takes care of setting budgets and rewards. A set of G-spreadsheets take care of the invoicing.
+
+### Intro invoicing and payment
+There's a mixture of personal data (name, address, ETH-address) and public data (RChain address, rewards, payment period). Your spreadsheet Invoice has access rights for you and internal RChain staff. The InvoiceTemplate has access rights for public. Data can be exchanged between those spreadsheets. At the shift to a new payment period, the InvoiceTemplate get's a new month and a new price for the ETH-USD rate and RHOC-USD rate. It also provides some features for updating the whole template.
+
+After the initial setup it's really easy to create an invoice, because all the needed data is automatically imported from the [Bounty App](https://rewards.rchain.coop) to the TAB "Temp". Each month you duplicate TAB "Temp" to for example "201803-lapin7". You copy the whole spreadsheet "210803-lapin7" and Value-paste it. Then you download it as PDF and save it to your personal folder Invoices. 
+
+### Initial setup
+ -[ ] Use the spreadsheet InvoiceTemplate To get a reward for your work done in a month. The TAB's: Temp, TempPD and PD have to be copied to your personal invoice spreadsheet in the following way:
+
+* Copy the 3 TAB's of this url link to your personal invoice: https://drive.google.com/open?id=15nkXziQ9GPeAcEXxs2TgoYGjL9XNiKhIv9qftQUOe-o
+* Open the InvoiceTemplate
+* Click on the TAB Temp
+* Select "Copy to" and past the copied url link in "Or paste a web address here"
+* Click on the TAB TempPD
+* Select "Copy to" and past the copied url link in "Or paste a web address here"
+* Click on the TAB PD
+* Select "Copy to" and past the copied url link in "Or paste a web address here"
+* Click on "Open target"
+* Rename the TAB "Copy of Temp" to "Temp"
+* Rename the TAB "Copy of TempPD" to "TempPD"
+* Rename the TAB "Copy of PD" to "PD"
+
+_**To be continued**_
+
+Check your work and payment: all issues should appear with the reward in $
+Click on the TAB Temp
+
+Select "Duplicate"
+Copy cell c1
+Rename the tab "Copy of Temp" with a paste. (201803-github name should appear)
+Download this tab as PDF and send it to ops@rchain.coop for verification.
+After OK you send this PDF to invoices@coop.rchain
+You will get paid as soon as possible.
+
+
 The process evolves with experience; stay tuned to
 [bounty-contract](https://github.com/rchain/bounties/labels/bounty-contract)
 issues.
