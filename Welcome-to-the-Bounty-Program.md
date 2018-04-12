@@ -1,10 +1,10 @@
-In Aug 2017, the [[RChain]] Cooperative president, [[Greg Meredith]], dedicated funds to a distributed budget and reward system for working together. We call the participants **RAMs**: RChain Active Members (_for now; see [#267](https://github.com/rchain/Members/issues/267) about renaming_). The rewards are intended to
+In Aug 2017, the president of [[RChain]] Cooperative, [[Greg Meredith]], dedicated funds to a distributed budget and reward system for working together. We call the participants **RAMs**: RChain Active Members (_for now; see [#267](https://github.com/rchain/Members/issues/267) about renaming_). The rewards are intended to
   1. build a thriving open source developer community
-  2. involve the creative community in telling the RChain story
+  2. involve the creative community in spreading the RChain story
 
-We consider it fair if the value you provide towards our goal is proportional to the value you receive. All decision making is transparent and decentralised. Every RAM is free to…
+We consider it fair if the value you provide towards our goal is proportional to the value you receive. All decision making is transparent and decentralized. Every RAM is free to…
 
-  - Create new tasks (represented as [issues](https://github.com/rchain/Members/issues) in github) that they think will contribute towards achieving the goal.
+  - Create new tasks (represented as [issues](https://github.com/rchain/Members/issues) in Github) that they think will contribute towards achieving the goal.
   - Vote on budgets for task issues — this values how much solving that issue will contribute towards the goal.
   - Vote on what portion of the budget should be rewarded to each person that worked on executing the task issue.
 
