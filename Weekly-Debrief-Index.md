@@ -4,6 +4,18 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## April 11th - Community Debrief 72
+
+ - [Kelly from Pyrofex gives presentation plugs for Boulder, CO conference](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=57s)
+ - [Medha's technical update](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=3m43s)
+ - [Pithia update from Lawrence Lerner](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=10m50s)
+ - [Ventures update from Greg Heuss](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=12m45s)
+ - [Greg M. keeps the university talk going - Facebook censorship of blockchain](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=18m)
+ - [Board meeting update/approved marketing plan](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=28m30s)
+ - [Outreach to the Polymaths](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=32m4s)
+ - [Jim W. shows Dan C's work on bounty/rewards app and trust networks](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=36m47s)
+ - [HJ tells of Resonate potentially cooperating with the bounty/rewards app](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=38m5s)
+
 ## April 4th - Community Debrief 71
 
  - [Medha gives development update](https://www.youtube.com/watch?v=Gi1pauUw3Ls#t=32s)
