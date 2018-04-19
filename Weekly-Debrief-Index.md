@@ -4,6 +4,24 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## April 18th - Community Debrief 73
+
+ - [Greg on Boulder Conference](https://www.youtube.com/watch?v=tH6xoSBLReY#t=50s)
+ - [Patrick gives marketing update](https://www.youtube.com/watch?v=tH6xoSBLReY#t=2m)
+ - [Medha's Technical Update](https://www.youtube.com/watch?v=tH6xoSBLReY#t=4m40s)
+ - [Tim introduces Europe representation](https://www.youtube.com/watch?v=tH6xoSBLReY#t=7m10s)
+ - [After technical difficulties, Devs on Rholang excitement, concurrency, etc.](https://www.youtube.com/watch?v=tH6xoSBLReY#t=9m40s)
+ - [Greg misc updates: RChain building, Rho calculus, comm channels](https://www.youtube.com/watch?v=tH6xoSBLReY#t=15m10s)
+ - [Reflective Update](https://www.youtube.com/watch?v=tH6xoSBLReY#t=21m40s)
+ - [Greg's brief board updates & international ideas](https://www.youtube.com/watch?v=tH6xoSBLReY#t=24m45s)
+ - [World Cities and Figures as Validators](https://www.youtube.com/watch?v=tH6xoSBLReY#t=28m20s)
+ - [RHOC to REV plan: spread the word!](https://www.youtube.com/watch?v=tH6xoSBLReY#t=32m)
+ - [Bittrex & Lykke updates](https://www.youtube.com/watch?v=tH6xoSBLReY#t=35m55s)
+ - [Kenny proposes RHOC to REV multiplier](https://www.youtube.com/watch?v=tH6xoSBLReY#t=37m15s)
+   - Greg: Maybe not the right time, coop has told the community 1 to 1 for a while
+ - [RSpace excitement](https://www.youtube.com/watch?v=tH6xoSBLReY#t=41m10s)
+ - [Jim on new apps for RChain](https://www.youtube.com/watch?v=tH6xoSBLReY#t=44m15s)
+
 ## April 11th - Community Debrief 72
 
  - [Kelly from Pyrofex gives presentation plugs for Boulder, CO conference](https://www.youtube.com/watch?v=Aqojt6f4HhA#t=57s)
