@@ -4,6 +4,21 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## April 25th - Community Debrief 74
+
+ - [Medha's Technical Update](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=1m52s)
+ - [Greg M on Sharding Debate](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=11m27s)  
+   (see also [Kent's proposals](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=31m) later on)
+ - [Kyle B's Rholang Features Insights](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=14m)
+ - [Lawrence gives Pythia Update](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=19m20s)
+ - [Greg H give Reflective Update](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=21m42s)
+ - [Greg M highlights “Deal-day in a box”](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=27m20s)
+ - [Kent on two Sharding Proposals](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=31m)
+ - [Greg M: Move in date a little after the middle of May](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=41m50s)
+ - [Berlin Conference in August: Launch of Testnet](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=43m50s)
+ - [Marketing Organization update](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=51m40s)
+ - [RHOC>REV Conversion Update](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=59m)
+
 ## April 18th - Community Debrief 73
 
  - [Greg on Boulder Conference](https://www.youtube.com/watch?v=tH6xoSBLReY#t=50s)
