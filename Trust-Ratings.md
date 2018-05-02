@@ -18,7 +18,7 @@ input on budgets and rewards is fair (_and carries 3x weight, soon_).
 An **apprentice** is someone who has made some valuable contribution
 but is still striving to acquire skills and standing in the community
 (_to be trusted with more than 1x weight in budget and reward votes_).
-Ideally, the Apprentice is in touch with either an individual mentor
+Ideally, the Apprentice is in touch with either [[Bounty Task Guides]]
 or a community that helps to gain these skills. An
 apprentice spends a significant amount of time learning
 about RChain, whether by hands-on practice, academic study, or careful observation. 
