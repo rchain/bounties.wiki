@@ -1,27 +1,28 @@
-_moving stuff from:_
- - https://github.com/rchain/bounties/wiki/How-To-Use-the-Budget-Rewards-Web-App
- - https://github.com/rchain/bounties/blob/master/CONTRIBUTING.md
+This is (_intended to become_) a supplement to [CONTRIBUTING.md](https://github.com/rchain/bounties/blob/master/CONTRIBUTING.md) regarding the mechanics of invoicing.
 
+[Operation Manager](mailto:ops@rchain.coop) (ops, @lapin7, HJ) administers the system.
 
-The final goal is get the whole system programmed into Rholang and to run the whole process on RChain.
+- Each RAM has a personal folder in a Google Drive folder under **RChain/Contracts/Contractors**
+  - _[Join rchain@googlegroups.com](https://groups.google.com/forum/#!pendingmember/rchain/join_) to get access._
+- The folder is named like: `First and Last Name _ Github Name`. The folder contains 2 or 3 subfolders:
+	- Invoices
+	- Tax
+	- Contract
+- In the folder Invoices, you find a spreadsheet called _Your Github Name_. That spreadsheet is connected with [RChain's reward system](https://rewards.rchain.coop/) in order to collect the issues and rewards of a RAM.
+- OPS prepares the initial set up of personal folders and documents
+- By changing the payment period from e.g. Mar/2018 to Apr/2018, RAM may create an invoice e.g. for March or for April:
+	- duplicate TAB Temp to TAB "Copy of Temp" and rename the TAB to e.g. 201803
+	- copy All of TAB 201803 and paste it as VALUES, in order to make it fixed.
+	- download 201803 as PDF and upload it to the personal folder "Invoices"
+	- copy the link to the PDF and paste it in form [Declarations](https://docs.google.com/forms/d/e/1FAIpQLSe3ZxbwVL_yQZ7DTSw9V5VZod1U9XeZxDMZB7jupRCnx79erQ/viewform)
+- Invoices can be made for each previous month and the form [Declarations](https://docs.google.com/forms/d/e/1FAIpQLSe3ZxbwVL_yQZ7DTSw9V5VZod1U9XeZxDMZB7jupRCnx79erQ/viewform) can be used anytime as long as the previous month is not just the month before the current month. So when it's for example April then you still can send an invoice for February. 
+- As soon as OPS is notified of the declaration, the RHOC will be transferred to the provided ETH-addresses.
 
-The RChain payment process is in fact the reverse of a normal payment process. You create an issue, set a budget and the reward is defined by yourself and your peers. So you deliver the service and your reward is fixed. The rewards are publicly available to anyone under your github name. The bounty app takes care of setting budgets and rewards. A set of G-spreadsheets take care of the invoicing.
-
-_**To be continued**_
-
-Check your work and payment: all issues should appear with the reward in $
-Click on the TAB Temp
-
-Select "Duplicate"
-Copy cell c1
-Rename the tab "Copy of Temp" with a paste. (201803-github name should appear)
-Download this tab as PDF and send it to ops@rchain.coop for verification.
-After OK you send this PDF to invoices@coop.rchain
-You will get paid as soon as possible.
-
-
-The process evolves with experience; stay tuned to
-[bounty-contract](https://github.com/rchain/bounties/labels/bounty-contract)
-issues.
-<!-- 2. [ ] This is the #bounties channel in Discord:
-![image](https://user-images.githubusercontent.com/1913335/32598502-3f0ddc98-c53a-11e7-85e9-f95fc799dede.png) -->
+## At the 9th of the month the payment process starts.
+- There are 3 positions involved to approve payments: [CFO](invoices@rchain.coop), [COO](director2@rchain.coop), [OPS](ops@rchain.coop)
+	- OPS checks the whole process
+	- CFO makes every Tuesday a payment register
+	- OPS proposes payments in the multisig Gnosis wallet based on the payment register
+	- CFO or COO confirms the payment
+	- RAM receives the RHOC
+- The final payment decision is at the discretion of the Operations Manager and Coop Officers.
