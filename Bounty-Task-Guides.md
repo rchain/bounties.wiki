@@ -14,6 +14,9 @@ to align contributions with goals of the RChain cooperative:
 Guides should provide feedback on issues in their area within a few days and initiate
 the process of [[Task Approval]].
 
+Guides should also participate actively
+in [Trust Ratings](https://github.com/rchain/bounties/wiki/Trust-Ratings).
+
 Regular meetings provide richer and perhaps more reliable ways to get in touch with guides and peers:
 
  - [weekly RChain Active Member Meeting](https://docs.google.com/document/d/1jvUn8AKLmvnibNk2KT-tqJdWDV5FoYZfVPIF8czxy64/edit?ts=5aa05d54#heading=h.7k8dkrj6f299)
