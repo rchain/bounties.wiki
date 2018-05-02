@@ -9,7 +9,7 @@ to align contributions with goals of the RChain cooperative:
   - [member-site](https://github.com/rchain/bounties/labels/member-site): @ian-bloom @kitblake @dckc
   - [greeter](https://github.com/rchain/bounties/labels/greeter): @makys @ian-bloom 
   - [Translation](https://github.com/rchain/bounties/labels/Translation): @ICA3DaR5, @Jake-Gillberg 
-  - [Governance](https://github.com/rchain/bounties/labels/Education): _@jimscarver?_
+  - [Governance](https://github.com/rchain/bounties/labels/Education): @jimscarver _with ...?_
 
 Guides should provide feedback on issues in their area within a few days and initiate
 the process of [[Task Approval]].
