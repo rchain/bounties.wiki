@@ -1,32 +1,21 @@
-**A [video tutorial](https://drive.google.com/file/d/12aOF6uV3lEnYBFtqV9KHllw-Xi-BB1Ux/view?usp=sharing) to compliment this page is available.**
+**A [video tutorial](https://drive.google.com/file/d/12aOF6uV3lEnYBFtqV9KHllw-Xi-BB1Ux/view?usp=sharing) to compliment this page is available.** _You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) and report usability issues in [#491](https://github.com/rchain/bounties/issues/491) too._
 
-_You can ask for help in the [#bounties channel](https://discordapp.com/channels/375365542359465989/418562733727023114) and report usability issues in [#491](https://github.com/rchain/bounties/issues/491) too._
+## Browsing and getting to know the system
 
-Voting for budgets and collecting rewards requires becoming a verified RChain Member, which costs $20. See _Becoming a Member_ in [[RChain]] for details.
+**Be Advised: All pages are public.** We're accountable to each other and to all other interested parties.
 
-## Search by issue number
+As explained in a [short video][v] and detailed in [CONTRIBUTING][],
+budgets are allocated to work items by at least three Members;
+the average of at least three votes defines the budget.
+Each Member decides how the budget is distributed over the collaborators as a reward for their participation.
+The average of at least three reward votes sets the personal reward for each collaborator.
 
-Click on the Num header; a search box opens up; enter the number:
-
-![search by issue number](https://www.diigo.com/file/image/brpqocpzeeoqbpasszddqdqbsr/Issue+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
-
-## Login
-
-Log in to https://rewards.rchain.coop/ from the top-right tab. If logging in for the first time, hit the green button in the new window.
-
-## Verify your Coop Membership
-
-Use the "Verify Coop Memebership" item in the login menu:
-
-![verify](https://www.diigo.com/file/image/brpqocpzeeoqbrqpazddqdqddp/Status+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
-
-## Reviewing and Voting on Issue Budgets
-
-Budgets are allocated to work items by at least three Members. As detailed in [CONTRIBUTING][], the average of at least three votes defines the budget.
-
+[v]: https://www.youtube.com/watch?v=vcIZSZmpO9E&feature=youtu.be
 [CONTRIBUTING]: https://github.com/rchain/bounties/blob/master/CONTRIBUTING.md
 
-- Go to the [budget/rewards web app](https://rewards.rchain.coop/)
+To browse around:
+
+- Go to the [budget/rewards web app](https://rewards.rchain.coop/) at https://rewards.rchain.coop/
 
   ![screenshot 2018-03-16 at 4 53 37 pm](https://user-images.githubusercontent.com/12161484/37547715-5ea43276-2941-11e8-8698-e8bddf9c458a.png)
 
@@ -34,18 +23,39 @@ Budgets are allocated to work items by at least three Members. As detailed in [C
 
 ![screenshot 2018-03-16 at 5 18 09 pm](https://user-images.githubusercontent.com/12161484/37548345-29e53b12-2945-11e8-952c-b904448eab2e.png)
 
+
+### Search by issue number
+
+_The normal search box doesn't currently work for finding issues by number._ Click on the Num header; a search box opens up; enter the number:
+
+![search by issue number](https://www.diigo.com/file/image/brpqocpzeeoqbpasszddqdqbsr/Issue+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
+
+
+## Login using github credentials
+
+Log in to https://rewards.rchain.coop/ from the top-right tab. If logging in for the first time, hit the green button in the new window.
+
+### Connect your Coop Membership
+
+When counting votes, the app only includes those with linked membership.
+Use the "Verify Coop Memebership" item in the login menu:
+
+![verify](https://www.diigo.com/file/image/brpqocpzeeoqbrqpazddqdqddp/Status+-+RChain+Bounty+Budget+and+Rewards+%28BETA%29.jpg)
+
+Membership costs $20. See _Becoming a Member_ in the [[RChain]] FAQ for details.
+
+## Voting on Issue Budgets
+
 - To vote, go to the "Issue" tab.
 - Click the title of the issue for which you want to vote on the budget.
+  - _Finding issues by numbers is a little tricky; see above._
 - Go to "BudgetVotes"
 - Click "New BudgetVote"
 - In the "Amount" box, type your suggested budget. This amount can be changed until the end of the pay period (each month).
 
   ![screenshot 2018-03-16 at 5 19 05 pm](https://user-images.githubusercontent.com/12161484/37547732-7233c018-2941-11e8-9d36-f74fb9281b29.png)
 
-
 ## Voting on Rewards for Contributors
-
-During the month each Member decides how the budget in RHOC is distributed over the collaborators as a reward for the participation. The average of at least three reward votes sets the personal reward for each collaborator.
 
 - Go to the [web app](https://rewards.rchain.coop/) and log in.
 - Under the "More" drop-down menu, go to the "Reward Votes" tab.
