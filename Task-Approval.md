@@ -6,7 +6,7 @@ the process as follows:
 > 1. The RChain Coop or a Member identifies a task to be completed (“Task” or “Tasks”); 
 > 2. If a Member has a suggested task, he/she may submit a Task Identification Form to the Task Approval Committee (the “Committee”);
 
-As detailed in [CONTRIBUTING][], tasks are represented as github issues. The [ISSUE_TEMPLATE](https://github.com/rchain/bounties/blob/master/ISSUE_TEMPLATE.md) incorporates the [Task Identification Form](https://github.com/rchain/board/blob/master/2018/04-06/Exhibit_B.4_RChain-Task_Form.docx.pdf).
+As specified in [CONTRIBUTING][], tasks are represented as github issues. The [ISSUE_TEMPLATE](https://github.com/rchain/bounties/blob/master/ISSUE_TEMPLATE.md) incorporates the [Task Identification Form](https://github.com/rchain/board/blob/master/2018/04-06/Exhibit_B.4_RChain-Task_Form.docx.pdf).
 
 The Committee consists of [members certified by a community trust metric](https://rewards.rchain.coop/index.php?-table=authorities), with @dckc, @Jake-Gillberg, and @kitblake as the seed. As a result, most [[Bounty Task Guides]] serve on the committee.
 The trust metric selects for committee members who provide fair and wise input on budgets and rewards.
@@ -39,4 +39,4 @@ feedback on suggested budgets and rewards.
 
 > All Committee decisions are final and there is no appeal process.
 
-As noted in [CONTRIBUTING][], voting for each monthly pay period closes a few days after the end of the month.
+As specified in [CONTRIBUTING][], voting for each monthly pay period closes a few days after the end of the month.
