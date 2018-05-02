@@ -34,3 +34,10 @@ This is (_intended to become_) a supplement to [CONTRIBUTING.md](https://github.
 - For US aliens living outside of the USA, the [W-8BEN tax form](https://www.irs.gov/pub/irs-pdf/fw8ben.pdf) has to be filled out [following the instructions here](https://www.irs.gov/instructions/iw8ben).
 
      NB: only lines 1, 2, 3, 4, and 7 are to be filled.
+
+## Background
+
+ - [#563](https://github.com/rchain/bounties/issues/563) Copy InvoiceTemplate to Personal Gsheet
+ - [#548](https://github.com/rchain/bounties/issues/548) invoice support in rewards.rchain.coop
+   - **wontfix** i.e. that's not how we're doing it
+ - [#305](https://github.com/rchain/bounties/issues/305) Preparation of 201801 invoices
