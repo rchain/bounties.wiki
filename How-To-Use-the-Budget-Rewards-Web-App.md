@@ -12,7 +12,7 @@ Click on the Num header; a search box opens up; enter the number:
 
 ## Login
 
-Log in from the top-right tab. If logging in for the first time, hit the green button in the new window.
+Log in to https://rewards.rchain.coop/ from the top-right tab. If logging in for the first time, hit the green button in the new window.
 
 ## Verify your Coop Membership
 
