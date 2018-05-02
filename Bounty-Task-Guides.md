@@ -30,12 +30,12 @@ and [#member-calendar](https://discordapp.com/channels/375365542359465989/416207
 in RChain's discord server, and there are [various other RChain communications channels](https://github.com/rchain/reference/blob/master/communication_channels.md).
 
 
-## Unguided tasks
+## Unguided Tasks
 
 Issues not connected to a guide via one of these labels are at risk,
 so this list should get reviewed at least a couple times per week:
 
- - [unguided issues](https://github.com/rchain/bounties/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AEducation+-label%3AEvents+-label%3ATranslation+-label%3AMarketing+-label%3ADevelopment+-label%3AOperations+-label%3AGovernance+-label%3Amember-site+-label%3Anom-committee+-label%3Agreeter+)
+ - [unguided task issues](https://github.com/rchain/bounties/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AEducation+-label%3AEvents+-label%3ATranslation+-label%3AMarketing+-label%3ADevelopment+-label%3AOperations+-label%3AGovernance+-label%3Amember-site+-label%3Anom-committee+-label%3Agreeter+)
 
 _Thanks to @TrenchFloat for offering to help in this area._
 
