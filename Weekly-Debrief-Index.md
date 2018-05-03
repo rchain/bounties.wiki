@@ -4,6 +4,18 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## May 2nd - Community Debrief 75
+
+ - [Medha gives Technical Update](https://www.youtube.com/watch?v=ICYdI00rZW4#t=1m10s)
+ - [Michael Birch's Demo of Nodes & Networking](https://www.youtube.com/watch?v=ICYdI00rZW4#t=7m55s)
+ - [Pawel talks Node Intereaction, Communication Layers, Improvements to Ripple](https://www.youtube.com/watch?v=ICYdI00rZW4#t=15m30s)
+ - [Henry on VService Definition](https://www.youtube.com/watch?v=ICYdI00rZW4#t=30m50s)
+ - [Kenny gives a Board Meeting Update, Berlin Conference, RChain Research](https://www.youtube.com/watch?v=ICYdI00rZW4#t=36m45s)
+ - [Mrinal fills in for Greg H for the Reflective Update](https://www.youtube.com/watch?v=ICYdI00rZW4#t=41m45s)  
+    -Kevin briefly talks about Proof
+ - [Lawrence's Pithia Udpate](https://www.youtube.com/watch?v=ICYdI00rZW4#t=52m22s)
+ - [Joint Marketing Organization: Greg M](https://www.youtube.com/watch?v=ICYdI00rZW4#t=57m)
+
 ## April 25th - Community Debrief 74
 
  - [Medha's Technical Update](https://www.youtube.com/watch?v=YxwIxaBB7XU#t=1m52s)
