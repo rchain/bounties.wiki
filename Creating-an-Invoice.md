@@ -1,7 +1,7 @@
 This is (_proposed in [PR 647](https://github.com/rchain/bounties/pull/647) to become_) a supplement to [CONTRIBUTING.md](https://github.com/rchain/bounties/blob/master/CONTRIBUTING.md) regarding the mechanics of invoicing.
 
 See also:
-  - [invoice preparation tutorial video]https://drive.google.com/file/d/1w_HCmq1O6rWM2ZYSZN3uNu_3DMgXmxHh/view)
+  - [invoice preparation tutorial video](https://drive.google.com/file/d/1w_HCmq1O6rWM2ZYSZN3uNu_3DMgXmxHh/view)
     - under review: [#661](https://github.com/rchain/bounties/issues/661)
 
 [Operation Manager](mailto:ops@rchain.coop) (ops, @lapin7, HJ) administers the system.
