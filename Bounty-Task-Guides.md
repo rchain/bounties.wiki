@@ -11,6 +11,8 @@ to align contributions with goals of the RChain cooperative:
   - [Translation](https://github.com/rchain/bounties/labels/Translation): @ICA3DaR5, @Jake-Gillberg 
   - [Governance](https://github.com/rchain/bounties/labels/Education): @jimscarver _with ...?_
 
+''TODO: sync with [Labels](https://github.com/rchain/bounties/labels); probably by using that as the canonical source and just giving some examples here.''
+
 Guides should provide feedback on issues in their area within a few days and initiate
 the process of [[Task Approval]].
 
