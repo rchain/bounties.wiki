@@ -1,17 +1,10 @@
-Bounty task guides for a number of areas are here
-to align contributions with goals of the RChain cooperative:
+Bounty task guides for a number of areas (represented by [issue labels](https://github.com/rchain/bounties/labels)) are here
+to align contributions with goals of the RChain cooperative; for example:
 
   - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc)
   - [Education](https://github.com/rchain/bounties/labels/Education): @TrenchFloat
   - [Marketing](https://github.com/rchain/bounties/labels/Marketing): @pmoorman
-  - [Events](https://github.com/rchain/bounties/labels/Events): @Ojimadu
-  - [Operations](https://github.com/rchain/bounties/labels/Operations): @TrenchFloat @lapin7
-  - [member-site](https://github.com/rchain/bounties/labels/member-site): @ian-bloom @kitblake @dckc
-  - [greeter](https://github.com/rchain/bounties/labels/greeter): @makys @ian-bloom 
-  - [Translation](https://github.com/rchain/bounties/labels/Translation): @ICA3DaR5, @Jake-Gillberg 
-  - [Governance](https://github.com/rchain/bounties/labels/Education): @jimscarver _with ...?_
-
-_TODO: sync with [Labels](https://github.com/rchain/bounties/labels); probably by using that as the canonical source and just giving some examples here._
+  - ...
 
 Guides should provide feedback on issues in their area within a few days and initiate
 the process of [[Task Approval]].
