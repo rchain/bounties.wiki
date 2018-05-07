@@ -49,4 +49,4 @@ for tasks that might be a good idea but there isn't a plausible plan or at least
 ## Background
 
 Bounty guides originated in [#401](https://github.com/rchain/bounties/issues/401)
-and have taken on further significance in discussion of [[Task Approval]] in [#616](https://github.com/rchain/bounties/issues/616).
+and have taken on further significance in discussion of [[Task Approval]] in [#616](https://github.com/rchain/bounties/issues/616). Note also [#672(https://github.com/rchain/bounties/issues/672) on recruiting more guides for each area label.
