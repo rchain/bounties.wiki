@@ -25,6 +25,8 @@ https://gitter.im/rchain/Releases | @MParlikar | @nashef | | |
 [Twitter](https://twitter.com/rchain_coop) | @patrick727  |   |   |   |  
 [Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w) | PearsonMedia  |   |   |   |  
 [Medium](https://medium.com/rchain-cooperative) |  @patrick727 |   |   |   |  
+[Mattermost](https://rchain.divvydao.net/signup_user_complete/?id=x37h6j8iotgpzkrs9ysksjc8cc) |  @entropee |   |   |   |  
+
 
 See also:
 
