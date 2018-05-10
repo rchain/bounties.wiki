@@ -4,6 +4,26 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## May 9th - Community Debrief 76
+
+ - [Technical Update from Medha](https://www.youtube.com/watch?v=Eo66SmYwKRA)
+ - [Reflective Update from Greg H](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=16m4s)
+ - [Lawrence's Brief Pithia Update](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=19m45s)
+ - [C.O.O of LifeID, Tyler Boskalow: Feature Token Interest Sale. Invite-only + RChain!](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=21m10s)
+ - [Board Meeting: Berlin Coop Resolution, Prelim Draft Budget](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=23m)
+ - [Kenny on Board-Coop Communications](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=29m9s)
+ - [Greg M on Metrics for the Bounty System](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=30m45s)
+ - [Allan C on Contribution Value](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=31m50s)
+ - [Ian: RChain is a Consumer Coop; Terms of Service; Jim on Reviewers and Trust Metric](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=35m35s)
+ - [Talk at Coinbase and Greg's Online Course](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=39m35s)
+ - [Patrick's Marketing Update + Jonathan introduces Girvin](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=42m)
+ - [Greg M taking half-break May 19-25](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=51m15s)
+ - [Navneet: Discord Communication & Respect and Seattle Meetup](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=52m24s)
+ - [La Marzocco Machine Demo and RChain Space](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=55m50s)
+ - [Covo: Community Working Space-Coffee Shop and RChain's Network of Workspaces](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=57m15s)
+ - [Rho Machine Hardware](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=59m20s)
+ - [Jonathan's Rho Calculus T-Shirt Story](https://www.youtube.com/watch?v=Eo66SmYwKRA#t=1h2m7s)
+
 ## May 2nd - Community Debrief 75
 
  - [Medha gives Technical Update](https://www.youtube.com/watch?v=ICYdI00rZW4#t=1m10s)
