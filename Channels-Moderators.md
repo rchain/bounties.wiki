@@ -11,7 +11,7 @@ https://gitter.im/rchain/Releases | @MParlikar | @nashef | | |
 [Chinese RChain](https://rchain.site) | @Mervyn853   | @sportshark   |   |   |  
 [Draft new RChain](https://rchain.site) | @Rafkraft   |   |   |   |  
 [Discord](https://discord.gg/fvY8qhx) | @drbloom  |   |   |   |  
-[Slack](https://ourchain.slack.com/)  | (To be phased out and replaced by Private Discord)  |   |   |   | 
+[Slack](https://ourchain.slack.com/)  | (phased out - replaced by Discord)  |   |   |   | 
 [Github/members](https://github.com/rchain/Members/) | @lapin7 |   |   |   |  
 [Google groups](https://groups.google.com/forum/#!forum/rchain) | @lapin7 | @jimscarver |   |   | 
 [Telegram RChain Coop Chat Group](https://t.me/RChain_Official_Chat) | @kitblake | @ojimadu | @mervyn853  |   |  
