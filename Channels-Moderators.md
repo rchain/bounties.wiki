@@ -18,7 +18,7 @@ https://gitter.im/rchain/Releases | @MParlikar | @nashef | | |
 [Telegram RChain Coop Announcements](https://t.me/RChain_Official) | @Mervyn853 | @ojimadu | @kitblake |   |  
 [Telegram](@rchain_coop) | @ojimadu  | @mervyn853  | @kitblake  |   |  
 [Telegram Invite Link](https://t.me/rchain_coop) | @Mervyn853  | @ojimadu  | @kitblake  |   |  
-[Reddit](https://www.reddit.com/r/RChain_Official/ ) | @derek7272 | @entropee | @ojimadu | @Mervyn853 |  
+[Reddit](https://www.reddit.com/r/RChain_Official/ ) | @derek7272 || @ojimadu | @Mervyn853 |  
 [Reddit Old](https://www.reddit.com/r/RChain/) | @momchilov  | @patrick727  | @ojimadu  | @mervyn853 |
 [Bitcointalk](https://bitcointalk.org/index.php?topic=1747033.0) |   |   |   |   |  
 [Facebook Page](https://www.facebook.com/rchaincooperative/)| @derek7272  | @patrick727  |   |   |  
