@@ -20,13 +20,12 @@ https://gitter.im/rchain/Releases | @MParlikar | @nashef | | |
 [Telegram Invite Link](https://t.me/rchain_coop) | @Mervyn853  | @ojimadu  | @kitblake  |   |  
 [Reddit](https://www.reddit.com/r/RChain_Official/ ) | @derek7272 || @ojimadu | @Mervyn853 |  
 [Reddit Old](https://www.reddit.com/r/RChain/) | @momchilov  | @patrick727  | @ojimadu  | @mervyn853 |
-[Bitcointalk](https://bitcointalk.org/index.php?topic=1747033.0) |   |   |   |   |  
 [Facebook Page](https://www.facebook.com/rchaincooperative/)| @derek7272  | @patrick727  |   |   |  
 [Twitter](https://twitter.com/rchain_coop) | @patrick727  |   |   |   |  
 [Youtube](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w) | PearsonMedia  |   |   |   |  
 [Medium](https://medium.com/rchain-cooperative) |  @patrick727 |   |   |   |  
 [Mattermost](https://rchain.divvydao.net/signup_user_complete/?id=x37h6j8iotgpzkrs9ysksjc8cc) |  @entropee |   |   |   |  
-
+[Bitcointalk](https://bitcointalk.org/index.php?topic=1747033.0) |   |   |   |   |  
 
 See also:
 
