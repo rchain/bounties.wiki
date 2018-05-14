@@ -37,4 +37,4 @@ We opened a #Branding-WG Discord channel, where you can ask more questions. If a
 
 - Branding WG document
 - Girvin website
-- [Here's a calendar](linktopatrickscalendar.com), to see the entire timeline visualised
+- [Here's a calendar](https://calendar.google.com/calendar/embed?src=rchain.coop_0f3ekmk6m0mhf232u866nb75p8%40group.calendar.google.com&ctz=America%2FNew_York), to see the entire timeline visualised
