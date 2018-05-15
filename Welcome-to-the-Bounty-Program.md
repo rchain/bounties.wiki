@@ -1,3 +1,5 @@
+_This material was copied to [README](https://github.com/rchain/bounties/blob/master/README.md); is it worthwhile to maintain in both places?_
+
 In Aug 2017, the president of [[RChain]] Cooperative, [[Greg Meredith]], dedicated funds to a distributed budget and reward system for working together. We call the participants **RAMs**: RChain Active Members (_for now; see [#267](https://github.com/rchain/Members/issues/267) about renaming_). The rewards are intended to
   1. build a thriving open source developer community
   2. involve the creative community in spreading the RChain story
