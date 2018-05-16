@@ -46,6 +46,8 @@ issues that don't seem to fit in and [wontfix](https://github.com/rchain/bountie
 for tasks that might be a good idea but there isn't a plausible plan or at least a clear next step.
 (As usual, github issues can be reopened by collaborators.)
 
+To quickly find relevant issues, [use this helpful tool](https://rhobot.glitch.me/?label=Marketing).
+
 ## Background
 
 Bounty guides originated in [#401](https://github.com/rchain/bounties/issues/401)
