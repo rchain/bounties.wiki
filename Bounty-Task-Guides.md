@@ -2,12 +2,12 @@ Bounty task guides for a number of areas (represented by [issue labels](https://
 to align contributions with goals of the RChain cooperative; for example:
 
   - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc)
-  - [Education](https://github.com/rchain/bounties/labels/Education): @TrenchFloat
+  - [Governance](https://github.com/rchain/bounties/labels/Governance): @jimscarver
   - [Marketing](https://github.com/rchain/bounties/labels/Marketing): @pmoorman
   - ...
 
 Guides should provide feedback on issues in their area within a few days and initiate
-the process of [[Task Approval]]. A [Task Approval Overdue](https://rewards.rchain.coop/index.php?-table=task_approval_overdue) audit shows where effort is lacking.
+the process of [[Task Approval]]: either support a task by adding budget and reward votes or provide negative feedback as noted in **Smart Objectives** and **Pruning** below. A [Task Approval Overdue](https://rewards.rchain.coop/index.php?-table=task_approval_overdue) audit shows where effort is lacking.
 
 Guides should also participate actively
 in [Trust Ratings](https://github.com/rchain/bounties/wiki/Trust-Ratings).
