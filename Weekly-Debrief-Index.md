@@ -4,6 +4,17 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 
 The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out about twice a month.
 
+## May 16th - Community Debrief 77
+
+ - [Kelly Foster gives technical update: Medha on vacation](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=2m42s)
+ - [Greg H. Gives Reflective Update](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=11m)
+ - [Greg M. on RChain ecosystem, LifeID, and Resonate](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=13m40s)
+ - [RChain-Pithia difficulties](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=19m30s)
+ - [Allan C. and Jim W. give bounty system update](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=26m27s)
+ - [RChain European coop update](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=34m54s)
+ - [RChain coop(s) should be supporting physical spaces](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=49m35s)
+ - [Greg's Online Course](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=57m50s)
+
 ## May 9th - Community Debrief 76
 
  - [Technical Update from Medha](https://www.youtube.com/watch?v=Eo66SmYwKRA)
