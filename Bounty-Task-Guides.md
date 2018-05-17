@@ -7,7 +7,7 @@ to align contributions with goals of the RChain cooperative; for example:
   - ...
 
 Guides should provide feedback on issues in their area within a few days and initiate
-the process of [[Task Approval]].
+the process of [[Task Approval]]. A [Task Approval Overdue](https://rewards.rchain.coop/index.php?-table=task_approval_overdue) audit shows where effort is lacking.
 
 Guides should also participate actively
 in [Trust Ratings](https://github.com/rchain/bounties/wiki/Trust-Ratings).
