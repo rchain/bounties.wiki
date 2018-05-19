@@ -39,6 +39,10 @@ _Thanks to @TrenchFloat for offering to help in this area._
 Guides also help with SMART objectives: Specific, Measurable, Achievable, Realistic, Timely.
 We use the [needs-SMART-objective](https://github.com/rchain/bounties/labels/needs-SMART-objective) label to flag issues at risk in this respect.
 
+### Reporting to the rest of the RChain Cooperative
+
+Guides should report on what value was produced in their area in exchange for rewards. (See, for example, [#678](https://github.com/rchain/bounties/issues/678).)
+
 ## Pruning Issues
 
 We use the [invalid](https://github.com/rchain/bounties/labels/invalid) label as part of closing
