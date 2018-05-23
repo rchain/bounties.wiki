@@ -1,10 +1,12 @@
-Bounty task guides for a number of areas (represented by [issue labels](https://github.com/rchain/bounties/labels)) are here
+Bounty task guides for a number of areas (represented by [issue labels][lbl]) are here
 to align contributions with goals of the RChain cooperative; for example:
 
   - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc)
   - [Governance](https://github.com/rchain/bounties/labels/Governance): @jimscarver
   - [Marketing](https://github.com/rchain/bounties/labels/Marketing): @pmoorman
-  - ...
+  - ... _see [issue labels][lbl]_
+
+[lbl]: https://github.com/rchain/bounties/labels
 
 Guides should provide feedback on issues in their area within a few days and initiate
 the process of [[Task Approval]]: either support a task by adding budget and reward votes or provide negative feedback as noted in **Smart Objectives** and **Pruning** below. A [Task Approval Overdue](https://rewards.rchain.coop/index.php?-table=task_approval_overdue) audit shows where effort is lacking.
@@ -55,4 +57,4 @@ To quickly find relevant issues, [use this helpful tool](https://rhobot.glitch.m
 ## Background
 
 Bounty guides originated in [#401](https://github.com/rchain/bounties/issues/401)
-and have taken on further significance in discussion of [[Task Approval]] in [#616](https://github.com/rchain/bounties/issues/616). Note also [#672(https://github.com/rchain/bounties/issues/672) on recruiting more guides for each area label.
+and have taken on further significance in discussion of [[Task Approval]] in [#616](https://github.com/rchain/bounties/issues/616). Note also [#672](https://github.com/rchain/bounties/issues/672) on recruiting more guides for each area label.
