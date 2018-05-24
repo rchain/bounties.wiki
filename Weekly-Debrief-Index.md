@@ -1,5 +1,3 @@
-## RChain Community Debrief Index
-
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
 
