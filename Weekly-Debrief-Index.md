@@ -6,6 +6,8 @@ The [RChain Newsletter](http://archive.sendpulse.com/shc4c/Ade65e732/) comes out
 
 ## May 16th - Community Debrief 77
 
+_See also [RChain blog item](https://medium.com/rchain-cooperative/rchain-weekly-update-debrief-77-16-may-2018-5ecfa806933)._
+
  - [Kelly Foster gives technical update: Medha on vacation](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=2m42s)
  - [Greg H. Gives Reflective Update](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=11m)
  - [Greg M. on RChain ecosystem, LifeID, and Resonate](https://www.youtube.com/watch?v=ztyJ_BL_T9U#t=13m40s)
