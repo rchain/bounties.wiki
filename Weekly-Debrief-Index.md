@@ -627,7 +627,8 @@ Review and Discussion of the issues up for vote
 
 ## More Information
   - [RChain Co-op](https://www.rchain.coop/)
-  - [RChain slack](http://slack.rchain.coop/)
-  - [rchain/Members github repo](https://github.com/rchain/Members)
-  - [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
+  - [RChain Developer](https://developer.rchain.coop/)
+  - [RChain FAQ](https://github.com/rchain/reference/blob/master/faq.md)
+  - [rchain/bounties github repo](https://github.com/rchain/bounties)
+  - [RChain youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w)
   - [RChain Newsletter Archive](http://archive.sendpulse.com/shc4c/Ace65e732/)
