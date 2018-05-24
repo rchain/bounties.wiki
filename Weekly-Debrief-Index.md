@@ -1,5 +1,18 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## May 23rd - Community Debrief 78
+
+ - [Kelly's last technical update](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=39s)
+ - [Greg H. and Mrinal give Reflective Update](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=6m45s)
+ - [Jonathan K. debriefs the branding effort](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=13m33s)
+ - [Allan C. and Donald talk about guides in the bounty system](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=22m5s)  
+   -Will Q. on China meetup, budding RChain community
+ - [Greg M. on the European coop, weekly meetings and mutual interests](https://www.youtube.com/watch?v=J8fsjWNYH6A3t=29m26s)
+ - [RChain space is just about ready for hackers](https://www.youtube.com/watch?v=J8fsjWNYH6A3t=34m43s)
+ - [Greg's online course is full, starting on Monday](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=36m14s)
+ - [Microsoft Hub in the RChain office?](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=39m4s)
+ - [Rudy gives La Marzocco update](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=42m)
+ - [RHOC to REV](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=45m02s)
 
 ## May 16th - Community Debrief 77
 
