@@ -40,3 +40,5 @@ feedback on suggested budgets and rewards.
 > All Committee decisions are final and there is no appeal process.
 
 As specified in [CONTRIBUTING][], voting for each monthly pay period closes a few days after the end of the month.
+
+Here's a centralized version of the [new proposed bounty system](https://sites.google.com/rchain.coop/rewards/approval-process?authuser=0).
