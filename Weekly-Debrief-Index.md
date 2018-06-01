@@ -1,5 +1,21 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## May 31st - Community Debrief 79
+
+ - [Medha's Technical Update](https://www.youtube.com/watch?v=lY1BI5PGwws), complete with [demos](https://www.youtube.com/watch?v=lY1BI5PGwws#t=7m50s)
+ - [Sebastian on Node Metrics](https://www.youtube.com/watch?v=lY1BI5PGwws#t=24m07s)
+ - [Project: Rholang on Raspberry Pi's making music](https://www.youtube.com/watch?v=lY1BI5PGwws#t=36m23s)
+ - [RChain House walkthrough](https://www.youtube.com/watch?v=lY1BI5PGwws#t=39m40s)
+ - [Reflective Update](https://www.youtube.com/watch?v=lY1BI5PGwws#t=42m54s)
+ - [Kenny on Pithia talks: We're in a good spot](https://www.youtube.com/watch?v=lY1BI5PGwws#t=54m9s)
+ - [Lawrence gives Pithia Update](https://www.youtube.com/watch?v=lY1BI5PGwws#t=56m13s)
+ - [European Coop Update](https://www.youtube.com/watch?v=lY1BI5PGwws#t=59m25s)
+ - [Patrick's Girvin Update](https://www.youtube.com/watch?v=lY1BI5PGwws#t=1h5m11s)
+ - [Bounty System Update](https://www.youtube.com/watch?v=lY1BI5PGwws#t=1h9m)
+ - [RChain Chinese Presence](https://www.youtube.com/watch?v=lY1BI5PGwws#t=1h11m44s)
+ - [Greg's Health](https://www.youtube.com/watch?v=lY1BI5PGwws#t=1h13m45s)
+
+
 ## May 23rd - Community Debrief 78
 
  - [Kelly's last technical update](https://www.youtube.com/watch?v=J8fsjWNYH6A#t=39s)
