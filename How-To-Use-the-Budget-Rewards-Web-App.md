@@ -70,6 +70,12 @@ Membership costs $20. See _Becoming a Member_ in the [[RChain]] FAQ for details.
 
 ![screenshot 2018-03-16 at 6 26 43 pm](https://user-images.githubusercontent.com/12161484/37548692-b1852c6a-2947-11e8-8008-125d08b01a38.png)
 
+## Slashing
+
+ - See [Slashing Video Tutorial](https://drive.google.com/file/d/1yykGgF0SrcUaJ_fDHqP2tCAeBs1FVRLI/view?usp=sharing).  
+
+Slashing is a mechanism for punishing RAMs for fraud and major offenses, once the RAM in question has been notified of the slashing vote. Slashing requires 10x weight to go into effect (see [Trust Ratings](https://github.com/rchain/bounties/wiki/Trust-Ratings)) and can be taken back until votes are frozen at the end of a pay period. If a RAM has 10x weight in slash votes against him/her at the end of a pay period, all of his/her rewards for that period are 0.
+
 ## Create an Invoice
 
 See [[Creating an Invoice]]
