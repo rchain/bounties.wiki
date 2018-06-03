@@ -72,9 +72,19 @@ Membership costs $20. See _Becoming a Member_ in the [[RChain]] FAQ for details.
 
 ## Slashing
 
- - See [Slashing Video Tutorial](https://drive.google.com/file/d/1yykGgF0SrcUaJ_fDHqP2tCAeBs1FVRLI/view?usp=sharing).  
+As a last resort after negotiation over budgets and rewards, **a participant loses their whole month's reward if there is a quorum of slashing votes against them on any issue**. Slashing is done in reward votes, and a quorum is currently 10x weight (see [[Trust Ratings]]).
 
-Slashing is a mechanism for punishing RAMs for fraud and major offenses, once the RAM in question has been notified of the slashing vote. Slashing requires 10x weight to go into effect (see [Trust Ratings](https://github.com/rchain/bounties/wiki/Trust-Ratings)) and can be taken back until votes are frozen at the end of a pay period. If a RAM has 10x weight in slash votes against him/her at the end of a pay period, all of his/her rewards for that period are 0.
+See
+ - [Slashing Video Tutorial](https://drive.google.com/file/d/1yykGgF0SrcUaJ_fDHqP2tCAeBs1FVRLI/view?usp=sharing).  
+
+A hypothetical case (originally from [#261](https://github.com/rchain/bounties/issues/261)):
+
+  - Abner's reward is $1200 based on the usual budget an reward inputs on 3 different issues.
+  - Baker, a journeyer, decides Abner misbehaved (whether intentionally or not) by mis-representing the contributions of himself or others in a reward vote on issue 737.
+  - Baker votes to slash **all** of Abner's stake for the month by flagging Abner in issue 737.
+    - Baker should explain why in a comment on #737 and/or in chat with Abner in discord or the like
+  - Charlene, a master, also votes in 737 to slash Abner's stake, which brings the slashing weight to 10.
+  - Abner's rewards all go to 0 until he convinces Baker and / or Charlene to retract their slashes (so that the total of slashing votes is below 10x).
 
 ## Create an Invoice
 
