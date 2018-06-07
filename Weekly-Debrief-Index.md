@@ -1,5 +1,15 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## June 6th - Community Debrief 80
+
+ - [Medha Gives Technical Update](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=36s)
+ - [Reflective Update](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=18m34s)
+ - [Lawrence's Pithia Update](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=25m38s)
+ - [Greg M: Democratic Deal Day](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=27m34s)
+ - [Euro Update: Tim Vance and Greg](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=30m35s)
+ - [Allan's Bounty System Update](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=44m10s)
+ - [RHOC to REV Discussion](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=46m35s)
+
 ## May 31st - Community Debrief 79
 
  - [Medha's Technical Update](https://www.youtube.com/watch?v=lY1BI5PGwws), complete with [demos](https://www.youtube.com/watch?v=lY1BI5PGwws#t=7m50s)
