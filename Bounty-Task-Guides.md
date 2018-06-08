@@ -45,6 +45,10 @@ We use the [needs-SMART-objective](https://github.com/rchain/bounties/labels/nee
 
 Guides should report on what value was produced in their area in exchange for rewards. (See, for example, [#678](https://github.com/rchain/bounties/issues/678).)
 
+### Additional Norms for Guides
+
+See also [Guiding Norms](https://docs.google.com/document/d/16L-erVLi4nuTEjMjN67PPgPaYG5LLV3AeS3dSxH-dlk/edit#)
+
 ## Pruning Issues
 
 We use the [invalid](https://github.com/rchain/bounties/labels/invalid) label as part of closing
