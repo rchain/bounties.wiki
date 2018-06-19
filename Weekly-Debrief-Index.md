@@ -1,5 +1,18 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## June 13th - Community Debrief 81
+
+ - [Briefly, Security Concerns](https://www.youtube.com/watch?v=L2RhxnQUJFM)
+ - [Medha's Technical Update](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=2m)
+ - [Derek's K Framework Demo](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=16m)
+ - [Reflective Update from Steve C and Kevin](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=29m20s)
+ - [Pithia Update](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=39m)
+ - [Welcome Deanna: German Coop Update](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=43m20s)
+ - [RChain Consultant Services Group](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=49m20s)
+ - [Hardware Infrastructure](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=51m14s)
+ - [RHOC to Stake Validators](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=52m50s)
+ - [RChain Research Update](https://www.youtube.com/watch?v=L2RhxnQUJFM#t=56m22s)
+
 ## June 6th - Community Debrief 80
 
  - [Medha Gives Technical Update](https://www.youtube.com/watch?v=7cAQ8_7Hf_o#t=36s)
