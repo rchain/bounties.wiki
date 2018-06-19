@@ -1,6 +1,4 @@
-_This is a proposal, a work in progress; see [#616](https://github.com/rchain/bounties/issues/616)._
-
-In the [RChain Board meeting of Apr 6, 2018][04-06], there was a **Resolution to Adopt Bounties Terms of Service**, including an Approval Process for Task Identification and Project Bid. We (_propose to_) carry out
+In the [RChain Board meeting of Apr 6, 2018][04-06], there was a **Resolution to Adopt Bounties Terms of Service**, including an Approval Process for Task Identification and Project Bid. We carry out
 the process as follows:
 
 > 1. The RChain Coop or a Member identifies a task to be completed (“Task” or “Tasks”); 
@@ -8,7 +6,7 @@ the process as follows:
 
 As specified in [CONTRIBUTING][], tasks are represented as github issues. The [ISSUE_TEMPLATE](https://github.com/rchain/bounties/blob/master/ISSUE_TEMPLATE.md) incorporates the [Task Identification Form](https://github.com/rchain/board/blob/master/2018/04-06/Exhibit_B.4_RChain-Task_Form.docx.pdf).
 
-The Committee consists of @dckc, @jimscarver, @PatricM727 (_nominated_), and @ian-bloom (_nominated_) who delegate to [[Bounty Task Guides]] and others via a [community trust metric](https://rewards.rchain.coop/index.php?-table=authorities).
+The Task Approval Committee is appointed by the [RChain Executive Committee](https://www.gov.rchain.coop/executive-committee), who chose @dckc, @PatricM727, and @deannald in a 2018/06/19 meeting. The Task Approval Committee delegates to [[Bounty Task Guides]] and others via a [community trust metric](https://rewards.rchain.coop/index.php?-table=authorities).
 The trust metric selects for coop members who provide fair and wise input on budgets and rewards.
 The results of a vote is a weighted average, with more weight given to input from members with higher [trust ratings][].
 
@@ -41,4 +39,4 @@ feedback on suggested budgets and rewards.
 
 As specified in [CONTRIBUTING][], voting for each monthly pay period closes a few days after the end of the month.
 
-Here's a centralized version of the [new proposed bounty system](https://sites.google.com/rchain.coop/rewards/approval-process?authuser=0).
+_For discussion and context, see [#616](https://github.com/rchain/bounties/issues/616)._
