@@ -1,5 +1,16 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## June 20th - Community Debrief 82
+
+ - [Medha gives Technical Update](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=1m5s)
+ - [Promo Codes for RCon3m, other conference updates](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=15m30s)
+ - [Pithia Update](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=21m58s)
+ - [Reflective Update](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=25m26s)
+ - [Validator Onboarding and Q&A](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=33m50s)
+ - [Allan gives Bounty System Update](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=50m)
+ - [Validator Q&A Revisited](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=55m6s)
+ - [Resonate Plug](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=1h1m45s)
+
 ## June 13th - Community Debrief 81
 
  - [Briefly, Security Concerns](https://www.youtube.com/watch?v=L2RhxnQUJFM)
