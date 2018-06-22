@@ -6,29 +6,29 @@ we compute individual trust ratings.
 A **master** does exemplary work and plays a key role in the
 RChain community; one that many people depend on. Their input
 on budgets and rewards is fair and wise, considering the value to the RChain
-community as a whole (_and carries
-7x weight, when [#375](https://github.com/rchain/bounties/issues/375) is done_). A master
+community as a whole (and carries
+7x weight). A master
 spends much / most of their working time on RChain and
 serves as a mentor to others.
 
 A **journeyer** is an established member of the RChain community with
 significant contribution and reputation. Their
-input on budgets and rewards is fair (_and carries 3x weight, soon_).
+input on budgets and rewards is fair (and carries 3x weight).
 
 An **apprentice** is someone who has made some valuable contribution
 but is still striving to acquire skills and standing in the community
-(_to be trusted with more than 1x weight in budget and reward votes_).
+to be trusted with more than 1x weight in budget and reward votes.
 Ideally, the Apprentice is in touch with either [[Bounty Task Guides]]
 or a community that helps to gain these skills. An
 apprentice spends a significant amount of time learning
 about RChain, whether by hands-on practice, academic study, or careful observation. 
 
 An **observer** is welcome to contribute and may receive rewards (if they
-are a verified coop member) (_but when #375 is done: has no weight in budget and reward votes_).
+are a verified coop member) but has no weight in budget and reward votes.
 
 ## Background
 
-In [#375](https://github.com/rchain/bounties/issues/375) and on [rewards.rchain.coop](https://rewards.rchain.coop/), we're adopting the [Advogato Trust Metric](http://wiki.c2.com/?AdvogatoTrustMetric) by [RaphLevien](http://wiki.c2.com/?RaphLevien):
+In [#375](https://github.com/rchain/bounties/issues/375) and on [rewards.rchain.coop](https://rewards.rchain.coop/), we're adopting the [Advogato Trust Metric](https://en.wikipedia.org/wiki/Advogato#Trust_metric) by Raph Levien.
 
 > When you create an account, you have very few privileges. However, you can 'certify' other people, and they can certify you. At present, the certification is simply a three-valued enum: **Apprentice**, **Journeyer**, or **Master**. This induces a nice big graph.
 >
