@@ -1,5 +1,3 @@
-# Intro
-
 We’re trying to align the work executed in the bounty system with the goals of the RChain coop. One part of that, is making sure that people produce work that’s actually needed.
 
 Below are 7 marketing ‘tenets’ is to help everyone suggest tasks that fit better with the broader RChain marketing strategy… and are thus more valuable to the RChain coop.
