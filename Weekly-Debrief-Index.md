@@ -1,5 +1,17 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## June 27th - Community Debrief 83
+
+ - [Medha's Technical Update](https://www.youtube.com/watch?v=AyFx673LShU#t=1m23s)
+ - [Onboarding DApp Developers](https://www.youtube.com/watch?v=AyFx673LShU#t=12m6s)
+ - [Reflective Update](https://www.youtube.com/watch?v=AyFx673LShU#t=14m40s)
+ - [Pithia Update](https://www.youtube.com/watch?v=AyFx673LShU#t=22m50s)
+ - [German Coop](https://www.youtube.com/watch?v=AyFx673LShU#t=27m)
+ - [Cryptofex Demo from Justin](https://www.youtube.com/watch?v=AyFx673LShU#t=30m)
+ - [RCON 3 Update](https://www.youtube.com/watch?v=AyFx673LShU#t=35m45s)
+ - [Bounty System Update](https://www.youtube.com/watch?v=AyFx673LShU#t=43m9s)
+ - [La Marzocco Update](https://www.youtube.com/watch?v=AyFx673LShU#t=47m40s)
+
 ## June 20th - Community Debrief 82
 
  - [Medha gives Technical Update](https://www.youtube.com/watch?v=AkbFVIw-Jp43#t=1m5s)
