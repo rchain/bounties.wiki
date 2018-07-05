@@ -1,5 +1,19 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## July 4th - Community Debrief 84
+
+ - [Brief Technical Update from Greg M!](https://www.youtube.com/watch?v=FFyJgXldKuc#t=1m50s)
+ - [Reflective Update](https://www.youtube.com/watch?v=FFyJgXldKuc#t=4m30s)
+ - [Pithia Update](https://www.youtube.com/watch?v=FFyJgXldKuc#t=14m27s)
+ - [European Coop and Validators](https://www.youtube.com/watch?v=FFyJgXldKuc#t=18m40s)
+ - [Investment-Background Conversations and Singapore](https://www.youtube.com/watch?v=FFyJgXldKuc#t=25m)
+ - [RHouse](https://www.youtube.com/watch?v=FFyJgXldKuc#t=27m50s)
+ - [Board Meeting](https://www.youtube.com/watch?v=FFyJgXldKuc#t=29m50s)
+ - [The First DApp: Audio on RChain](https://www.youtube.com/watch?v=FFyJgXldKuc#t=31m10s)
+ - [Jonathan Kochmer's Singapore Update](https://www.youtube.com/watch?v=FFyJgXldKuc#t=34m40s)
+ - [Allan's Bounty System Update](https://www.youtube.com/watch?v=FFyJgXldKuc#t=38m40s)
+ - [Burning Man Demo](https://www.youtube.com/watch?v=FFyJgXldKuc#t=39m55s)
+
 ## June 27th - Community Debrief 83
 
  - [Medha's Technical Update](https://www.youtube.com/watch?v=AyFx673LShU#t=1m23s)
