@@ -32,7 +32,7 @@ in RChain's discord server, and there are [various other RChain communications c
 Issues not connected to a guide via one of these labels are at risk,
 so this list should get reviewed at least a couple times per week:
 
- - [unguided task issues](https://github.com/rchain/bounties/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AEducation+-label%3Avoting+-label%3AEvents+-label%3ATranslation+-label%3Abranding+-label%3AMarketing+-label%3ADevelopment+-label%3AOperations+-label%3AGovernance+-label%3Amember-site+-label%3Anom-committee+-label%3Agreeter+)
+ - [unguided task issues](https://github.com/rchain/bounties/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3ACommunity_Building+-label%3AEducation+-label%3Avoting+-label%3AEvents+-label%3ATranslation+-label%3Abranding+-label%3AMarketing+-label%3ADevelopment+-label%3AOperations+-label%3AGovernance+-label%3Amember-site+-label%3Anom-committee+-label%3Agreeter+)
 
 _Thanks to @TrenchFloat for offering to help in this area._
 
