@@ -5,16 +5,16 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
  - [Medha's Technical Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=35s)
  - [Genesis Block Demo](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=9m28s)
  - [Reflective Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=19m25s)
- - [Pithia Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=28m55s)
+ - [Pithia Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=23m44s)
  - [CChain App Teaser](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=29m05s)
  - [Hacker One](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=30m5s)
  - [RChain Europe](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=31m30s)
- - [Patrick's Marketing Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=39m42s)
+ - [Patrick's Marketing Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=36m42s)
  - [Introducing Alix](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=43m29s)
  - [Allan's Bounty System Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=48m30s)
  - [Incentivized Testnet](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=49m15s)
- - [Governance Forum](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=52m45s)
- - [Jonathan Kochmer talks about Rholang Capstone Curriculum](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=55m50s)
+ - [H3Uni](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=53m38s)
+ - [Rholang Capstone Curriculum](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=55m50s)
 
 ## July 4th - Community Debrief 84
 
