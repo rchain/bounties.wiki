@@ -1,1 +1,0 @@
-see [[Welcome to the Bounty Program]]
