@@ -1,5 +1,20 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## July 18th - Community Debrief 86
+
+ - [Technical Update](https://www.youtube.com/watch?v=N4K_ez-Z4xU)
+ - [Pithia Update](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=9m20s)
+ - [Reflective Update](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=12m)
+ - [RChain Europe](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=20m52s)
+ - [Validator Focus Group](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=23m45s)
+ - [Ian Kendrick's Presentation and H3Uni](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=28m20s)
+ - [RCon](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=35m55s)
+ - [Audio + Blockchain](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=39m45s)
+ - [Patrick gives Marketing Update](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=43m15s)
+ - [Allan's Bounty System Update](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=46m20s)
+ - [Jonathan's Singapore Update](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=49m5s)
+ - [Membership Across Regions](https://www.youtube.com/watch?v=N4K_ez-Z4xU#t=51m50s)
+
 ## July 11th - Community Debrief 85
 
  - [Medha's Technical Update](https://www.youtube.com/watch?v=WzAdfjwgaQs#t=35s)
