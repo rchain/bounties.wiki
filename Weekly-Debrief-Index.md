@@ -3,12 +3,12 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
 ## July 25th - Community Debrief 87
 
  - [Technical Update](https://www.youtube.com/watch?v=hkxLLweBUGU#t=1m40s): Performance Testing, Goals, and Metrics. Help wanted on RNode User Guide
- - [Reflective](https://www.youtube.com/watch?v=hkxLLweBUGU#t=15m21s): "Govern" close, Deal Day, Korean and Chinese Validators, Women in Blockchain
+ - [Reflective](https://www.youtube.com/watch?v=hkxLLweBUGU#t=15m30s): "Govern" closed, Deal Day, Korean and Chinese Validators, Women in Blockchain
  - [Pithia](https://www.youtube.com/watch?v=hkxLLweBUGU#t=23m20s): Administrative Trade & Finance in Canada, 5 deals wrapping up, university programs in the works, Deal Day Thursday
  - [RChain Europe](https://www.youtube.com/watch?v=hkxLLweBUGU#t=27m50s): Documentation submitted to auditior, bank account, domain name filed
- - [Special Board Meeting](https://www.youtube.com/watch?v=hkxLLweBUGU#t=30m): "Killer app" bringing audio on the blockchain comparable to CryptoKitties
+ - [Special Board Meeting](https://www.youtube.com/watch?v=hkxLLweBUGU#t=30m): "Killer app" bringing audio on the blockchain. Excitement levels comparable to CryptoKitties
  - [Marketing](https://www.youtube.com/watch?v=hkxLLweBUGU#t=34m30s): Logo discussion, RChain website to be updated before Berlin, Node setup layman guides, pre-node-testing setup support, blog.rchain.coop underway, onboarded technical evangelist, demos of new releases being discussed, email marketing coming soon. Also, RChain sponsoring Open Coop '18
- - [H3Uni](https://www.youtube.com/watch?v=hkxLLweBUGU#t=43m20s): Greg met with board of trustees to collaborate on long-term ideas & change
+ - [H3Uni](https://www.youtube.com/watch?v=hkxLLweBUGU#t=43m1s): Greg met with board of trustees to collaborate on long-term ideas & change
  - [European Developer Site?](https://www.youtube.com/watch?v=hkxLLweBUGU#t=49m16s)
  - [Financial Update Coming Soon](https://www.youtube.com/watch?v=hkxLLweBUGU#t=52m19s)
  - [RCon](https://www.youtube.com/watch?v=hkxLLweBUGU#t=54m30s): Exciting program with no fluff coming soon - informational tracks for all different interests
