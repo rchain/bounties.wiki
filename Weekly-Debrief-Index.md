@@ -1,5 +1,22 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## August 1st - Community Debrief 88
+
+ - [Technical Update](https://www.youtube.com/watch?v=RMMII7OcHaw#t=1m): Metrics and Performance Testing, Node Testing, RSpace fix, Concurrency bug, Public Registry Design, Sharding Contracts Authorized, Storage Node Team, Block Storage work complete, Node Configuration File merged, "Transaction Receipts," RhoScala team expanding, RCon program announced  
+   - [Demo: Kelly and Kenny Buy RCon Tickets with Ethereum!](https://www.youtube.com/watch?v=RMMII7OcHaw#t=13m55s)  
+ - [RCon Signups](https://www.youtube.com/watch?v=RMMII7OcHaw#t=23m10s)  
+ - [Reflective](https://www.youtube.com/watch?v=RMMII7OcHaw#t=29m13s): Portfolio Companies, Asia trip, Deal Day  Highlights, Washington Senators Meetup, Validator Program  
+ - [Pithia](https://www.youtube.com/watch?v=RMMII7OcHaw#t=35m8s): Linkup with Large Angel Networks soon, Bringing in some University Student Groups  
+ - [Validator Focus Group](https://www.youtube.com/watch?v=RMMII7OcHaw#t=38m): Interest Overwhelming, Executive Summary coming soon  
+ - [Mike Lovadia gives Coop Coaching to RChain](https://www.youtube.com/watch?v=RMMII7OcHaw#t=43m47s)
+ - [Board Approved Deal with our Audio Partner](https://www.youtube.com/watch?v=RMMII7OcHaw#t=47m3s): Prep for RCon demo
+ - [RChain's Economic Framework Depends on High Transaction Volume](https://www.youtube.com/watch?v=RMMII7OcHaw#t=49m7s)
+   1. Performance speed does not guarantee transaction volume
+   2. Transaction fees must be attractive
+   3. DApps are necessary, and eye-popping apps are needed
+ - [Name Recognition: La Marzocco at Blockchain Conventions](https://www.youtube.com/watch?v=RMMII7OcHaw#t=55m15s)
+ - [Nobuko Yoshida and Prospective Developers](https://www.youtube.com/watch?v=RMMII7OcHaw#t=57m)
+
 ## July 25th - Community Debrief 87
 
  - [Technical Update](https://www.youtube.com/watch?v=hkxLLweBUGU#t=1m40s): Performance Testing, Goals, and Metrics. Help wanted on RNode User Guide
