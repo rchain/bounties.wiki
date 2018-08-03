@@ -22,6 +22,10 @@ Toggling `set foreign_key_checks=0` and then `set foreign_key_checks=1` seems to
 for a while. _Currently, only a very limited number of people can login an issue SQL commands to
 the database. Ask around in `#bounties` to contact them._
 
+### Help Wanted!
+
+See [redundancy in rewards.rchain.coop development, admin #872](https://github.com/rchain/bounties/issues/872)
+
 ---- 
 The [bounty program web site](https://rewards.rchain.coop/) has poor error handling.
 
