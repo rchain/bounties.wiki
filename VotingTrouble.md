@@ -5,6 +5,15 @@ If you see **Uncaught exception was thrown while processing this request.** or *
 ### Diagnosis and treatment
 
 The mysql database started reporting `Table 'xataface.trust_cert' doesn't exist` Jul 31 16:08:33.
+This coincides with some work on converting some of the tables to unicode as part of
+the following [commits](https://github.com/dckc/rchain-dbr/commits/prod):
+
+  * 3934d16       2018-07-30 14:35:13 +0000       Hide weight field when entering votes
+  * d62bad1       2018-07-27 12:32:44 -0500       budget, reward: don't retrospectively drop votes
+  * ddc1abe       2018-07-27 12:25:19 -0500       budget_wt: use frozen weights where available
+  * e146005       2018-07-27 12:22:06 -0500       utf8 charset fixes
+  * 2b6d579       2018-07-27 11:37:16 -0500       rewards: use reward_vote.weight where available
+
 One of the more useful diagnostics, `Turn off 'foreign_key_checks' and try again.` started showing
 up 2018-08-03T06:25:24.265059Z after some flailing around with `service mysqld restart` and
 [InnoDB Troubleshooting](https://dev.mysql.com/doc/refman/5.7/en/innodb-troubleshooting.html) and such.
