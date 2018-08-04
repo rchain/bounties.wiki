@@ -1,5 +1,11 @@
 ## July 31 Database Problems
 
+_We (Dan, David, Jim) think we fixed it:_
+
+ * 26891c4       2018-08-04 09:30:44 -0500       trust_cert: use utf8 to match github_users
+
+### Symptoms
+
 If you see **Uncaught exception was thrown while processing this request.** or **cannot prepare sql statement** you are not alone. Report the problem in [the #bounties channel in discord][b]. Note that the error message itself isn't all that helpful. We need to know **exactly what you were trying to do** such as log in or cast a specific vote.
 
 ### Diagnosis and treatment
@@ -25,6 +31,7 @@ the database. Ask around in `#bounties` to contact them._
 ### Help Wanted!
 
 See [redundancy in rewards.rchain.coop development, admin #872](https://github.com/rchain/bounties/issues/872)
+
 
 ---- 
 The [bounty program web site](https://rewards.rchain.coop/) has poor error handling.
