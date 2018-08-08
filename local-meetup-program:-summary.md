@@ -48,8 +48,9 @@ Total:
 150.00 reimbursement
 1250 RHOCs 
 
-For additional inquiries please contact events@rchain.coop
+**Additional Information**
 
 There is a [discord server](https://discord.gg/mn4JwMW) that has been setup to help in the facilitation of these meetups where presenters and facilitators can gather information, download demos/presentations, view and use previous presentations, discuss with other facilitators what made their meetup successful, view topics of interest, FAQ, and much more. 
 
+For further inquiries please contact events@rchain.coop
 
