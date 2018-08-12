@@ -1,5 +1,17 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## August 8th - Community Debrief 89
+
+ - [Technical Update](https://www.youtube.com/watch?v=LUIAncNdPuU#t=1m4s): Team puts focus on stability & performance, node testing progressing well, large complex Rholang contracts in GitHub, bootstrap node testing, developer.rchain.coop for all developers and RHOC holders, RCon3 ticket coupons
+ - [Validator Sale docs](https://www.youtube.com/watch?v=LUIAncNdPuU#t=11m27s)
+ - [Immersive Audio Demo](https://www.youtube.com/watch?v=LUIAncNdPuU#t=15m40s): More reason to spread the word about RCon3!
+ - [Pithia](https://www.youtube.com/watch?v=LUIAncNdPuU#t=23m20s): Welcome Lucidity, AWS blockchain partnership, San Fransisco Deal Day
+ - [Reflective](https://www.youtube.com/watch?v=LUIAncNdPuU#t=27m8s): staking.rchain.coop, getting companies to RCon, Streaming Event next Wednesday, Reflective's tasks
+ - [Jonathan's RChain Asia Update](https://www.youtube.com/watch?v=LUIAncNdPuU#t=35m20s): Get involved! Talk to Jonathan on discord.
+ - [RHouse](https://www.youtube.com/watch?v=LUIAncNdPuU#t=39m35s): H3Uni's ideas of radical inclusion and transparency, fostering active discussion and observation
+ - [Horizons 1, 2, and 3 - RChain's Goals](https://www.youtube.com/watch?v=LUIAncNdPuU#t=45m)
+ - [Bounty System](https://www.youtube.com/watch?v=LUIAncNdPuU#t=54ms): Computational Calculus class
+
 ## August 1st - Community Debrief 88
 
  - [Technical Update](https://www.youtube.com/watch?v=RMMII7OcHaw#t=1m): Metrics and Performance Testing, Node Testing, RSpace fix, Concurrency bug, Public Registry Design, Sharding Contracts Authorized, Storage Node Team, Block Storage work complete, Node Configuration File merged, "Transaction Receipts," RhoScala team expanding, RCon program announced  
