@@ -1,5 +1,21 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## August 15th - Community Debrief 90
+
+ - [Node Testing](https://www.youtube.com/watch?v=LlYpccidZWs#t=6s): What happens in Tuesday Node Testing sessions? Should they be recorded and published, given that IP addresses are shared?
+ - [Technical Update](https://www.youtube.com/watch?v=LlYpccidZWs#t=7m14s): Final push to get Node 6 out, RCon3 will see launch of testnet, tips for filing a bug, 78 peers at node testing yesterday, Rholang team working on checking on RHOC balance correctness, discovered 4MB limit on gRPC to be fixed - possibly with compression, chunking, or more frequent block requests, RHOC/REV script will be on GitHub when ready
+   - [Discussion](https://www.youtube.com/watch?v=LlYpccidZWs#t=22m50) on limiting contracts able to enter the root shard in order to keep the root shard performant
+   - [RCon3](https://www.youtube.com/watch?v=LlYpccidZWs#t=29m46s) scholarships went to all who applied, only conference participants will be invited to the concert
+ - [Reflective](https://www.youtube.com/watch?v=LlYpccidZWs#t=32m20s): Tonight in Seattle the Designers of Blockchain meetup is happening, CRM and KYC is coming into place for validator onboarding, website onboarding. Potential validators, email staking@rchain.coop - not just Greg directly. 
+ - [Pithia](https://www.youtube.com/watch?v=LlYpccidZWs#t=40m12s): At least 20 companies on board with Pithia are mature tech companies choosing to migrate to RChain from other blockchains; Trade Investment Office from the UK on September 15th - mail pitches to pitches@pithia.com
+ - [H3Uni](https://www.youtube.com/watch?v=LlYpccidZWs#t=43m30s) process went well and refreshed members of the vision, keeping out of "execution mode" Reiterating the vision: rebooting coordination technologies, governance, and social media; Next level down involves rolling out the software and hardware; Next level down,
+   1) transaction volume
+   2) low transaction rates
+   3) rich ecosystem (attractive companies)
+   4) "killer app"
+ - [Jonathan's Updates](https://www.youtube.com/watch?v=LlYpccidZWs#t=55m50s) issue [#888] in GitHub to find anyone interested in Oracle services from RChain, weekly climate change/sustainability talks, RChain Asia translation ideas, benefits of RChain membership, onboarding process complications
+ - [Bounty Update](https://www.youtube.com/watch?v=LlYpccidZWs#t=1h1m40s): CoLab server working on Rholang JS, weighted voting systems
+
 ## August 8th - Community Debrief 89
 
  - [Technical Update](https://www.youtube.com/watch?v=LUIAncNdPuU#t=1m4s): Team puts focus on stability & performance, node testing progressing well, large complex Rholang contracts in GitHub, bootstrap node testing, developer.rchain.coop for all developers and RHOC holders, RCon3 ticket coupons
