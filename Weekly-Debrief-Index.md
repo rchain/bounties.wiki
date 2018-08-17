@@ -13,7 +13,7 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
    2) low transaction rates
    3) rich ecosystem (attractive companies)
    4) "killer app"
- - [Jonathan's Updates](https://www.youtube.com/watch?v=LlYpccidZWs#t=55m50s) issue [#888] in GitHub to find anyone interested in Oracle services from RChain, weekly climate change/sustainability talks, RChain Asia translation ideas, benefits of RChain membership, onboarding process complications
+ - [Jonathan's Updates](https://www.youtube.com/watch?v=LlYpccidZWs#t=55m50s) issue [#888](https://github.com/rchain/bounties/issues/888) in GitHub to find anyone interested in Oracle services from RChain, weekly climate change/sustainability talks, RChain Asia translation ideas, benefits of RChain membership, onboarding process complications
  - [Bounty Update](https://www.youtube.com/watch?v=LlYpccidZWs#t=1h1m40s): CoLab server working on Rholang JS, weighted voting systems
 
 ## August 8th - Community Debrief 89
