@@ -1,4 +1,5 @@
 **Important Notes:**
+ - endeavor to reach out to the drivers or create an issue on the [bounties repository](https://github.com/rchain/bounties/issues) at least 7 days (or earlier) prior to the meetup
  - this does not include unique events such as hackathons
  - numbers are averaged and can be made more specific for meetups with higher confirmed audiences
  - this is different than an official “sponsorship” although some of the materials are the same. 
@@ -20,8 +21,8 @@ Computer and Projector
 Knowledgeable presenter for RChain(Confirm with Drivers)
 
 
-Drivers: @patrick727, @llerner
-*Reach out to @patrick727 or @llerner in order to request an meetup under the RChain Cooperative account
+Drivers: @patrickM727, @llerner @Ojimadu
+*Reach out to @patrick727, @llerner or @Ojimadu in order to request a meetup under the RChain Cooperative account
 
 
 **Materials:** 
@@ -30,27 +31,25 @@ Presentation
 
 10-50 hard copy papers
      - RChain Arcitecture Doc
-     - Rholang .2 specs
+     - RChain 101 (TBD)
      - "Why" Paper (TBD)
 10-50 one-pagers
      - TBD
 
-20 ether.cards with RHOC’s loaded (estimate)
-
 **Overview of Budget**
 
- - Printing of Whitepapers & Handouts: up to 75.00 reimbursement(receipts required)
- - 20 ether.cards: 1000 RHOCs(50 per)(subject to change)
- - Organizing and presenting: 250 RHOCs
- - misc: up to 75.00 reimbursement(requires pre-approval from drivers)(receipts required)
+ - Printing of Whitepapers & Handouts: up to $30-$100 reimbursement(receipts required)
+ - Organizing and presenting: $200-$500
+ - misc: up to $400 reimbursement(requires pre-approval from drivers)(receipts required)
 
 Total: 
-150.00 reimbursement
-1250 RHOCs 
+Up to $1000 reimbursement payable in RHOCs/REV
+ 
+PS: If the total budget for the meetup would exceed $1000, please reach out to the drivers mentioned above prior to the meetup to coordinate and plan
 
 **Additional Information**
 
-There is a [discord server](https://discord.gg/mn4JwMW) that has been setup to help in the facilitation of these meetups where presenters and facilitators can gather information, download demos/presentations, view and use previous presentations, discuss with other facilitators what made their meetup successful, view topics of interest, FAQ, and much more. 
+There is a [discord server](https://discord.gg/mn4JwMW) that has been set up to help in the facilitation of these meetups where presenters and facilitators can gather information, download demos/presentations, view and use previous presentations, discuss with other facilitators what made their meetup successful, view topics of interest, FAQ, and much more. 
 
 For further inquiries please contact events@rchain.coop
 
