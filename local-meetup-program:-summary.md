@@ -18,6 +18,8 @@ Meetup 10+ Audience [Example: RChain Seattle](https://www.meetup.com/Seattle-RCh
 
 Computer and Projector
 
+Video recording device
+
 Knowledgeable presenter for RChain(Confirm with Drivers)
 
 
