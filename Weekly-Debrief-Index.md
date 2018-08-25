@@ -9,7 +9,7 @@ Every Wednesday the team joins in a hangout that streams to [RChain’s youtube 
    - [Sharding](https://www.youtube.com/watch?v=uh66HbK7YvU#t=20m55s)
    - [Keyvan gives Emergent demo](https://www.youtube.com/watch?v=uh66HbK7YvU#t=23m20s)
    - [Kayvan's raspberry pi demo](https://www.youtube.com/watch?v=uh66HbK7YvU#t=29m25s)
- - [Pithia](https://www.youtube.com/watch?v=uh66HbK7YvU#t=40m23s) TEST: Deal with the coop is signed! Lawrence says thanks. 18 companies in the pipeline, 9 gained consideration, materials for a rholang course, AWS partnership
+ - [Pithia](https://www.youtube.com/watch?v=uh66HbK7YvU#t=40m23s): Deal with the coop is signed! Lawrence says thanks. 18 companies in the pipeline, 9 gained consideration, materials for a rholang course, AWS partnership
  - [Reflective](https://www.youtube.com/watch?v=uh66HbK7YvU#t=49m30s): Validator pricing, all inquiries should have been replied to, introducing Ned Robinson to spin the Solutions Group
  - [Bounty System](https://www.youtube.com/watch?v=uh66HbK7YvU#t=1h1m): Unofficial worldwide blog
 
