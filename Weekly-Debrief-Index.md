@@ -1,5 +1,18 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## August 22nd - Community Debrief 91
+
+ - [Greg Says Thanks](https://www.youtube.com/watch?v=uh66HbK7YvU#t=40s)
+ - [Technical Update](https://www.youtube.com/watch?v=uh66HbK7YvU#t=1m12s): Reflections, Node 6.1 is released! Focus on triage every Tuesday, volunteer node testing session Thursday or Friday (as well as regular sessions), please check the dashboard before filing a bug, economics for consensus not yet ready, use cases essential for a clean mainnet. The system needs pressure put on, so validators and testers are much needed! We have a plan for compressing block data before sending, rhoscala team has wrapped up their work and joined the other teams, registration for RCon3 is still open   
+   - [Performance Runner Application Demo](https://www.youtube.com/watch?v=uh66HbK7YvU#t=12m20s)
+   - Use cases: rholang has the most potential gaps, so the more rholang that is deployed on the network, the better
+   - [Sharding](https://www.youtube.com/watch?v=uh66HbK7YvU#t=20m55s)
+   - [Keyvan gives Emergent demo](https://www.youtube.com/watch?v=uh66HbK7YvU#t=23m20s)
+   - [Kayvan's raspberry pi demo](https://www.youtube.com/watch?v=uh66HbK7YvU#t=29m25s)
+ - [Pithia](https://www.youtube.com/watch?v=uh66HbK7YvU#t=40m23s) TEST: Deal with the coop is signed! Lawrence says thanks. 18 companies in the pipeline, 9 gained consideration, materials for a rholang course, AWS partnership
+ - [Reflective](https://www.youtube.com/watch?v=uh66HbK7YvU#t=49m30s): Validator pricing, all inquiries should have been replied to, introducing Ned Robinson to spin the Solutions Group
+ - [Bounty System](https://www.youtube.com/watch?v=uh66HbK7YvU#t=1h1m): Unofficial worldwide blog
+
 ## August 15th - Community Debrief 90
 
  - [Node Testing](https://www.youtube.com/watch?v=LlYpccidZWs#t=6s): What happens in Tuesday Node Testing sessions? Should they be recorded and published, given that IP addresses are shared?
