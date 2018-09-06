@@ -1,5 +1,15 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## September 5th - Community Debrief 93
+
+ - [Kenny's Intro](https://www.youtube.com/watch?v=uGfIpa3oqto&): ~350 attendees at RCon3, lots of great content and presentations happening
+ - [Greg's Recap of Day 1](https://www.youtube.com/watch?v=uGfIpa3oqto&t=2m): Official RChain Europe announcement, state of the chain, RSong demo ('killer' audio app) from the chain, launch of Testnet. Incredible work on the RChain demo
+ - [Behavioral Types](https://www.youtube.com/watch?v=uGfIpa3oqto&t=4m5s)
+ - [Medha](https://www.youtube.com/watch?v=uGfIpa3oqto&t=6m14s): Launch of Testnet! 35 validators signed the genesis block, block launched smoothly, performance test tomorrow, team looking forward to Node 7 and 8
+ - [Launch Footage](https://www.youtube.com/watch?v=uGfIpa3oqto&t=8m37s) will be up soon
+ - [Pithia](https://www.youtube.com/watch?v=uGfIpa3oqto&t=11m16s): 4 new companies met in Berlin
+ - [Bounty System Voting Project](https://www.youtube.com/watch?v=uGfIpa3oqto&t=13m10s)
+
 ## August 22nd - Community Debrief 91
 
  - [Greg Says Thanks](https://www.youtube.com/watch?v=uh66HbK7YvU#t=40s)
