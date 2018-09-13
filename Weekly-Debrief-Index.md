@@ -1,5 +1,20 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+## September 12th - Community Debrief 94
+
+ - [RSong bug](https://www.youtube.com/watch?v=ZAq5UWbud0w): demo not from the chain yet, but will be as soon as the bug is fixed. Go dev team! We need as many apps on Testnet as possible to ensure stability. RSong deal details will be on GitHub very soon.
+ - [RCon3](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=6m52): Greg feels very positive. We hit all of our goals but the bug for the RSong demo, we had a presence at Burning Man from a node running in the desert, but the world-class concert had a sadly small audience. Please fill out your surveys for a better RCon in 2019.
+ - [Medha's Update](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=13ms): Entered sprint 16 and 17, refreshed Testnet on Tuesday while keeping the blockchain state, Rholang team knows issue with show blocks, performance focus, new SRA team, LMDB frying grain first test had great results of 8,000-10,000 comm events per second. Performance specs for validating are estimated at multiple cores and 32G of RAM now but will grow smaller with more performance testing.
+ - [Phillip on Incentivized Testnet](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=27m)
+ - [Reflective](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=29m12s): Great in-person connections at RCon, deal being closed now, Seattle meetup recorded tonight, difficult to respond to all validator concerns. Reflective not setting policies, but addressing concerns.
+ - [Pithia](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=34m40s): 3 portfolio companies, connecting German Coop with resources we've invested in, blockchain coalition event coming up
+ - [Essential to Build Apps](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=32m22s) for stability of the network. Test coverage along won't cut it. Community, please put the network into use.
+   - New hire at pyrofex to create and update documentation, which has been a concern for DApp developers.
+   - Ned is working with Joshy Orndoff on a Rholang tutorial and building a working group.
+ - [Managing content on the Chain](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=45m50s): Intention to never censor unless there is a regulatory complaint or government involvement. If coop assumes no accountability, then validators are at risk. This is another pointer to having sister cooperatives that are autonomous.
+ - [RCon Footage should be up in 48 hours](https://www.youtube.com/watch?v=ZAq5UWbud0w#t=53m): Process review needed
+
+
 ## September 5th - Community Debrief 93
 
  - [Kenny's Intro](https://www.youtube.com/watch?v=uGfIpa3oqto&): ~350 attendees at RCon3, lots of great content and presentations happening
