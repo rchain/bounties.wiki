@@ -1,3 +1,7 @@
+**Note:** _a [reboot of the bounty system](https://github.com/rchain/bounties/issues/783#issuecomment-423171144) is in progress in Sep 2018._
+
+----
+
 Bounty task guides knowledgeable in a number of areas (represented by [issue labels][lbl]) are here
 to align contributions with goals of the RChain cooperative; for example:
 
