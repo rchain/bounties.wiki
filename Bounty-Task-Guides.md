@@ -6,9 +6,14 @@ Bounty task guides knowledgeable in a number of areas (represented by [issue lab
 to align contributions with goals of the RChain cooperative; for example:
 
   - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc)
-  - [Governance](https://github.com/rchain/bounties/labels/Governance): @jimscarver
-  - [Marketing](https://github.com/rchain/bounties/labels/Marketing): @pmoorman
   - ... _see [issue labels][lbl]_
+
+To get certified to vote / guide an area:
+
+ - make the relevant sociocratic connections
+ - get mandate / sponsorship
+ - establish budget criteria, and
+ - make projections
 
 [lbl]: https://github.com/rchain/bounties/labels
 
