@@ -1,5 +1,8 @@
 Every Wednesday the team joins in a hangout that streams to [RChain’s youtube channel](https://www.youtube.com/channel/UCSS3jCffMiz574_q64Ukj_w).
 
+The [Community Debriefs](https://blog.rchain.coop/category/community/community-debriefs/) category in the
+ [RChain Blog](https://blog.rchain.coop/) summarizes.
+
 ## September 12th - Community Debrief 94
 
  - [RSong bug](https://www.youtube.com/watch?v=ZAq5UWbud0w): demo not from the chain yet, but will be as soon as the bug is fixed. Go dev team! We need as many apps on Testnet as possible to ensure stability. RSong deal details will be on GitHub very soon.
