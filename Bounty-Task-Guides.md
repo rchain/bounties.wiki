@@ -8,7 +8,7 @@ to align contributions with goals of the RChain cooperative; for example:
   - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc) splitting...
     - **core-dev**
     - tools-dev? solutions-dev?
-  - **developer-education**
+  - **developer-education** including example dApps
   - ... _see [issue labels][lbl]_
 
 To get certified to vote / guide an area:
