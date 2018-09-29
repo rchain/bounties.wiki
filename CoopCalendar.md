@@ -1,7 +1,10 @@
-See the [#member-calendar][1] discord channel.
+The [[Weekly Debrief Index]] every Wednesday is the heartbeat of RChain.
 
-See also issues tagged [member-site][1], where plans for a calendar are in progress.
+The [#member-calendar][1] discord channel shows select events.
 
-[1]: https://github.com/rchain/bounties/labels/member-site
+The [RChain Community Calendar][2] has several more.
+
+
 
 [1]: https://discordapp.com/channels/375365542359465989/416207157445394432
+[2]: https://calendar.google.com/calendar/embed?src=2cj152c9nidh6glpr1d5g4eq28%40group.calendar.google.com&ctz=America%2FChicago
