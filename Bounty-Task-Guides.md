@@ -5,7 +5,9 @@
 Bounty task guides knowledgeable in a number of areas (represented by [issue labels][lbl]) are here
 to align contributions with goals of the RChain cooperative; for example:
 
-  - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc)
+  - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc) splitting...
+    - **core-dev**
+    - tools-dev? solutions-dev?
   - **developer-education**
   - ... _see [issue labels][lbl]_
 
