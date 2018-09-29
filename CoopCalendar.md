@@ -1,4 +1,4 @@
-The [[Weekly Debrief Index]] every Wednesday is the heartbeat of RChain.
+The [[Weekly Debrief|Weekly Debrief Index]] every Wednesday is the heartbeat of RChain.
 
 The [#member-calendar][1] discord channel shows select events.
 
