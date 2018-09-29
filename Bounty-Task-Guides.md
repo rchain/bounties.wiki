@@ -1,22 +1,29 @@
 **Note:** _a [reboot of the bounty system](https://github.com/rchain/bounties/issues/783#issuecomment-423171144) is in progress in Sep 2018._
 
-----
-
-Bounty task guides knowledgeable in a number of areas (represented by [issue labels][lbl]) are here
-to align contributions with goals of the RChain cooperative; for example:
-
-  - [Development](https://github.com/rchain/bounties/labels/Development): [@dckc](https://github.com/dckc) splitting...
-    - **core-dev**
-    - tools-dev? solutions-dev?
-  - **developer-education** including example dApps: @JoshyOrndorff
-  - ... _see [issue labels][lbl]_
-
 To get certified to vote / guide an area:
 
  - make the relevant sociocratic connections
  - get mandate / sponsorship
  - establish budget criteria, and
  - make projections
+
+| Label        | Guide(s)              | Connections / Sponsors           | Norms            | Q3 Budget  |
+| ------------ | --------------------- | -------------------------------- | ---------------- | ---------- |
+| **core-dev** | @dckc, @JoshyOrndorff | [@Medha for core-dev Sep 28][28] | $150/story point | $15 to $20 K per month |
+| **developer-education** | @JoshyOrndorff | [@JoshyOrndorff for dev ed / Marketing Sep 29][29] | example dApps, ed. materials | $4K/month |
+
+[28]: https://github.com/rchain/bounties/issues/273#issuecomment-425583143
+[29]: https://github.com/rchain/bounties/issues/692#issuecomment-425648975
+
+----
+
+Bounty task guides knowledgeable in a number of areas (represented by [issue labels][lbl]) are here
+to align contributions with goals of the RChain cooperative; for example:
+
+  - **Development**: [@dckc](https://github.com/dckc) splitting into **core-dev**, tools-dev? solutions-dev?
+  - ... _see [issue labels][lbl]_
+
+
 
 [lbl]: https://github.com/rchain/bounties/labels
 
